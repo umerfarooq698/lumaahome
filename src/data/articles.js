@@ -67,6 +67,141 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "growing-winter-vegetables-in-cold-ground",
+    "title": "Growing Winter Vegetables in Cold Ground",
+    "slug": "growing-winter-vegetables-in-cold-ground",
+    "category": "garden",
+    "author": "Marcus Cole",
+    "date": "2026-11-23",
+    "readTime": "7 min read",
+    "image": "/images/articles/growing-winter-vegetables-in-cold-ground-hero.jpg",
+    "heroImage": "/images/articles/growing-winter-vegetables-in-cold-ground-hero.jpg",
+    "heroImageAlt": "Winter allotment kitchen garden with frost dusted savoy cabbage raised beds and fleece tunnels in morning sunlight",
+    "detailImage": "/images/articles/growing-winter-vegetables-in-cold-ground-detail.jpg",
+    "excerpt": "Practical allotment techniques for overwintering brassicas, frost sweetening root vegetables, winter soil drainage and cold frame protection.",
+    "metaDescription": "Practical allotment techniques for overwintering brassicas, frost sweetening root vegetables, winter soil drainage and cold frame protection.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "Old allotment growers know that winter gardening is not about pushing fast growth. Once late autumn hits, plant growth stops almost completely. The real job is getting crops to full size during late summer so they sit in the ground like fresh food in a cold pantry. Between November and February, daylight under ten hours brings on persephone period plant dormancy where root systems stop expanding and plants hold in place. Preparing raised beds, shielding greens from freezing wind plus harvesting roots before soil turns solid gives you fresh food through freezing weather."
+      },
+      {
+        "level": "h2",
+        "heading": "Managing Winter Soil Drainage and Ground Prep",
+        "body": "Cold air rarely kills hardy crops on its own. Cold mud and pooling water rot root systems within days once winter sets in and soil temperature below five degrees stops roots from taking up nourishment."
+      },
+      {
+        "level": "h3",
+        "heading": "Preventing Compacted Wet Winter Clay Soils",
+        "body": "Heavy rain turns dense clay into thick pudding that chokes root systems. Reliable soil waterlogging prevention starts with building mounded rows or using raised bed winter drainage. Mixing well rotted garden compost into planting beds creates open channels for heavy rain to drain away. Never dig compacted wet winter clay when water pools on top, because turning wet clods destroys organic soil microbial health and creates brick-hard ruts that take months to recover. Stepping on wet beds squeezes all air out of the ground, leaving roots sitting in freezing soup where rot takes hold fast."
+      },
+      {
+        "level": "h3",
+        "heading": "Timing Succession Sowing in Late Summer",
+        "body": "Winter crops need to reach full size before sunlight fades in mid-autumn. Planning a winter allotment bed preparation schedule means starting succession sowing late summer for hardy greens. Direct sowing winter seeds like turnips and winter radishes by August lets seedlings establish deep taproots, while transplanting sturdy young brassicas before September allows leaves to thicken before frost arrives. Seedlings planted too late stay tiny because weak winter sun cannot fuel new cell growth."
+      },
+      {
+        "level": "h3",
+        "heading": "Following a Solid Winter Crop Rotation Plan",
+        "body": "Sticking to a four-year winter crop rotation plan stops ground pests and sickness from ruining slow-growing crops. Move cabbage and kale to beds previously dressed with nitrogen rich organic mulch, keep root vegetables on unmanured ground to prevent fork splitting plus group alliums in free-draining soil away from damp shade. Keeping brassicas in the same spot invites clubroot spores that linger in wet ground for seasons. For integrating productive edible beds into ornamental landscapes, check our advice on [cottage garden planting](/designing-a-modern-cottage-garden-complete-planting-guide)."
+      },
+      {
+        "level": "h2",
+        "heading": "How Freezing Weather Sweetens Winter Crops",
+        "body": "Sub-zero cold changes plant chemistry in ways that make hardy vegetables taste much richer."
+      },
+      {
+        "level": "h3",
+        "heading": "The Natural Frost Sweetening Process in Leaves",
+        "body": "When night temperatures drop below freezing, hardy brassicas begin the frost sweetening process. Plants turn starch into glucose and simple sugars, which act like natural antifreeze inside leaf tissues to stop ice crystals from tearing cell walls. This cold reaction turns cavolo nero winter kale sweeter, while savoy cabbage frost tolerance allows crinkled heads to survive snow blankets down to minus ten degrees. The leaves stay crisp in biting winds without wilting, offering earthy greens right through January."
+      },
+      {
+        "level": "h3",
+        "heading": "Why Parsnips Taste Better After Hard Frosts",
+        "body": "Root vegetables store starches deep underground to get through winter freezes. Long parsnips sweet after frost change those starches into rich sugars once the top inch of soil hardens. Swedes and winter turnips also develop tender, sweet flesh after two hard frosts, making late winter harvests far tastier than early autumn pulls. Roots pulled in warm September taste woody and dry, whereas those left under frozen earth turn buttery and sweet."
+      },
+      {
+        "level": "h2",
+        "heading": "Harvesting Winter Brassicas and Hardy Greens",
+        "body": "Gathering winter greens requires gentle handling so stems can keep pushing out fresh leaves."
+      },
+      {
+        "level": "h3",
+        "heading": "Cutting Winter Greens Without Damaging Crowns",
+        "body": "Relying on cut and come again greens keeps fresh salads on your table all winter. Harvest outer perpetual spinach leaves with a sharp pocket knife, leaving central growing crowns intact. Cold-hardy greens like lambs lettuce corn salad and winter purslane miners lettuce thrive in unheated cold frames, giving you crisp, tender leaves even when ice covers the glass. Never rip stems off by hand, since rough tears invite grey rot on damp winter mornings."
+      },
+      {
+        "level": "h3",
+        "heading": "Picking Brussels Sprouts and Purple Broccoli",
+        "body": "When carrying out brussels sprouts stalk harvesting, snap lower buttons off with a firm downward twist, leaving smaller top buttons to swell later. Overwintering brassicas like purple sprouting broccoli shoots need sturdy wooden stakes against high gales, ready to yield purple heads in late winter when other fresh food is scarce. Press the soil around stem bases with your boots every few weeks to keep top-heavy plants upright in windstorms."
+      },
+      {
+        "level": "h2",
+        "heading": "Lifting Root Crops and Overwintering Alliums",
+        "body": "Root vegetables sit safely through cold weather, but frozen crusts can lock them away from your kitchen.",
+        "image": "/images/articles/growing-winter-vegetables-in-cold-ground-detail.jpg",
+        "imageAlt": "Macro close-up of harvested winter parsnip, frost-dusted cavolo nero kale and purple sprouting broccoli on potting bench",
+        "imageCaption": "Lifting earthy parsnips with care and picking frost-dusted cavolo nero leaves provides fresh harvests throughout midwinter."
+      },
+      {
+        "level": "h3",
+        "heading": "Pulling Crops from Cold Soil Without Snapping",
+        "body": "Harvesting frost hardy root vegetables takes patience and the right tools. Standing crops in frozen ground break instantly if you tug them by their leaves. Drive a border fork straight down twenty centimetres away from the row, rocking the handle gently backward to crack the crust before lifting. Wise celeriac root harvesting timing means lifting roots before the ground freezes solid, easing garden fork root extraction without snapping brittle tips. Lifting during mild mid-day sun saves roots from shattering against frozen earth."
+      },
+      {
+        "level": "h3",
+        "heading": "Storing Lifted Roots in Wooden Sand Boxes",
+        "body": "If winter brings sustained freezes below minus five degrees, think about storing lifted root crops in a garden shed. Packing dry unwashed parsnips, carrots and turnips into wooden sand box storage keeps roots plump for months by locking in natural moisture. Use slightly damp builder sand to separate individual roots, making sure no two touch so any rot cannot jump from one root to the next. For keeping outdoor tools and containers safe from freezing damp, explore our notes on [weatherproof timber storage](/choosing-a-high-specification-garden-storage-box-for-timber)."
+      },
+      {
+        "level": "h3",
+        "heading": "Planting Garlic Cloves and Autumn Onion Sets",
+        "body": "Alliums need winter chill to split into plump bulbs. Sinking overwintering garlic cloves five centimetres deep into free-draining soil before December helps establish strong roots, while autumn planted onion sets establish firm roots that leap into fast growth come early spring. When you start winter leek trench harvesting, ease roots out with a hand fork to avoid tearing pale outer shanks in stiff ground."
+      },
+      {
+        "level": "h2",
+        "heading": "Protecting Outdoor Crops from Winter Weather",
+        "body": "Shielding crops from biting winds and hungry pests stops leaf scorching and stripped stems."
+      },
+      {
+        "level": "h3",
+        "heading": "Setting Up Horticultural Fleece and Cloches",
+        "body": "Setting horticultural fleece tunnels over winter salads protects foliage from drying gales and assists hard freeze crop survival. Cold frame winter growing shields tender spinach from drowning in winter downpours. Open cloche lids during sunny mornings to provide cloche condensation air circulation and stop botrytis grey mould ventilation problems from rotting wet stems. Trapped damp air inside shut covers ruins winter greens far quicker than outside frost."
+      },
+      {
+        "level": "h3",
+        "heading": "Defending Brassicas from Pigeons and Cold Slugs",
+        "body": "Hungry winter birds strip brassica leaves down to bare white ribs within days. Stretching taut pigeon netting brassica protection across sturdy timber hoops keeps birds off the plants. Laying straw mulch root protection over crowns shields roots from frost heave plant damage, while simple winter slug control methods like beer traps catch ground pests sheltering under warm fleece. Pull back straw on sunny winter mornings so cold snaps can kill off exposed slug eggs."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Which vegetables can stay in the ground all winter?",
+        "answer": "Parsnips, leeks, swedes and kale can stay outdoors in the soil all winter, with frost actually improving their natural sweetness."
+      },
+      {
+        "question": "Why do winter vegetables taste sweeter after frost?",
+        "answer": "Freezing cold causes plants to turn starches into natural sugars, which act like biological antifreeze to stop plant cells freezing solid."
+      },
+      {
+        "question": "How do you protect winter crops from hard freezes?",
+        "answer": "Use thirty-micron horticultural fleece tunnels, cold frames or thick straw mulch to trap ground warmth and block biting winds."
+      },
+      {
+        "question": "When should you sow vegetables for a winter harvest?",
+        "answer": "Sow winter brassicas and root crops between June and August so plants reach mature size before autumn daylight drops below ten hours."
+      },
+      {
+        "question": "How do you harvest root crops from frozen ground?",
+        "answer": "Loosen soil with a garden fork pushed vertically well back from the root, rather than pulling leaves which easily snap off in frozen soil."
+      },
+      {
+        "question": "What causes winter greens to rot under plastic covers?",
+        "answer": "Trapped damp air causes grey mould, so open cold frames and cloche vents on mild mornings to keep fresh air moving."
+      }
+    ]
+  },
+  {
     "id": "interior-design-styles-and-living-room-paints",
     "title": "Interior Design Styles and Living Room Paints",
     "slug": "interior-design-styles-and-living-room-paints",
@@ -2914,7 +3049,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "Adding Evergreen Shrubs and Trellises for Winter",
-        "body": "One common issue with traditional cottage borders is that they look bare in winter when herbaceous stems die back to the ground. Adding a few evergreens, climbing supports, and decorative seed heads keeps the space looking attractive during colder months.\n\nPlanting small evergreen cones—such as English yew (Taxus baccata) or box alternatives like Ilex crenata—every couple of metres gives the eye something green and structured to rest on all year round.\n\nYou can also install rustic hazel obelisks or steel plant supports (about 1.8m tall) for climbers like honeysuckle (Lonicera) and summer clematis (Clematis viticella).\n\nLeave the dried seed heads on coneflowers, phlox, and sedums over winter rather than cutting them down in autumn. They look striking covered in frost and provide natural food for visiting goldfinches and sparrows."
+        "body": "One common issue with traditional cottage borders is that they look bare in winter when herbaceous stems die back to the ground. Adding a few evergreens, climbing supports, and decorative seed heads keeps the space looking attractive during colder months.\n\nPlanting small evergreen cones—such as English yew (Taxus baccata) or box alternatives like Ilex crenata—every couple of metres gives the eye something green and structured to rest on all year round.\n\nYou can also install rustic hazel obelisks or steel plant supports (about 1.8m tall) for climbers like honeysuckle (Lonicera) and summer clematis (Clematis viticella).\n\nLeave the dried seed heads on coneflowers, phlox, and sedums over winter rather than cutting them down in autumn. They look striking covered in frost and provide natural food for visiting goldfinches and sparrows. For edible borders and winter kitchen plots, explore our handbook on [growing winter vegetables in cold ground](/growing-winter-vegetables-in-cold-ground) to maintain productive beds during freezing months."
       },
       {
         "level": "h2",
