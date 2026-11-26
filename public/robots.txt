@@ -9,5 +9,54 @@ Disallow: /*?search=*
 Disallow: /*?*search*
 Disallow: /?search=
 
+# AI Crawlers & Search Engines (Allowed for AI Overviews & Citations)
+User-agent: GPTBot
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
+User-agent: ChatGPT-User
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
+User-agent: Applebot-Extended
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
+User-agent: Amazonbot
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
+User-agent: cohere-ai
+Allow: /
+Disallow: /*?search=*
+Disallow: /*?*search*
+Disallow: /?search=
+
 # Sitemap Location
 Sitemap: https://www.lumaahome.co.uk/sitemap.xml
