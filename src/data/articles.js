@@ -67,6 +67,121 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "how-to-clean-stainless-steel-sink-naturally",
+    "title": "How to Clean Stainless Steel Sink Naturally",
+    "slug": "how-to-clean-stainless-steel-sink-naturally",
+    "category": "kitchen",
+    "author": "Clara Davenport",
+    "date": "2026-11-26",
+    "readTime": "6 min read",
+    "image": "/images/articles/how-to-clean-stainless-steel-sink-naturally-hero.jpg",
+    "heroImage": "/images/articles/how-to-clean-stainless-steel-sink-naturally-hero.jpg",
+    "heroImageAlt": "Spotless clean brushed stainless steel undermount kitchen sink with minimalist mixer tap and natural morning window light",
+    "detailImage": "/images/articles/how-to-clean-stainless-steel-sink-naturally-detail.jpg",
+    "excerpt": "Discover how to clean stainless steel sink basins using baking soda and white vinegar, lift rust marks, dissolve limescale and restore brushed finishes.",
+    "metaDescription": "Discover how to clean stainless steel sink basins using baking soda and white vinegar, lift rust marks, dissolve limescale and restore brushed finishes.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "A kitchen sink takes heavy daily punishment from dirty dishes, coffee grounds, greasy pans plus boiling water. Over a few months of normal cooking, that clean metal starts looking dull, cloudy and covered in grey water spots that washing-up liquid will not remove. Learning how to clean stainless steel sink basins does not take harsh chemicals or costly store sprays. Common baking soda and white distilled vinegar lift grease, dissolve chalky mineral crusts plus protect the metal from permanent surface damage."
+      },
+      {
+        "level": "h2",
+        "heading": "Why Stainless Steel Bowls Turn Cloudy Over Time",
+        "body": "Stainless steel stays rust-free because chromium mixed into the metal forms a thin, protective chromium oxide layer when exposed to air. This barrier stops oxygen and water from rusting the iron underneath. When grease, soap scum and tap water minerals sit in the basin, they coat the metal and block air contact. Tap water evaporates and leaves behind hard water mineral deposits, mostly dissolved calcium and magnesium. Scrubbing the bowl in circles also cuts across the directional brush lines in the steel, creating microscopic scuffs that catch dirt and make the basin look cloudy."
+      },
+      {
+        "level": "h2",
+        "heading": "The Baking Soda and White Vinegar Method",
+        "body": "Baking soda and vinegar work together because one cuts grease while the other dissolves chalky mineral buildup.",
+        "image": "/images/articles/how-to-clean-stainless-steel-sink-naturally-detail.jpg",
+        "imageAlt": "Macro close-up of brushed stainless steel kitchen sink basin with baking soda paste and water droplets",
+        "imageCaption": "Scrubbing along the brushed metal grain with gentle baking soda paste lifts grease without scratching the steel."
+      },
+      {
+        "level": "h3",
+        "heading": "Rinsing Away Grit Before You Start Scrubbing",
+        "body": "Before you clean stainless steel sink with baking soda, empty out all dishes, cutlery and sponges. Rinse the entire basin with warm tap water to wash down loose toast crumbs, grit and salt crystals. Scrubbing over loose grit drags hard specks across the metal and leaves deep scratch lines. While the surface is still wet, scatter three to four tablespoons of dry baking soda evenly across the bottom and sides of the bowl. The damp metal turns the powder into a thick cleaning paste. If you are planning a wider kitchen remodel, explore our notes on [modular kitchen cabinets](/choosing-and-fitting-modern-lt-kitchen-cabinets-today) to design practical base units around your plumbing."
+      },
+      {
+        "level": "h3",
+        "heading": "Scrubbing in Line with the Metal Grain",
+        "body": "Look closely at the surface of your sink under a bright light. You will see faint parallel lines brushed into the metal. That pattern is the grain. Take a soft non abrasive cleaning sponge or damp dishcloth and rub the baking soda paste back and forth in straight lines. You must keep all your strokes parallel when scrubbing along the metal grain. Rubbing across the lines or scrubbing in circles leaves dull swirl marks, while working along the grain lifts grease and helps in restoring brushed stainless finish depth."
+      },
+      {
+        "level": "h3",
+        "heading": "Spraying Vinegar to Dissolve Chalky Haze",
+        "body": "Leave the baking soda paste on the metal and spray white distilled vinegar directly over it with a misting bottle. The baking soda and white vinegar reaction fizzes on contact, creating carbon dioxide bubbles that lift grease out of tiny surface crevices. White vinegar contains five percent acetic acid, which dissolves chalky mineral film and lifts grey water marks. Let the fizz work for two minutes, then rinse the whole bowl with warm running water until all residue washes down the waste pipe."
+      },
+      {
+        "level": "h2",
+        "heading": "Three Cleaning Mistakes That Pit the Metal",
+        "body": "Three common kitchen cleaning habits ruin stainless sinks quickly. First, never use chlorine bleach to clean or sanitize the basin. Avoiding chlorine bleach corrosion is necessary because chlorine breaks down the chromium protective barrier, causing pitting corrosion on stainless steel that shows up as tiny permanent black pinpricks. Second, never use carbon steel wool pads or green scourers. Steel wool breaks off microscopic iron splinters that rust in wet air, leaving orange stains that look like the sink is rusting. Third, remove solid rubber mats with suction cups. Solid mats trap damp dishwater and food oils against the steel, causing dark rings and foul smells. Use an elevated wire bottom sink grid protection rack instead, which lets water and air circulate freely underneath."
+      },
+      {
+        "level": "h2",
+        "heading": "Removing Iron Pan Stains and Rust Rings",
+        "body": "Orange rust marks inside a stainless bowl almost always come from iron cookware rather than the sink itself."
+      },
+      {
+        "level": "h3",
+        "heading": "Lifting Iron Marks with Oxalic Cleansers",
+        "body": "Leaving a wet cast iron skillet, baking tin or food can in the basin overnight leaves orange rust marks on the metal. These marks are cast iron pan rust marks transferred from the cookware base. For quick results in removing rust spots from sink surfaces, use bar keepers friend oxalic acid powder. Wet the brown mark, shake a little powder onto the spot plus rub gently along the grain with a damp cloth for thirty seconds. Oxalic acid dissolves iron oxide without damaging the steel underneath. Rinse the area right away with clean water so the acid does not sit on the bare metal."
+      },
+      {
+        "level": "h3",
+        "heading": "Clearing Thick Limescale Around Tap Bases",
+        "body": "In hard water areas, tap water pools around the tap base and evaporates into a chalky crust. Removing limescale from stainless steel sink corners and clearing that stubborn chalky limescale ring around taps takes ten minutes. Soak two paper towels in warm white vinegar, wrap them around the base of the tap plus let them sit for ten minutes. The acid softens the calcium crust so you can wipe it away with a sponge, needing no scraping with sharp knives that scratch the metal."
+      },
+      {
+        "level": "h2",
+        "heading": "Drying the Basin to Prevent Water Spots",
+        "body": "Washing a sink is only half the job. Letting the metal air dry ruins the finish with fresh water spots."
+      },
+      {
+        "level": "h3",
+        "heading": "Wiping the Steel Dry with a Microfiber Cloth",
+        "body": "Tap water contains dissolved minerals that turn into white rings as water drops evaporate. Spending thirty seconds drying with a microfiber cloth keeps the metal clear. Wipe the basin floor, the tap body plus the draining grooves until completely dry. This simple habit is the core of a quick daily sink wipe down routine and provides reliable water spot prevention on steel surfaces. For keeping adjoining cabinet fronts spotless, check our joinery advice on [kitchen cabinet carcasses](/kitchen-unit-carcasses-buyers-guide) to protect timber from damp."
+      },
+      {
+        "level": "h3",
+        "heading": "Buffing Two Drops of Olive Oil for Shine",
+        "body": "To finish your clean sink, put two drops of regular olive oil or food-grade mineral oil onto a dry paper towel. Buff the oil over the dry metal in straight lines along the grain. Buffing with olive oil shine creates a thin barrier that makes water bead up and run straight down the drain. It also hides fine everyday scratches and stops greasy fingerprints from marking the bowl."
+      },
+      {
+        "level": "h2",
+        "heading": "Keeping the Kitchen Plughole Smelling Fresh",
+        "body": "Finish your cleaning routine by deodorising the kitchen plughole so stale food smells do not rise back up into the room. Pour half a cup of dry baking soda into the waste strainer, pour one cup of warm white vinegar down after it plus let the mixture foam in the pipe for five minutes. Rinse the drain with a full kettle of boiling water to melt old grease, leaving the plughole clear and fresh."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can you clean a stainless steel sink with baking soda and vinegar?",
+        "answer": "Yes, baking soda lifts food grease without scratching while white vinegar dissolves chalky limescale, creating a safe natural reaction that cleans metal well."
+      },
+      {
+        "question": "Why should you never use bleach on a stainless steel sink?",
+        "answer": "Chlorine bleach attacks the protective chromium layer in the metal, causing dark stains and permanent pitting holes over time."
+      },
+      {
+        "question": "What causes rust spots in a stainless steel sink?",
+        "answer": "Rust marks come from external iron items like wet cast iron pans, tin cans or water trapped under rubber mats rather than the sink rusting."
+      },
+      {
+        "question": "How do you keep stainless steel sinks shiny and streak free?",
+        "answer": "Wipe the basin dry with a microfiber cloth after washing dishes, then buff two drops of olive oil along the metal grain to bead water."
+      },
+      {
+        "question": "Which way should you scrub a stainless steel sink?",
+        "answer": "Always scrub in straight lines parallel to the brushed metal grain because rubbing in circles cuts across ridges and leaves cloudy scuff marks."
+      },
+      {
+        "question": "How do you remove thick limescale around sink taps?",
+        "answer": "Wrap paper towels soaked in white vinegar around the tap base for ten minutes to soften the calcium, then wipe the crust away with a soft sponge."
+      }
+    ]
+  },
+  {
     "id": "choosing-and-fitting-a-heated-towel-rail",
     "title": "Choosing and Fitting a Heated Towel Rail",
     "slug": "choosing-and-fitting-a-heated-towel-rail",
@@ -5847,7 +5962,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "Preventing Hard-Water Limescale and Surface Scratching",
-        "body": "Removing stubborn southern UK hard water mineral deposits requires gentle citric acid solutions rather than harsh chemicals. Simply apply the natural cleaning liquid and wipe away cloudy calcium buildup to restore original metallic luster.\n\nProtect your investment by avoiding abrasive metal scouring pads that leave permanent scratches on finished surfaces. Always dry the kitchen sink bowl thoroughly using clean microfiber cloths after every heavy cooking session."
+        "body": "Removing stubborn southern UK hard water mineral deposits requires gentle citric acid solutions rather than harsh chemicals. Simply apply the natural cleaning liquid and wipe away cloudy calcium buildup to restore original metallic luster.\n\nProtect your investment by avoiding abrasive metal scouring pads that leave permanent scratches on finished surfaces. Always dry the kitchen sink bowl thoroughly using clean microfiber cloths after every heavy cooking session. For tackling cloudy metal, limescale and grease with gentle pantry ingredients, follow our step-by-step methods on [how to clean stainless steel sink naturally](/how-to-clean-stainless-steel-sink-naturally) to keep the brushed finish shining."
       },
       {
         "level": "h2",
