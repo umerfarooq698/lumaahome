@@ -869,7 +869,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Maximizing Built In Storage Stairs and Drawers",
-        "body": "A triple bunk bed with storage helps clear up floor mess in tight rooms. Sturdy built in storage stairs turn the steps into deep pull-out drawers for clothes and bedding, while large pull out underbed drawers roll smoothly under the bottom bed frame. When planning out the rest of your room layout alongside bunk frames, coordinate with [solid timber bedroom furniture](/crafting-timeless-spaces-with-quality-bedroom-furniture-guide) so wardrobes and dressers match your timber finish cleanly."
+        "body": "A triple bunk bed with storage helps clear up floor mess in tight rooms. Sturdy built in storage stairs turn the steps into deep pull-out drawers for clothes and bedding, while large pull out underbed drawers roll smoothly under the bottom bed frame. When planning out the rest of your room layout alongside bunk frames, coordinate with [solid timber bedroom furniture](/crafting-timeless-spaces-with-quality-bedroom-furniture) so wardrobes and dressers match your timber finish cleanly."
       },
       {
         "level": "h3",
