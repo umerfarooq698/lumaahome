@@ -67,6 +67,116 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "choosing-a-solid-marble-dining-table",
+    "title": "Choosing a Solid Marble Dining Table",
+    "slug": "choosing-a-solid-marble-dining-table",
+    "category": "interiors",
+    "author": "Oliver Sinclair",
+    "date": "2026-11-28",
+    "readTime": "9 min read",
+    "image": "/images/articles/choosing-a-solid-marble-dining-table-hero.jpg",
+    "heroImage": "/images/articles/choosing-a-solid-marble-dining-table-hero.jpg",
+    "heroImageAlt": "Round honed white Carrara marble dining table on fluted wood pedestal base in bright dining room with four upholstered linen chairs",
+    "detailImage": "/images/articles/choosing-a-solid-marble-dining-table-detail.jpg",
+    "excerpt": "Compare genuine quarried stone varieties, base substrates, honed surface seals and chair pairings to select the right marble dining table for your dining room.",
+    "metaDescription": "Compare genuine quarried stone varieties, base substrates, honed surface seals and chair pairings to select the right marble dining table for your dining room.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "Natural stone brings a calm permanence into a home that few manufactured surfaces can match. For anyone shopping for a dining table marble dining table construction requires attention to weight, structural support and surface protection. A genuine marble table top dining surface is quarried metamorphic limestone, composed predominantly of recrystallised calcium carbonate. Because geological heat and tectonic pressure create distinctive mineral ribbons across every slab, no two pieces ever look identical. Selecting the right piece for an intimate kitchen dinette or an expansive family gathering spot requires understanding stone varieties, base engineering and protective finishes so the furniture stands up to daily meals."
+      },
+      {
+        "level": "h2",
+        "heading": "Selecting Natural Stone Versus Faux Tops",
+        "body": "Choosing between authentic quarried stone and manufactured alternatives shapes both initial expenditure and ongoing home maintenance routines.\n\nGenuine natural stone slabs feature organic geological variations formed over millions of years. A classic white marble dining table typically displays Italian Carrara stone with soft, feathery grey veining, or dramatic Calacatta stone with broad, warm grey and gold ribbons crossing an alabaster field. For moodier interior schemes, a grey marble dining table using Pietra Grey or Grigio Carnico displays delicate white calcite threads across an earthy charcoal background. Homeowners seeking bold contrast often select a black marble dining table crafted from Spanish Nero Marquina, famous for striking white linear quartz veins cutting through intense pitch-black stone.\n\nWhile genuine stone delivers authentic cool tactile qualities and unmatched mineral depth, it requires mindful upkeep. Natural marble remains naturally porous and reacts chemically when exposed to household acids like lemon juice, vinegar or wine. For households with young toddlers or busy cooking routines where frequent spills occur, an engineered marble effect dining table provides a sensible alternative. Modern marble effect dining table furniture utilises dense sintered stone, glazed porcelain or high-pressure laminate bonded to engineered timber cores. These composite marble tables furniture selections capture the swirling beauty of natural stone while resisting acid etching, deep food oil penetration and surface heat without regular sealant applications.\n\nDeciding between natural stone and composite alternatives depends on your appetite for living with a changing patina. Authentic marble develops subtle signs of use over decades, softening into a storied surface that records household life. In contrast, engineered composite tops maintain an unchanging factory appearance through years of heavy family use."
+      },
+      {
+        "level": "h2",
+        "heading": "Matching Room Shapes with Table Layouts",
+        "body": "Room proportions, door swings and walkway routes determine the ideal footprint for your dining layout."
+      },
+      {
+        "level": "h3",
+        "heading": "Round and Oval Tables for Easy Flow",
+        "body": "Curved furniture silhouettes eliminate hard corners, easing movement through tight spaces and encouraging conversation among guests. A round marble dining table works exceptionally well in square rooms, open-plan kitchen diners and sunny corner breakfast spots.\n\nA compact marble dinette table with a circular marble table top measuring between 100 centimetres and 115 centimetres in diameter serves as an ideal marble dining table set for 4 people. Because a circular surface has no sharp projecting edges, it allows people to slide past comfortably even in compact dining spaces. For extended open-plan areas, an oval marble dining table bridges the gap between circular intimacy and linear seating capacity. The soft curved ends ease visual weight while offering ample surface area down the centre for serving dishes and tableware.\n\nWhen positioning any small marble dining table or larger oval piece, maintain at least ninety centimetres of clear floor space between the table rim and surrounding walls. This walkway clearance ensures guests can push chairs back and stand up without bumping adjoining sideboards or radiators. If you are balancing room proportions alongside wall cabinetry, review our practical notes on [selecting quality storage cabinets](/how-to-pick-the-right-oak-cabinet-for-your-home) to keep room walkways clear and functional."
+      },
+      {
+        "level": "h3",
+        "heading": "Rectangular Stone Slabs for Larger Rooms",
+        "body": "In dedicated rectangular dining rooms, an elongated marble tabletop anchors the room with balanced architectural geometry. A marble dining table and 6 chairs arrangement requires a slab measuring roughly 180 centimetres to 200 centimetres in length by 90 centimetres to 100 centimetres in width.\n\nArranging a complete marble dining table set with six dining chairs requires careful attention to leg placement. Tables supported by four corner legs restrict where people can place their feet, often pinching guests seated at the corners. In contrast, tables supported by twin pedestal columns or a central trestle base allow chairs to tuck in smoothly without knocking against timber or metal posts.\n\nAlways verify that your dining chairs fit between the base uprights when pushed in completely. Keeping twenty centimetres of free clearance between adjacent chair seats prevents elbow collisions during dinner parties, while providing enough room for guests to dine comfortably."
+      },
+      {
+        "level": "h2",
+        "heading": "Surface Finishes and Base Construction",
+        "body": "Stone finishes dictate daily maintenance habits, while underlying sub-frame engineering guarantees structural stability under heavy loads.",
+        "image": "/images/articles/choosing-a-solid-marble-dining-table-detail.jpg",
+        "imageAlt": "Macro close up of honed white marble tabletop showing soft grey veining beside a fluted wood base",
+        "imageCaption": "A honed matte finish softens daylight reflections and helps conceal minor surface micro scratches."
+      },
+      {
+        "level": "h3",
+        "heading": "Honed Versus Polished Surface Seals",
+        "body": "The treatment applied to the marble surface during fabrication significantly influences how the table handles daily wear and tear.\n\nA polished finish undergoes intensive mechanical buffing with fine diamond abrasives until the stone achieves a mirror gloss. This reflective shine intensifies mineral colours and makes dark veins stand out with dramatic clarity. However, polished marble exposes chemical etch marks instantly. When acidic foods splash onto the glossy surface, the acid dissolves surface calcium carbonate, leaving dull cloudy patches that stand out against the surrounding high shine.\n\nA honed finish stops polishing at a lower abrasive grit, producing a smooth satin or velvety matte texture. Honed stone scatters ambient light softly across the room rather than bouncing sharp reflections from overhead lamps. Because the surface is already matte, accidental etch marks and fine utensil scratches blend into the natural texture without drawing the eye. For homes where food preparation, wine glasses and coffee mugs meet the stone daily, a honed finish offers a forgiving and practical surface."
+      },
+      {
+        "level": "h3",
+        "heading": "Substrates Supporting Heavy Stone Tops",
+        "body": "Natural stone possesses immense compressive strength but limited tensile flex. A solid slab measuring two to three centimetres thick easily weighs between 80 and 160 kilograms, making structural base engineering key to user safety.\n\nHigh-grade dining furniture never rests a raw stone slab directly across isolated corner legs. Instead, reputable manufacturers bond a thick moisture-resistant sub-plate, such as high-density engineered board or marine plywood, directly to the underside of the stone. This hidden substrate acts as a shock-absorbing diaphragm, distributing downward pressure evenly across the frame. Underneath the sub-plate, a factory-bonded fibreglass mesh layer reinforces the stone against shear stress, preventing sudden cracking if someone leans heavily on an outer table edge.\n\nBases must match this solid stone mass. Central fluted timber pillars, welded tubular steel frames and heavy cast iron pedestals provide the necessary counterweight to prevent tipping. When assembling furniture at home, always check that base bolts anchor securely into embedded threaded inserts within the underside sub-plate rather than gripping raw stone directly."
+      },
+      {
+        "level": "h2",
+        "heading": "Styling Chairs and Side Table Accents",
+        "body": "Harmonising seating textures and accent pieces creates a welcoming dining environment that balances stone coolness with organic warmth."
+      },
+      {
+        "level": "h3",
+        "heading": "Pairing Velvet and Leatherette Chairs",
+        "body": "Because natural marble presents a smooth, cool surface, surrounding it with soft tactile textiles creates visual balance. Pairing a marble table and chairs set requires thoughtful material contrast so the dining area feels comfortable rather than cold.\n\nPlush velvet dining chairs in warm terracotta, deep forest green or muted taupe soften the crisp mineral lines of a white or grey stone top. For busy family spaces where wipe-clean practicality matters, supple leatherette or aniline leather chairs introduce rich organic warmth while resisting dinner spills. If you prefer a relaxed modern aesthetic, textured linen slipcovers or woven cane dining chairs pair beautifully with honed stone.\n\nWhen buying a coordinated marble dining table and chairs ensemble, ensure chair seat heights measure roughly 45 centimetres to 48 centimetres from the finished floor. This proportion leaves thirty centimetres of comfortable thigh clearance below a standard 75 centimetre high tabletop, allowing people of all heights to sit with natural posture."
+      },
+      {
+        "level": "h3",
+        "heading": "Extending Stone Tones to Living Zones",
+        "body": "Carrying stone motifs beyond the dining table ties open-plan layouts together into a coherent home narrative.\n\nPlacing a matching marble side table or a marble top side table beside an armchair or sofa extends the veining pattern across room boundaries. If your dining area features a Nero Marquina slab, incorporating a small black marble top side table with slender brass legs in the adjacent seating nook creates deliberate design rhythm. Similarly, matching grey or white stone accents on console surfaces unifies open kitchen, dining and living zones.\n\nTo balance stone furniture against surrounding walls, choose paint colours that complement the undertones found in the stone veining. Warm off-whites, stony greiges and soft sage tones highlight natural stone beauty without competing for attention. Explore our advice on [matching room colours with home furnishings](/interior-design-styles-and-living-room-paints) to create harmonious transitions between painted walls and natural stone surfaces."
+      },
+      {
+        "level": "h2",
+        "heading": "Protecting Stone Against Acids and Heat",
+        "body": "Preserving natural stone beauty requires understanding the fundamental difference between liquid staining and chemical surface etching.\n\nStaining occurs when coloured liquids like red wine, black coffee or cooking oil penetrate deep into porous stone micro-pores, leaving dark shadows beneath the surface. Etching is not a stain but a chemical reaction where acidic substances, including lemon juice, salad dressings, tomato sauce and sparkling water, dissolve surface calcium carbonate on contact. While penetrating sealers block liquid absorption, they do not prevent acid etching. Homeowners must wipe up spills promptly using a damp cloth rather than leaving liquids to sit during long meals.\n\nTo check your sealant barrier, perform the simple water droplet test. Place several drops of clean tap water onto the stone surface and wait ten minutes. If the water beads up tightly like droplets on a waxed car bonnet, your protective sealer is intact. If the water spreads flat and the stone underneath turns dark, moisture is penetrating the pores, indicating it is time to reapply a food-safe penetrating stone impregnator.\n\nDaily cleaning requires nothing more than warm tap water, a few drops of mild pH-neutral dish soap and a clean microfiber cloth. Never clean marble furniture with vinegar, bleach, citric sprays, bathroom cleansers or abrasive cream scrubbers. These harsh chemicals strip protective sealants and eat into the stone glaze within seconds.\n\nThermal protection is equally important. While marble withstands warm plates, placing red-hot cast iron pots or boiling soup bowls directly onto bare stone can cause sudden thermal shock cracking. Always use cork, felt or silicone-backed trivets beneath serving dishes. Keep absorbent coasters handy for chilled drink glasses to prevent condensation rings from marking the surface."
+      },
+      {
+        "level": "h2",
+        "heading": "Common Questions About Marble Tables",
+        "body": "Practical answers to common home care questions help you protect and enjoy your stone furniture for generations."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does a marble dining table scratch or stain easily?",
+        "answer": "Natural marble is relatively soft and porous compared to granite, meaning sharp metal cutlery can scratch it and dark liquids can penetrate if left unsealed. Regular application of a penetrating stone sealer prevents deep liquid staining, while placemats protect against utensil scratches."
+      },
+      {
+        "question": "How often should you seal a natural marble tabletop?",
+        "answer": "Most residential marble tables require resealing every six to twelve months depending on daily meal frequency. Perform the water droplet test twice a year. Apply a fresh coat of penetrating stone sealer if droplets soak into the surface within ten minutes."
+      },
+      {
+        "question": "What is the difference between honed and polished marble?",
+        "answer": "Polished marble has a high-gloss reflective shine that highlights mineral colours but shows acidic etch marks clearly. Honed marble features a smooth matte satin finish that scatters light and hides everyday micro scratches much better in busy family dining spaces."
+      },
+      {
+        "question": "Can a solid marble table crack if someone leans on it?",
+        "answer": "A quality marble table incorporates a rigid bonded timber or moisture-resistant sub-plate and fibreglass mesh backing underneath the stone to prevent cracking under normal downward weight. However, standing on the table or sitting on unsupported overhangs should always be avoided."
+      },
+      {
+        "question": "Which dining chair styles look best with marble tables?",
+        "answer": "Because marble feels cool and structured, soft textured seating like plush velvet, warm leatherette or woven linen chairs creates an inviting balance. Upholstered dining chairs soften acoustic echoes and provide comfort during long meals."
+      },
+      {
+        "question": "How do you remove dull etch marks from polished marble?",
+        "answer": "Minor surface etch marks from mild acids can be buffed out using specialized stone polishing powder and a damp microfiber pad. For deep etching or widespread dullness, professional stone restoration with diamond polishing pads restores the original factory luster."
+      }
+    ]
+  },
+  {
     "id": "how-to-clean-stainless-steel-sink-naturally",
     "title": "How to Clean Stainless Steel Sink Naturally",
     "slug": "how-to-clean-stainless-steel-sink-naturally",
@@ -1004,7 +1114,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Wall paints that work well with oak",
-        "body": "Bright, cold hospital-white paint can make warm wood look out of place. Dark brown walls make a room feel gloomy.\n\nOak looks best paired with soft off-whites, warm stone, pale grey-beige, plus muted sage green. These quiet colours let the natural wood grain stand out without making the room feel dark or crowded."
+        "body": "Bright, cold hospital-white paint can make warm wood look out of place. Dark brown walls make a room feel gloomy.\n\nOak looks best paired with soft off-whites, warm stone, pale grey-beige, plus muted sage green. These quiet colours let the natural wood grain stand out without making the room feel dark or crowded. If you are pairing oak storage with stone furniture in an open dining room, explore our recommendations on [choosing a solid marble dining table](/choosing-a-solid-marble-dining-table) to balance wood tones with cool natural marble surfaces."
       },
       {
         "level": "h3",
