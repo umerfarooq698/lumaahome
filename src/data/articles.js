@@ -606,8 +606,8 @@ export const ARTICLES = [
     "heroImage": "/images/articles/interior-design-styles-and-living-room-paints-hero.jpg",
     "heroImageAlt": "High-ceilinged contemporary living room with earthy taupe walls, picture frame moulding plus emerald chimney breast",
     "detailImage": "/images/articles/interior-design-styles-and-living-room-paints-detail.jpg",
-    "excerpt": "Master natural room lighting, apply colour drenching techniques, specify durable living room paint sheens plus balance historic interior design styles with modern site craftsmanship.",
-    "metaDescription": "Master natural room lighting, apply colour drenching techniques, specify durable living room paint sheens plus balance historic interior design styles with modern site craftsmanship.",
+    "excerpt": "Master room lighting, colour drenching techniques plus durable wall paint sheens to pair classic interior design styles with modern practical living.",
+    "metaDescription": "Master room lighting, colour drenching techniques plus durable wall paint sheens to pair classic interior design styles with modern practical living.",
     "content": [
       {
         "level": "intro",
