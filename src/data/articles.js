@@ -67,6 +67,149 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "how-to-pick-the-best-mattress-topper",
+    "title": "Pick the Best Mattress Topper for Your Bed",
+    "slug": "how-to-pick-the-best-mattress-topper",
+    "category": "bedroom",
+    "author": "Oliver Sinclair",
+    "date": "2026-11-30",
+    "readTime": "10 min read",
+    "image": "/images/articles/how-to-pick-the-best-mattress-topper-hero.jpg",
+    "heroImage": "/images/articles/how-to-pick-the-best-mattress-topper-hero.jpg",
+    "heroImageAlt": "A thick supportive memory foam mattress topper fitted over a comfortable modern bed with crisp linen sheets in morning light",
+    "detailImage": "/images/articles/how-to-pick-the-best-mattress-topper-detail.jpg",
+    "excerpt": "Compare foam densities, thickness options, cooling materials and support levels to choose the best mattress topper for side sleeping or back pain relief.",
+    "metaDescription": "Compare foam densities, thickness options, cooling materials and support levels to choose the best mattress topper for side sleeping or back pain relief.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "Waking up every morning with a stiff neck, sore shoulders, or a dull ache in your lower back means your bed is working against you. Many people search for the best mattress topper to make a hard bed comfortable without spending hundreds of pounds on a replacement. A good topper softens firm springs, lets your shoulders sink in, plus keeps your spine level while you rest. But a topper cannot fix a broken bed. If your mattress sags in the middle, placing foam on top just gives you a softer valley to roll into. Here is how to test your bed at home, compare materials, check foam weights, plus pick the right topper for your body."
+      },
+      {
+        "level": "h2",
+        "heading": "The Broomstick Test for a Sagging Mattress",
+        "body": "Mattress advertisements love to claim that a topper will fix any old bed. That claim is completely wrong. A topper bends with whatever sits beneath it. If the metal springs inside your mattress are worn out or the middle has a dip, the topper will sink straight into that hollow. Sleeping in a dip twists your lower spine all night, making back aches worse instead of better.\n\nBefore spending money on the best mattress topper uk shoppers should do a three-minute check at home. Pull off your duvet, sheets, plus mattress protector until you reach the bare fabric. Lay a long broom handle or straight piece of wood flat across the bed right where your hips usually rest. Take a ruler and measure the gap between the wood and the dip in the mattress.\n\nAlso look under your bed frame. If you have a slatted bed base, check whether any wooden slats have cracked, bowed downward, or slipped out of their plastic holders. Sometimes a mattress dips simply because a slat is broken underneath. Replacing a ten-pound wooden slat fixes the dip without needing a new bed.\n\nIf the gap is under two centimetres, your mattress core is still flat. A topper will work very well to soften the hard surface. If the dip is deeper than two point five centimetres, the internal support is dead. In that case, buying a topper is a waste of cash. Getting a new mattress is the only step that will fix your back."
+      },
+      {
+        "level": "h2",
+        "heading": "Fixing Shoulder Numbness and Back Stiffness",
+        "body": "Where your body hurts when you wake up tells you what kind of bed surface you need.\n\nSide sleepers put most of their weight straight onto their shoulder and hip. If your mattress is too firm, those joints hit a hard wall. The pressure cuts off blood flow, leaving you with numb fingers, pins and needles in your arm, plus an aching shoulder blade. The best mattress topper for side sleepers has enough give to let your shoulder drop down, while filling the empty space under your waist to keep your neck straight.\n\nRemember to adjust your pillow height when adding a topper. If your shoulder sinks five centimetres into a soft topper, your head sits lower down, meaning a thick, hard pillow will bend your neck upward. Switching to a slightly lower pillow keeps your head, neck, plus spine in one straight horizontal line.\n\nLower back pain is different. Morning back stiffness usually happens when a bed is too soft or worn out, letting your hips sink down like a hammock. That curve pulls your spine out of shape and strains your back muscles. The best mattress topper for back pain needs to hold your hips up level with your shoulders. For sleepers looking for the best mattress topper for back pain uk doctors suggest medium-firm foam or latex that keeps your back horizontal while you sleep."
+      },
+      {
+        "level": "h2",
+        "heading": "Comparing the Five Main Topper Materials",
+        "body": "Different fillings change how hot you feel, how easily you turn over, plus how long the topper lasts before going flat.\n\nA memory foam mattress topper is great for sore joints because foam softens with your body heat, moulding around your shape. An orthopaedic mattress topper made from heavy foam fills the hollow in your lower back, bringing steady lower back pain relief. Foam also stops movement from travelling across the bed, so your partner can turn over without waking you up.\n\nA natural latex mattress topper is springy and pushes back straight away. Unlike memory foam, latex lets you roll over easily without feeling stuck. Latex stays cool, resists dust mites, plus lasts twice as long as cheap synthetic foam.\n\nIf you dislike foam completely, a wool mattress topper or a feather and down mattress topper adds a soft layer of natural padding. Wool is brilliant for stopping night sweats because it lets air circulate, keeping you warm in winter and cool in summer. A cheap microfibre mattress topper or hollowfibre mattress topper feels soft for a few weeks, but the synthetic stuffing packs down flat quickly, offering very little help for a painful back.",
+        "table": {
+          "headers": [
+            "Material Type",
+            "Joint Cushioning",
+            "Heat Trapping",
+            "Movement Control",
+            "How Long It Lasts",
+            "Typical UK Price"
+          ],
+          "rows": [
+            [
+              "Heavy Memory Foam",
+              "Great shoulder and hip padding",
+              "Can feel warm without cooling gel",
+              "Stops partner movement completely",
+              "4 to 6 years",
+              "GBP 80 - GBP 220"
+            ],
+            [
+              "Natural Dunlop Latex",
+              "Springy joint support",
+              "Stays cool and lets air move",
+              "Good movement control with bounce",
+              "7 to 10 years",
+              "GBP 180 - GBP 450"
+            ],
+            [
+              "Natural Wool Fleece",
+              "Soft surface layer",
+              "Brilliant temperature control",
+              "Fair movement control",
+              "4 to 6 years",
+              "GBP 120 - GBP 280"
+            ],
+            [
+              "Duck Feather and Down",
+              "Very soft sink-in comfort",
+              "Warm and cosy during winter",
+              "Low movement control",
+              "2 to 4 years",
+              "GBP 70 - GBP 190"
+            ],
+            [
+              "Synthetic Microfibre",
+              "Cheap initial softness",
+              "Can trap heat and moisture",
+              "Low movement control",
+              "1 to 2 years",
+              "GBP 30 - GBP 75"
+            ]
+          ]
+        }
+      },
+      {
+        "level": "h2",
+        "heading": "Why Foam Density Matters More Than Depth",
+        "body": "When people look at the best mattress toppers online, they usually look only at depth in centimetres. Looking only at depth is a big mistake. A seven-centimetre topper made from cheap, lightweight foam will squash down flat like a kitchen sponge within twenty minutes of lying on it.\n\nFoam weight is measured as foam density kg m3, which shows how much material is packed into the foam. Low-grade foam weighs under thirty kilograms per cubic metre. It feels soft when you press it in a shop, but it has no strength, flattening out quickly under your hips. Heavy foam weighing forty-five to sixty kilograms per cubic metre holds your weight properly, cradles your pressure points, plus keeps its shape for years.\n\nYou can test your spine position at home. Lie on your side on your bed and have someone check your back. Your spine should look like a straight line from your neck to your tailbone. If your waist dips down toward the bed, your mattress is too hard. If your hips sink down into a hole, your mattress is too soft.\n\nMatch topper thickness to your weight and sleep position.",
+        "bullets": [
+          "Topper thickness 5cm works best for back sleepers, people under 70kg, or beds that just need a touch of extra softness",
+          "Topper thickness 7cm is ideal for side sleepers, giving shoulders and hips plenty of room to sink in comfortably",
+          "Topper thickness 10cm is suited for heavier people over 95kg or beds that feel as hard as a wooden floor",
+          "Do not put a thick 10cm topper on a bed that is already soft, because your body will sink too far and twist your back"
+        ]
+      },
+      {
+        "level": "h2",
+        "heading": "How to Stop Memory Foam Getting Too Hot",
+        "body": "The biggest complaint people have with memory foam is that it gets hot. Basic foam has tiny closed bubbles inside that trap body heat, pushing that warmth straight back toward you while you sleep.\n\nIf you get warm in bed, look for a cooling gel mattress topper or open cell memory foam. Gel beads mixed into the foam soak up warmth to stop you overheating when you first get into bed. Open-cell foam has tiny air channels that let hot air drift away when you move. Choose a topper with a bamboo breathable cover, which draws sweat away much better than standard polyester. If you suffer from bad night sweats, stay away from foam completely and pick a breathable wool topper or a perforated latex topper."
+      },
+      {
+        "level": "h2",
+        "heading": "Fitted Bed Sheets, Straps, plus Foam Odour",
+        "body": "Putting a thick topper on your bed brings three real-world issues that shops forget to tell you.\n\nYour normal fitted sheets will not fit. Putting a seven-centimetre topper onto a twenty-five-centimetre mattress makes your bed thirty-two centimetres tall. Standard sheets are only twenty-eight centimetres deep, so the corners will pop off every time you roll over. You need to buy deep fitted bed sheets with a thirty-five to forty-centimetre pocket depth so the corners stay tucked under the mattress.\n\nThe topper will try to slide. A heavy foam slab can creep down the bed by several inches over a couple of nights. Look for a topper with thick elastic corner anchor straps, plus an anti slip bottom base covered in small rubber grip dots.\n\nIf you are planning your wider bedroom layout and wardrobe storage alongside your bed, take a look at our joinery guide on [solid timber bedroom furniture](/crafting-timeless-spaces-with-quality-bedroom-furniture) to coordinate matching finishes. Couples with different sleep needs can split their bed. If one person likes a hard bed and the other sleeps on their side with sore hips, putting two single toppers on a super king bed lets each person pick their own comfort without fighting over the mattress.\n\nTurn the topper around every two months. Spinning it head to foot stops a body dent from forming under your hips, making the foam wear evenly.\n\nBe ready for the factory smell. Rolled foam toppers smell like fresh paint when you first open the plastic wrapper. This is harmless off-gassing from the factory. Open the windows and let the topper air out in a spare room for twenty-four to forty-eight hours before sleeping on it. Look for foam that is certipur certified foam or carries an oeko tex standard 100 label to know it contains no nasty chemicals.\n\nNever put the foam slab into a washing machine. Water destroys foam immediately. Make sure you buy a topper with a removable washable zip cover so you can wash the cover at forty degrees to keep your bed clean.",
+        "image": "/images/articles/how-to-pick-the-best-mattress-topper-detail.jpg",
+        "imageAlt": "Macro close-up of textured breathable bamboo cover and elastic anchor strap on a thick memory foam topper",
+        "imageCaption": "A breathable bamboo cover and thick corner anchor straps keep your comfort layer cool and firmly in place."
+      },
+      {
+        "level": "h2",
+        "heading": "Answers to Frequent Mattress Topper Queries",
+        "body": "Direct answers to the most common questions buyers have before spending money on a new topper."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a mattress topper fix a sagging mattress?",
+        "answer": "No, a topper cannot fix a sagging mattress because the foam simply sinks straight into the dent, leaving your back bent and making pain worse."
+      },
+      {
+        "question": "What thickness mattress topper is best for side sleepers?",
+        "answer": "A thickness of five to seven centimetres gives your shoulder and hip enough room to sink in without letting your spine sag out of line."
+      },
+      {
+        "question": "How long does a high-density mattress topper last?",
+        "answer": "A dense memory foam or natural latex topper lasts between four and six years, while cheap lightweight foam pads squash flat within one year."
+      },
+      {
+        "question": "Do memory foam mattress toppers make you sleep hot?",
+        "answer": "Basic memory foam traps body heat, but models with open-cell foam, cooling gel beads, or natural wool covers sleep much cooler."
+      },
+      {
+        "question": "What is the difference between a mattress pad and a topper?",
+        "answer": "A mattress pad is a thin quilted sheet for hygiene and light softness, while a topper is a thick layer designed to change how firm your bed feels."
+      },
+      {
+        "question": "Why does new memory foam smell when unboxed?",
+        "answer": "The smell comes from harmless factory air trapped inside the sealed plastic roll, which clears away after airing the foam for twenty-four to forty-eight hours."
+      }
+    ]
+  },
+  {
     "id": "choosing-a-solid-marble-dining-table",
     "title": "How to Pick the Best Solid Marble Dining Table",
     "slug": "choosing-a-solid-marble-dining-table",
@@ -844,7 +987,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Meeting the 15cm Mattress Thickness Limit Rule",
-        "body": "Sticking to the 15cm mattress thickness limit on upper beds is the only way to get real mattress depth fall prevention. A firm low profile foam mattress or a slim memory foam bunk mattress gives plenty of comfort without rising past the safety rail. Save thick twenty-centimetre pocket sprung bottom mattress choices for the floor level where nobody can fall off. Buying a triple bunk bed with mattress bundle makes sure the beds arrive with the right depth."
+        "body": "Sticking to the 15cm mattress thickness limit on upper beds is the only way to get real mattress depth fall prevention. A firm low profile foam mattress or a slim memory foam bunk mattress gives plenty of comfort without rising past the safety rail. Save thick twenty-centimetre pocket sprung bottom mattress choices for the floor level where nobody can fall off. If you want to soften a firm lower bunk without buying a new bed, check our tips on [how to pick the best mattress topper](/how-to-pick-the-best-mattress-topper) for shoulder and hip cushioning. Buying a triple bunk bed with mattress bundle makes sure the beds arrive with the right depth."
       },
       {
         "level": "h3",

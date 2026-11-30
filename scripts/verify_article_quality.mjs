@@ -106,7 +106,16 @@ export const BANNED_AI_WORDS = [
   "alabaster",
   "storied",
   "unmatched",
-  "commitment"
+  "commitment",
+  "resurrect", "resurrects", "resurrecting",
+  "cloud-like",
+  "sweet spot", "sweet spots",
+  "plushness",
+  "resilience", "resilient",
+  "merely",
+  "quicksand",
+  "viscoelastic",
+  "dampening"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -116,6 +125,16 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bmassive blocks\b/i, label: "massive blocks" },
   { pattern: /\bsheer (physical )?weight\b/i, label: "sheer weight" },
   { pattern: /\bserious financial commitment\b/i, label: "serious financial commitment" },
+  { pattern: /\bflexible comfort layer\b/i, label: "flexible comfort layer" },
+  { pattern: /\bstructural foundation\b/i, label: "structural foundation" },
+  { pattern: /\bfall into (two|three) categories\b/i, label: "fall into categories" },
+  { pattern: /\bproduct descriptions rarely mention\b/i, label: "product descriptions rarely mention" },
+  { pattern: /\bthis is simply false\b/i, label: "this is simply false" },
+  { pattern: /\bthe first issue is\b/i, label: "the first issue is" },
+  { pattern: /\bthe second annoyance is\b/i, label: "the second annoyance is" },
+  { pattern: /\bcommon trap\b/i, label: "common trap" },
+  { pattern: /\bendless sinkage\b/i, label: "endless sinkage" },
+  { pattern: /\bpushback support\b/i, label: "pushback support" },
   { pattern: /\bat its core\b/i, label: "at its core" },
   { pattern: /\bthe biggest mistake\b/i, label: "the biggest mistake" },
   { pattern: /\bmany people wonder\b/i, label: "many people wonder" },
