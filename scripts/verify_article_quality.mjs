@@ -115,7 +115,25 @@ export const BANNED_AI_WORDS = [
   "merely",
   "quicksand",
   "viscoelastic",
-  "dampening"
+  "dampening",
+  "plush",
+  "luxurious",
+  "opulent",
+  "indulgent",
+  "enveloping",
+  "sumptuous",
+  "tactile",
+  "pinnacle",
+  "sublime",
+  "underpin", "underpins", "underpinning",
+  "masterclass",
+  "ultimate",
+  "exceptional", "exceptionally",
+  "remarkable", "remarkably",
+  "genuinely",
+  "grounded",
+  "three-dimensional",
+  "verifies", "verify"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -170,7 +188,27 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bin a world where\b/i, label: "in a world where" },
   { pattern: /\bserves as a testament\b/i, label: "serves as a testament" },
   { pattern: /\ba rich tapestry\b/i, label: "a rich tapestry" },
-  { pattern: /\bfor those (looking|seeking|wanting)\b/i, label: "for those looking/seeking" }
+  { pattern: /\bfor those (looking|seeking|wanting)\b/i, label: "for those looking/seeking" },
+  { pattern: /,\s+plus\b/i, label: "robotic ', plus' replacement" },
+  { pattern: /\bbelow is a (clear|quick|simple) look\b/i, label: "below is a clear look" },
+  { pattern: /\bcheck the table below\b/i, label: "check the table below" },
+  { pattern: /\bfollow these (practical|simple) steps\b/i, label: "follow these practical steps" },
+  { pattern: /\bneither .* is automatically right\b/i, label: "neither X is automatically right" },
+  { pattern: /\btucked-in drape\b/i, label: "tucked-in drape" },
+  { pattern: /\bduring transit\b/i, label: "during transit" },
+  { pattern: /\bworlds apart\b/i, label: "worlds apart" },
+  { pattern: /\bkinder on your wallet\b/i, label: "kinder on your wallet" },
+  { pattern: /\bmoney well spent\b/i, label: "money well spent" },
+  { pattern: /\bsolid (job|option|pick|choice)\b/i, label: "solid job/option" },
+  { pattern: /\bsensible pick\b/i, label: "sensible pick" },
+  { pattern: /\btug-of-war\b/i, label: "tug-of-war" },
+  { pattern: /\bswear by\b/i, label: "swear by" },
+  { pattern: /\bhere'?s a trick\b/i, label: "here's a trick" },
+  { pattern: /\bwalk down any\b/i, label: "walk down any" },
+  { pattern: /\bdon'?t panic\b/i, label: "don't panic" },
+  { pattern: /\bsteer clear of\b/i, label: "steer clear of" },
+  { pattern: /\bbe honest about\b/i, label: "be honest about" },
+  { pattern: /\bwithout hassle\b/i, label: "without hassle" }
 ];
 
 export function verifyArticle(article) {

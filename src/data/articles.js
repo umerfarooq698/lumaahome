@@ -67,6 +67,149 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "how-to-choose-a-feather-duvet",
+    "title": "Feather Duvet Ratios, UK Sizes and Washing Care",
+    "slug": "how-to-choose-a-feather-duvet",
+    "category": "bedroom",
+    "author": "Sarah Jenkins",
+    "date": "2026-12-01",
+    "readTime": "9 min read",
+    "image": "/images/articles/how-to-choose-a-feather-duvet-hero.jpg",
+    "heroImage": "/images/articles/how-to-choose-a-feather-duvet-hero.jpg",
+    "heroImageAlt": "A clean white cotton feather duvet laid across a bright British bedroom bed in morning light",
+    "detailImage": "/images/articles/how-to-choose-a-feather-duvet-detail.jpg",
+    "excerpt": "Understand duck and goose fillings, 85/15 ratio labels, UK bed sizes, tog ratings, dust mite protection, or safe washing steps for a feather duvet.",
+    "metaDescription": "Understand duck and goose fillings, 85/15 ratio labels, UK bed sizes, tog ratings, dust mite protection, or safe washing steps for a feather duvet.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "Many people switch from synthetic hollowfibre bedding to a natural feather duvet because synthetic covers often trap sweat during the night. Natural fillings hold warmth while letting damp air pass out through the fabric. In UK shops, though, two bags can both show 10.5 tog and 85/15 on the front while feeling nothing alike. One weighs over two kilograms and feels firm across your legs. The other costs much more and weighs less than half as much. Understanding how bird fillings, ratio numbers, tog ratings, stitching, or home washing actually work stops you from ending up with a quilt that feels too heavy, leaks sharp stems, or smells damp after its first wash."
+      },
+      {
+        "level": "h2",
+        "heading": "Inside a Natural Feather Duvet",
+        "body": "Most natural quilts sold in Britain contain a mix of two parts from a duck or goose. Outer feathers come from the wings and back. Each feather has a curved central quill running through the middle, which gives the quilt weight and spring. Down grows close to the bird's chest underneath those outer feathers. Down clusters have no hard stems. They are soft, airy puffs that trap warm air around your body without adding much weight."
+      },
+      {
+        "level": "h3",
+        "heading": "Duck vs Goose Fillings",
+        "body": "Ducks are smaller birds than geese, so a duck feather duvet has smaller feathers with slightly curvier quills and smaller down clusters. Because duck filling is denser, a duck feather and down duvet sits closer and heavier across your shoulders. Many sleepers like that heavier feel during cold winter months. A duck feather down duvet also costs noticeably less than goose bedding, making it a good option for everyday family beds or spare rooms.\n\nA goose feather duvet feels lighter and puffier at the exact same warmth rating. Geese grow larger down clusters that hold more warm air per gram of filling. A feather goose duvet keeps a cold room warm without putting heavy pressure on your feet or knees. Goose feathers also have finer, flatter quills than duck feathers, so the quilt makes less rustling sound when you turn over at night.\n\nIf you like a heavier blanket feel for less money, duck filling works well. If heavy bedding makes your feet ache or feel trapped, goose filling is worth the extra cost."
+      },
+      {
+        "level": "h3",
+        "heading": "How 85/15 Ratio Labels Work in the UK",
+        "body": "Many buyers bring home the wrong duvet weight because they misread the feather-to-down ratio printed on the front of the bag. UK shops often print 85/15 in large text, yet the order of the two materials changes what sits inside the cover.\n\nAn 85% duck feather and 15% down quilt is mostly feathers with a small amount of down mixed in. Flat feathers trap less warm air than down clusters, so makers pack in more fill weight to reach winter warmth. A 13.5 tog quilt with 85% feather weighs roughly 2.5 kg to 3.5 kg in double or king sizes. Reverse those numbers to 85% down with 15% feather and you get a light, airy quilt weighing under half as much for the exact same warmth.\n\nUK bedding stores also sell 70/30 and 50/50 blends. More down makes the quilt lighter with higher loft and fewer noticeable stems. Expensive down-led quilts sometimes show fill power in CUIN, which measures how many cubic inches one ounce of down expands to fill. Feather-heavy quilts rarely list CUIN scores because flat feathers depend on physical fill weight in grams per square metre (GSM) rather than deep loft.",
+        "table": {
+          "headers": [
+            "UK Label Ratio",
+            "How It Feels",
+            "Double Fill Weight",
+            "King Fill Weight",
+            "Typical GSM",
+            "Best For"
+          ],
+          "rows": [
+            [
+              "85% Feather / 15% Down",
+              "Heavy feel with a light rustle",
+              "1.8 kg to 2.6 kg",
+              "2.2 kg to 3.2 kg",
+              "450 to 650 GSM",
+              "Sleepers who like a heavier quilt on a lower budget"
+            ],
+            [
+              "70% Feather / 30% Down",
+              "Medium weight with softer flex",
+              "1.4 kg to 2.0 kg",
+              "1.8 kg to 2.5 kg",
+              "350 to 500 GSM",
+              "Everyday bedrooms wanting softer feel than 85% feather"
+            ],
+            [
+              "50% Feather / 50% Down",
+              "Medium weight with soft lift",
+              "1.1 kg to 1.6 kg",
+              "1.4 kg to 2.0 kg",
+              "280 to 400 GSM",
+              "Couples who want a middle ground between heavy and light"
+            ],
+            [
+              "85% Down / 15% Feather",
+              "Very light with almost no quills",
+              "0.7 kg to 1.1 kg",
+              "0.9 kg to 1.4 kg",
+              "150 to 280 GSM",
+              "Hot sleepers or people who dislike heavy covers on their feet"
+            ]
+          ]
+        }
+      },
+      {
+        "level": "h2",
+        "heading": "UK Duvet Sizes and Tog Ratings",
+        "body": "People often think a higher tog rating means a heavier duvet. Tog only measures how well a quilt keeps body heat from escaping. It does not measure weight in kilograms. A 10.5 tog duck feather duvet and a 10.5 tog goose down duvet give the same warmth in the same room, even though the duck option has a much higher GSM weight when you pick it up.\n\nMatch your tog rating to your bedroom temperature at night rather than the month on the calendar. Modern insulated British flats and newer houses often stay around 18 to 20 degrees Celsius throughout winter. Using a 13.5 tog feather quilt in a warm flat will make you overheat during the night.\n\nA 4.5 tog duvet works well for warm summer nights, loft rooms, or hot sleepers. For most centrally heated UK homes, a 10.5 tog works well from autumn through spring. Older Victorian terraces, stone cottages, or unheated spare rooms usually need a 13.5 tog during cold winter nights. If your bedroom gets hot in July yet cold in January, choose an all-seasons duvet where a 4.5 tog and a 9 tog clip together with press studs to make a 13.5 tog winter quilt.\n\nChecking standard UK duvet sizes before ordering fresh duvet covers stops the filling from bunching inside the corners. A single duvet measures 135 x 200 cm for a 90 x 190 cm single mattress. A feather duvet double measures 200 x 200 cm for a 135 x 190 cm double mattress. A king size feather duvet measures 230 x 220 cm for a 150 x 200 cm bed, while a super king duvet measures 260 x 220 cm for a 180 x 200 cm mattress.\n\nIf you are replacing an old synthetic duvet, double feather fillings drape closer to your body than stiff polyester pads. Because natural fillings sit closer to your shoulders, a partner turning over can pull the edge off your side during the night. Sizing up by one bed size stops you fighting over the covers. Using a king size feather duvet on a double bed adds 30 cm of extra width across the sides, while a super king duvet on a king bed stops cold air getting in whenever someone moves. Just make sure your duvet covers match the larger size. If your bed also feels too firm under a lighter quilt, see how to [pick the best mattress topper](/how-to-pick-the-best-mattress-topper) before changing your whole mattress."
+      },
+      {
+        "level": "h2",
+        "heading": "Stopping Poking Quills and Cold Spots",
+        "body": "Cheap feather duvets often leave cold lines across your shoulders in winter. That happens because budget quilts use sewn-through cassette stitching, where the top cotton sheet is stitched straight to the bottom cotton sheet in flat squares. While those squares stop feathers sliding to the bottom of the bed, every stitched line presses the fabric flat with no filling inside. Cold air passes through those thin lines, leaving cold spots across your back.\n\nFor a 10.5 tog or 13.5 tog quilt, look for baffle box stitching instead. Makers sew upright strips of cotton inside every square to form walled pockets. The filling expands right up to each seam, stopping cold spots and helping the quilt hold even loft for eight to ten years.\n\nSharp quills poking through the fabric usually happen for two reasons. Either the duvet has a high share of coarse feathers, or the outer cotton shell is loosely woven. Read the care label and look for 100% cambric cotton marked as a down-proof casing with at least a 233 thread count and double-stitched piped edges. Avoid polycotton shells on feather bedding because synthetic yarn traps sweat and lets sharp feather stems push through sooner, leading to down leakage.\n\nIf a sharp stem pokes out through the cotton, do not pull it out. Pulling the feather out stretches the small gap between the threads so more feathers escape from the same spot. Pinch the feather from the back side of the fabric to draw it gently back inside, then rub the cotton with your thumb to close the tiny gap.",
+        "image": "/images/articles/how-to-choose-a-feather-duvet-detail.jpg",
+        "imageAlt": "Close-up of white 100% cotton cambric baffle-box stitching and double-stitched piped edges on a feather duvet",
+        "imageCaption": "Baffle-box cotton pockets and double-stitched piped edges help prevent cold lines and stop sharp feather quills working loose."
+      },
+      {
+        "level": "h3",
+        "heading": "Dust Mite Allergies and Ethical Labels",
+        "body": "Many people with asthma or morning sneezing avoid feather and down bedding because they assume birds cause their symptoms. True feather allergies are uncommon. Most blocked noses in bed come from house dust mites feeding on shed skin flakes inside warm, damp bedding. Loose synthetic covers let mites move inside the filling easily.\n\nLook for the Nomite mark on the sewn corner tag. A Nomite duvet uses a tightly woven cotton casing that physically blocks house dust mites from entering the feathers, making natural bedding a good hypoallergenic option for most people. On the same label, check for the Responsible Down Standard (RDS) or DOWNPASS mark to confirm the feathers came from audited food-industry farms without live-plucking."
+      },
+      {
+        "level": "h2",
+        "heading": "Washing and Drying a Feather Duvet Safely",
+        "body": "Feather quilts do not need washing every month. Washing too often strips the natural oils that keep feathers springy. Airing the quilt by an open bedroom window for an hour on a dry weekend and washing your cotton duvet covers weekly keeps it fresh so it only needs a full wash once or twice a year.\n\nBefore putting a duvet into your home washing machine, check the size of your drum. Wet feathers absorb a lot of water and become very heavy. A 10.5 tog single duvet usually fits a standard 7 kg home machine. A thick feather duvet double or a winter king size feather duvet will fill a small drum too tightly, stopping water from rinsing soap out of the middle. For anything larger than a light double, use an 8 kg to 10 kg drum or use a local launderette with large commercial machines.\n\nA brand-new duvet can have a faint earthy smell when you first open the sealed plastic bag. That faint smell comes from harmless natural oils trapped inside the packaging. Give the duvet a good shake outdoors or leave it in a room with open windows for one or two days and the smell clears away. A strong wet dog smell after washing means dampness stayed trapped inside the middle pockets, allowing mildew to grow. Re-washing with an extra rinse and drying all the way through removes it.",
+        "bullets": [
+          "Check every seam for small tears before washing so wet feathers do not spill inside the drum",
+          "Wash at 30 to 40 degrees Celsius on a gentle cycle with a small amount of non-biological detergent or down wash",
+          "Do not use fabric softener because waxy coatings clump feathers together and reduce natural breathability and moisture wicking",
+          "Run an extra rinse cycle at the end so no soap stays trapped inside the filling",
+          "Never hang a wet feather duvet outside on a washing line in cool British weather because the centre stays damp for days and grows mildew",
+          "Dry it in a tumble dryer on low heat with three clean tennis balls or wool dryer balls to break up wet clumps",
+          "Stop the dryer every 30 minutes for quick plumping and check the thickest inner squares until every pocket feels light and dry"
+        ]
+      },
+      {
+        "level": "h2",
+        "heading": "Common Feather Duvet Questions",
+        "body": "Short answers to frequent questions about owning and washing a feather duvet."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How long does a good feather duvet last?",
+        "answer": "A well-made feather duvet lasts 7 to 10 years with regular airing and clean duvet covers."
+      },
+      {
+        "question": "Why do quills keep poking through my duvet?",
+        "answer": "The outer cotton weave is too loose or worn, so push stray stems back inside instead of pulling them."
+      },
+      {
+        "question": "Is an 85/15 duck feather duvet warm enough for winter?",
+        "answer": "Yes, a 10.5 or 13.5 tog duck feather blend stays very warm if you like a heavier quilt."
+      },
+      {
+        "question": "Can I wash a king size feather duvet at home?",
+        "answer": "Only in a 9 kg or 10 kg drum, otherwise use a large launderette machine."
+      },
+      {
+        "question": "Do feather duvets make dust mite allergies worse?",
+        "answer": "No, Nomite-certified cotton casings are woven too tightly for house dust mites to get inside."
+      },
+      {
+        "question": "Which tog rating works best all year in the UK?",
+        "answer": "A 10.5 tog fits most heated UK homes, while a clip-together 4.5 and 9 tog set covers all seasons."
+      }
+    ]
+  },
+  {
     "id": "how-to-pick-the-best-mattress-topper",
     "title": "Pick the Best Mattress Topper for Your Bed",
     "slug": "how-to-pick-the-best-mattress-topper",
@@ -98,7 +241,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "Comparing the Five Main Topper Materials",
-        "body": "Different fillings change how hot you feel, how easily you turn over, plus how long the topper lasts before going flat.\n\nA memory foam mattress topper is great for sore joints because foam softens with your body heat, moulding around your shape. An orthopaedic mattress topper made from heavy foam fills the hollow in your lower back, bringing steady lower back pain relief. Foam also stops movement from travelling across the bed, so your partner can turn over without waking you up.\n\nA natural latex mattress topper is springy and pushes back straight away. Unlike memory foam, latex lets you roll over easily without feeling stuck. Latex stays cool, resists dust mites, plus lasts twice as long as cheap synthetic foam.\n\nIf you dislike foam completely, a wool mattress topper or a feather and down mattress topper adds a soft layer of natural padding. Wool is brilliant for stopping night sweats because it lets air circulate, keeping you warm in winter and cool in summer. A cheap microfibre mattress topper or hollowfibre mattress topper feels soft for a few weeks, but the synthetic stuffing packs down flat quickly, offering very little help for a painful back.",
+        "body": "Different fillings change how hot you feel, how easily you turn over, plus how long the topper lasts before going flat.\n\nA memory foam mattress topper is great for sore joints because foam softens with your body heat, moulding around your shape. An orthopaedic mattress topper made from heavy foam fills the hollow in your lower back, bringing steady lower back pain relief. Foam also stops movement from travelling across the bed, so your partner can turn over without waking you up.\n\nA natural latex mattress topper is springy and pushes back straight away. Unlike memory foam, latex lets you roll over easily without feeling stuck. Latex stays cool, resists dust mites, plus lasts twice as long as cheap synthetic foam.\n\nIf you dislike foam completely, a wool mattress topper or a feather and down mattress topper adds a soft layer of natural padding. If you want matching natural bedding over your bed as well, read our guide to [feather duvet ratios and UK sizes](/how-to-choose-a-feather-duvet) for breathable year-round warmth. Wool is brilliant for stopping night sweats because it lets air circulate, keeping you warm in winter and cool in summer. A cheap microfibre mattress topper or hollowfibre mattress topper feels soft for a few weeks, but the synthetic stuffing packs down flat quickly, offering very little help for a painful back.",
         "table": {
           "headers": [
             "Material Type",
