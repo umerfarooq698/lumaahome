@@ -67,6 +67,92 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "living-room-wallpaper-ideas-uk",
+    "title": "Living Room Wallpaper Ideas, Colours and Finish",
+    "slug": "living-room-wallpaper-ideas-uk",
+    "category": "living-room",
+    "author": "Marcus Cole",
+    "date": "2026-12-02",
+    "readTime": "9 min read",
+    "image": "/images/articles/living-room-wallpaper-ideas-uk-hero.jpg",
+    "heroImage": "/images/articles/living-room-wallpaper-ideas-uk-hero.jpg",
+    "heroImageAlt": "A bright British living room with textured pale neutral wallpaper on the chimney breast and natural oak furniture in daylight",
+    "detailImage": "/images/articles/living-room-wallpaper-ideas-uk-detail.jpg",
+    "excerpt": "Plan living room wallpaper colours for UK light, calculate standard 10.05m rolls with pattern repeats, pick durable hallway finishes, or prep plaster.",
+    "metaDescription": "Plan living room wallpaper colours for UK light, calculate standard 10.05m rolls with pattern repeats, pick durable hallway finishes, or prep plaster.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "A roll of living room wallpaper can look lovely under bright shop lights, then look completely wrong on your lounge wall at four o'clock on a grey November afternoon. Most wallpaper mistakes happen because we pick patterns from a small phone screen without checking the light in the room, reading the roll backing, or thinking about how the lounge opens into the hall.\n\nBefore you order a single roll, spend ten minutes looking at your actual walls. Daylight direction, bumpy plaster, pattern waste, or wipe-clean ratings make a much bigger difference than whatever print is popular this month."
+      },
+      {
+        "level": "h2",
+        "heading": "How UK Daylight Changes Wallpaper Colours",
+        "body": "Tape two or three big A4 samples straight onto the wall and live with them for a full day. Look at them over morning coffee, again around three in the afternoon, then once the lamps come on at night. Daylight from the east makes pale colours look sharp in the morning, while warm evening bulbs pull yellow and brown tones out of almost any light print.\n\nIf your lounge faces north, it gets cool flat light for most of the year. Putting cold grey living room wallpaper on a north-facing wall often makes the room feel chilly. If you love grey wallpaper in a darker space, go for a warmer greige base or a soft light grey wallpaper with a woven surface so your table lamps warm it up. Even pale shades like light grey wallpaper or wallpaper gray white stripes can turn surprisingly icy once the sun moves behind the house, so never trust a phone screen without holding a paper swatch up to your wall.\n\nSouth-facing lounges get strong afternoon sun that can bleach out very pale patterns. That's where deeper blue living room wallpaper really works, especially slate, denim, or navy next to off-white skirting boards. If you want an easy colour that behaves well in almost any room, warm neutral wallpaper in oatmeal, sand, or stone sits nicely behind oak furniture and framed pictures.\n\nMost living room wallpaper ideas 2026 have moved away from shiny metallic prints toward flat matte finishes that look like raw linen texture, woven grasscloth, or chalky plaster. Matte paper is far more forgiving on older British walls too. Glossy wallpaper catches sideways sunlight and shows up every single lump and dent in old plaster."
+      },
+      {
+        "level": "h2",
+        "heading": "One Feature Wall or All Four Walls",
+        "body": "Sooner or later, every set of living room wallpaper ideas brings you to the same choice. Do you paper just one wall or cover the whole room?\n\nA living room wallpaper feature wall works best when your room already has a natural main wall, like a chimney breast, deep alcoves beside the fireplace, or the wide wall behind the sofa. A feature wall living room wallpaper lets you enjoy a bold leaf print, botanical print, or nature room wallpaper without making a modest lounge feel boxed in. Just pick one soft shade out of the print and paint the other three walls to match. If you need help pairing matte paint tones with room daylight, check our notes on [living room paint colours and interior styles](/interior-design-styles-and-living-room-paints). Leaving three walls bright white next to one dark patterned chimney breast makes the room look split in half.\n\nPapering all four walls makes more sense with modern living room wallpaper in small geometric shapes, gentle stripes, or plain grasscloth weaves. Taking the same paper right around the room removes sharp colour jumps in the corners, which often makes a small lounge feel wider.\n\nCeiling height matters just as much as the pattern itself when you're testing wallpaper ideas lounge room walls can actually hold. High Victorian ceilings take big florals and wide stripes without blinking. Lower 2.3-metre ceilings in newer houses usually look better with medium prints or plain linen texture so a giant leaf doesn't get sliced in half right above the skirting board.\n\nIf you're stuck on wall paper ideas for lounge walls that already hold a big TV, curtains, or tall bookcases, stand back and look at how much bare wall is really left. A busy living room wallpaper design gets chopped into messy scraps behind heavy furniture. In a full room, a classy living room wallpaper with fine woven texture or thin vertical stripes looks much cleaner than a huge wall mural."
+      },
+      {
+        "level": "h2",
+        "heading": "Linking the Lounge to Hallways, Stairs and Bedrooms",
+        "body": "In most UK houses, you leave the lounge door open and look straight out into the hall or up the staircase. Picking totally unrelated colours for next-door rooms makes a house feel choppy. Sharing one base shade across your downstairs wallpaper ideas lets the rooms flow naturally without looking identical."
+      },
+      {
+        "level": "h3",
+        "heading": "Tough Papers for Hallways and Stairs",
+        "body": "Living room walls barely get touched, whereas hallways get clipped by coats, school bags, prams, or muddy dogs every week. Thin unsealed paper looks battered within months by a front door. When you're picking hallway wallpaper ideas, flip the roll over and check the wave icons on the label before falling for the print. One wave means spongeable only, two waves mean washable, three waves mean extra washable, while waves with a little brush mean scrubbable.\n\nFor busy corridors, stick to extra washable or scrubbable finishes. Heavyweight vinyl or non-woven vinyl-coated hallway wallpaper lets you wipe muddy marks off with a damp sponge and mild soapy water without rubbing the ink away. If your stairwell plaster has hairline cracks or knocks from moving beds upstairs, thick paintable wallpaper or blown vinyl painted in tough eggshell covers dents and repaints easily years later.\n\nIf you've ever balanced on a ladder hanging wall paper for stairs, you'll know how awkward wet slippery sheets feel above a banister. Paste-the-wall non-woven rolls make fitting wallpaper for the stairs much safer because you roll paste straight onto the wall and carry dry strips up the steps. Medium patterns or lightly textured prints work best for wallpaper for hallways and stairs because they hide smudges around light switches far better than flat pale paper."
+      },
+      {
+        "level": "h3",
+        "heading": "Softer Finishes for Upstairs Bedrooms",
+        "body": "Upstairs walls don't take coat scuffs, so you can drop back to soft matte sheets for bedroom wallpaper. You can carry a lighter version of your downstairs colour straight into your wall paper design ideas for bedroom walls too. If your lounge uses soft sage or slate blue, a paler version behind your headboard keeps the whole house feeling calm.\n\nLeave thick shiny vinyl out of sleeping spaces. Breathable non-woven paper copes better with overnight condensation and won't bounce harsh glare off bedside lamps."
+      },
+      {
+        "level": "h2",
+        "heading": "Paste the Wall vs Paste the Paper on British Walls",
+        "body": "Every UK wallpaper insert tells you whether the backing is non-woven (paste the wall) or traditional paper (paste the paper). Checking that one line before you buy can save you half a weekend.\n\nWith paste the wall non-woven rolls, you roll ready-mixed wallpaper adhesive straight onto the plaster using a medium-pile roller and hang dry paper straight off the roll. You don't need a long pasting table blocking the sofa. Because non-woven fibres don't swell when wet, you avoid seam shrinkage, which is that annoying thin white line opening between drops after wet paper dries. Most non-woven rolls are dry-strippable too, meaning full sheets peel off cleanly years later without dragging out a wallpaper steamer.\n\nTraditional paste the paper rolls still turn up on vintage-style botanical prints and cheaper patterns. You brush paste onto each cut drop on a pasting table and fold it loosely for the exact booking time on the label, usually five to ten minutes, so the paper stretches before hitting the wall. Rush that wait and bubbles pop up as the paper expands on the plaster. Leave it soaking too long and the wet sheet tears the second you trim around a plug socket.\n\nNever hang paper straight over damp walls or cold outside masonry showing condensation stains. Normal wallpaper paste grows mould behind the sheet and lifts the seams in weeks. Fix leaking gutters or boost room airflow first, then seal dry stains with a proper stain blocker or damp-proof lining paper. On bumpy older plaster, hanging horizontal lining paper like heavy fibreliner underneath your top paper stops old cracks showing through your finished wall.\n\nOlder British houses almost never have dead-straight corners. Don't line your first drop up against a door frame or corner because a five-millimetre lean throws the whole wall crooked by strip three. Use a plumb line or spirit level to draw a faint pencil guide one roll width in from the corner, hang your first strip straight along that line, then trim the spare edge neatly into the corner. Always switch off the plug circuit at the fuse box before loosening socket faceplates to tuck paper cleanly behind the plastic trim. Slide long drops behind wall radiators with a narrow radiator roller instead of hacking messy holes around the brackets.",
+        "image": "/images/articles/living-room-wallpaper-ideas-uk-detail.jpg",
+        "imageAlt": "Close-up of matte textured oatmeal non-woven wallpaper seam neatly aligned above an off-white painted skirting board",
+        "imageCaption": "Non-woven matte wallpaper holds tight, clean seams without shrinking back above painted skirting boards."
+      },
+      {
+        "level": "h2",
+        "heading": "Working Out UK Rolls and Pattern Repeats",
+        "body": "Running half a strip short on Sunday afternoon is miserable because wallpaper shades vary slightly between print runs. Every roll carries a batch number on the insert. Always check that every roll in your basket shares the exact same batch number so one side of your chimney breast doesn't look slightly paler than the other.\n\nA standard UK roll is 53 cm wide by 10.05 metres long. How many usable strips you get depends on the pattern match symbol on the tag. Free match papers use plain weaves or random textures with zero alignment waste, usually giving four full drops per roll on a standard 2.4-metre UK wall. Straight match papers line the pattern up level across every seam, so you add one pattern repeat to each drop when working out your order. Half-drop match papers step the design diagonally by half a repeat on every second strip, which creates a lot more offcut waste and often drops a standard roll down to three usable strips.\n\nTake a typical UK lounge feature wall measuring 3.6 metres wide by 2.4 metres tall. Divide 3.6 metres by the 0.53-metre roll width and you get 6.79, so you need 7 vertical drops. With a 53 cm half-drop pattern repeat and 10 cm allowed for top and bottom trimming, each drop uses roughly 3.0 metres of paper. One 10.05-metre roll gives you 3 full drops, so 7 drops need 3 rolls plus 1 spare unopened roll from the same dye lot for cutting slips or future patches. Almost every UK DIY shop refunds unopened rolls, so grabbing one spare roll is always easier than trying to track down a matching batch months later."
+      },
+      {
+        "level": "h2",
+        "heading": "Common Living Room Wallpaper Questions",
+        "body": "Short answers to questions people ask most before papering UK rooms."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How many rolls of wallpaper do I need for one UK feature wall?",
+        "answer": "Most 3.5 to 4 metre wide lounge walls need 3 standard UK rolls with 1 spare roll from the same batch."
+      },
+      {
+        "question": "Is paste the wall wallpaper better than traditional paper?",
+        "answer": "Yes, paste the wall non-woven paper hangs faster without a pasting table and won't shrink at the seams."
+      },
+      {
+        "question": "Can you put wallpaper over slightly damp living room walls?",
+        "answer": "No, always fix the damp first because trapped moisture grows mould and lifts seams off the plaster."
+      },
+      {
+        "question": "Which wallpaper finish lasts longest on hallways and stairs?",
+        "answer": "Scrubbable heavyweight vinyl or non-woven vinyl-coated paper handles scuffs and wipes clean best on busy stairs."
+      },
+      {
+        "question": "Does dark wallpaper make a small living room look smaller?",
+        "answer": "Not if you match the woodwork and use warm lamps, though busy high-contrast prints can feel cramped."
+      }
+    ]
+  },
+  {
     "id": "how-to-choose-a-feather-duvet",
     "title": "Feather Duvet Ratios, UK Sizes and Washing Care",
     "slug": "how-to-choose-a-feather-duvet",
@@ -940,7 +1026,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Styling Feature Chimney Breast Alcove Walls",
-        "body": "A central fireplace breast serves as a primary visual anchor. Precision feature chimney breast styling uses paint two shades deeper than flanking walls to add depth. A statement accent wall layout around the fireplace separates long rectangular rooms effectively. Flank the fireplace with acoustic wall panelling slats to absorb sound reverb plus mount unlacquered brass hardware accents on wall lights to reflect warm lamplight against dark paint. For built-in shelving ideas, read our joinery notes on [living room storage cabinets and alcove joinery](/choosing-quality-living-room-storage-cabinets)."
+        "body": "A central fireplace breast serves as a primary visual anchor. Precision feature chimney breast styling uses paint two shades deeper than flanking walls to add depth. A statement accent wall layout around the fireplace separates long rectangular rooms effectively. Flank the fireplace with acoustic wall panelling slats to absorb sound reverb plus mount unlacquered brass hardware accents on wall lights to reflect warm lamplight against dark paint. For built-in shelving ideas, read our joinery notes on [living room storage cabinets and alcove joinery](/choosing-quality-living-room-storage-cabinets). If you prefer textured paper across the chimney breast instead of paint, see our practical notes on [living room wallpaper ideas and finishes](/living-room-wallpaper-ideas-uk)."
       },
       {
         "level": "h3",

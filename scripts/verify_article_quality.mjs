@@ -133,7 +133,21 @@ export const BANNED_AI_WORDS = [
   "genuinely",
   "grounded",
   "three-dimensional",
-  "verifies", "verify"
+  "verifies", "verify",
+  "subtle", "subtly",
+  "stark",
+  "muted",
+  "heritage",
+  "delicate",
+  "alongside",
+  "adjoining",
+  "orientation",
+  "motif", "motifs",
+  "backdrop",
+  "crisp",
+  "effortless",
+  "immersive",
+  "dramatic"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -208,7 +222,20 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bdon'?t panic\b/i, label: "don't panic" },
   { pattern: /\bsteer clear of\b/i, label: "steer clear of" },
   { pattern: /\bbe honest about\b/i, label: "be honest about" },
-  { pattern: /\bwithout hassle\b/i, label: "without hassle" }
+  { pattern: /\bwithout hassle\b/i, label: "without hassle" },
+  { pattern: /\bfocal point\b/i, label: "focal point" },
+  { pattern: /\bbalanced warmth\b/i, label: "balanced warmth" },
+  { pattern: /\bquiet (colour|color|stripes|tone|tones)\b/i, label: "quiet colour/stripes" },
+  { pattern: /\bties the (house|room|space) together\b/i, label: "ties the house together" },
+  { pattern: /\bchasing (short-lived )?trends\b/i, label: "chasing trends" },
+  { pattern: /\bdecorating regrets\b/i, label: "decorating regrets" },
+  { pattern: /\blean away from\b/i, label: "lean away from" },
+  { pattern: /\bwrestling with\b/i, label: "wrestling with" },
+  { pattern: /\bclassic diy headache\b/i, label: "classic DIY headache" },
+  { pattern: /\bhunting for\b/i, label: "hunting for" },
+  { pattern: /\bharsh colour breaks\b/i, label: "harsh colour breaks" },
+  { pattern: /\bdecides how messy\b/i, label: "decides how messy" },
+  { pattern: /\bwrap the whole room\b/i, label: "wrap the whole room" }
 ];
 
 export function verifyArticle(article) {
