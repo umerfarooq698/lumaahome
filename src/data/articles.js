@@ -76,7 +76,7 @@ export const ARTICLES = [
     "readTime": "9 min read",
     "image": "/images/articles/living-room-wallpaper-ideas-uk-hero.jpg",
     "heroImage": "/images/articles/living-room-wallpaper-ideas-uk-hero.jpg",
-    "heroImageAlt": "A bright British living room with textured pale neutral wallpaper on the chimney breast and natural oak furniture in daylight",
+    "heroImageAlt": "A bright living room with patterned botanical floral feature wall wallpaper behind a neutral sofa and a matching painted grey side wall",
     "detailImage": "/images/articles/living-room-wallpaper-ideas-uk-detail.jpg",
     "excerpt": "Plan living room wallpaper colours for UK light, calculate standard 10.05m rolls with pattern repeats, pick durable hallway finishes, or prep plaster.",
     "metaDescription": "Plan living room wallpaper colours for UK light, calculate standard 10.05m rolls with pattern repeats, pick durable hallway finishes, or prep plaster.",
