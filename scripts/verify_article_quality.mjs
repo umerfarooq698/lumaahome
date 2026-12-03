@@ -147,7 +147,16 @@ export const BANNED_AI_WORDS = [
   "crisp",
   "effortless",
   "immersive",
-  "dramatic"
+  "dramatic",
+  "real-world",
+  "trade-off", "trade-offs",
+  "recessed",
+  "strictly",
+  "sliver",
+  "neaten",
+  "beforehand",
+  "compromise", "compromises",
+  "uniform"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -171,7 +180,7 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bthe biggest mistake\b/i, label: "the biggest mistake" },
   { pattern: /\bmany people wonder\b/i, label: "many people wonder" },
   { pattern: /\bif you want to know\b/i, label: "if you want to know" },
-  { pattern: /\bwhether you are\b/i, label: "whether you are" },
+  { pattern: /\bwhether you(?:'re| are)\b/i, label: "whether you are/you're" },
   { pattern: /\bcomes down to\b/i, label: "comes down to" },
   { pattern: /\bin today'?s (fast-paced|world|market|modern)\b/i, label: "in today's world" },
   { pattern: /\bnot only\b.*?\bbut also\b/i, label: "not only ... but also" },
@@ -180,7 +189,7 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bwhen it comes to\b/i, label: "when it comes to" },
   { pattern: /\bit is worth (noting|remembering|mentioning)\b/i, label: "it is worth noting/remembering" },
   { pattern: /\bit is (important|essential|crucial|vital) to (remember|note|keep in mind)\b/i, label: "it is important/essential to note" },
-  { pattern: /\bkeep in mind that\b/i, label: "keep in mind that" },
+  { pattern: /\bkeep\b.{0,35}\bin mind\b/i, label: "keep ... in mind" },
   { pattern: /\bever wondered\b/i, label: "ever wondered" },
   { pattern: /\bwith a little planning\b/i, label: "with a little planning" },
   { pattern: /\bwith just a few\b/i, label: "with just a few" },
@@ -235,7 +244,22 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bhunting for\b/i, label: "hunting for" },
   { pattern: /\bharsh colour breaks\b/i, label: "harsh colour breaks" },
   { pattern: /\bdecides how messy\b/i, label: "decides how messy" },
-  { pattern: /\bwrap the whole room\b/i, label: "wrap the whole room" }
+  { pattern: /\bwrap the whole room\b/i, label: "wrap the whole room" },
+  { pattern: /\bhidden traps?\b/i, label: "hidden trap(s)" },
+  { pattern: /\bglossy product pages\b/i, label: "glossy product pages" },
+  { pattern: /\bthe downside is simple\b/i, label: "the downside is simple" },
+  { pattern: /\bthe biggest misunderstanding\b/i, label: "the biggest misunderstanding" },
+  { pattern: /\bthe fastest way to\b/i, label: "the fastest way to" },
+  { pattern: /\bthe easiest habit\b/i, label: "the easiest habit" },
+  { pattern: /\bvanish(es)? into\b/i, label: "vanish into" },
+  { pattern: /\bwithout wrecking\b/i, label: "without wrecking" },
+  { pattern: /\bthere is a big catch\b/i, label: "there is a big catch" },
+  { pattern: /\bdiy sheets\b/i, label: "DIY sheets" },
+  { pattern: /\bcalming echo\b/i, label: "calming echo" },
+  { pattern: /\bout of sight\b/i, label: "out of sight" },
+  { pattern: /\bblend(s)? straight into\b/i, label: "blend straight into" },
+  { pattern: /\bleave it untouched\b/i, label: "leave it untouched" },
+  { pattern: /\bstill, plenty of\b/i, label: "still, plenty of" }
 ];
 
 export function verifyArticle(article) {

@@ -67,6 +67,112 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "slat-wall-panels-uk-sizes-sound-and-care",
+    "title": "Slat Wall Panels Sizes, Sound, Fitting and Care",
+    "slug": "slat-wall-panels-uk-sizes-sound-and-care",
+    "category": "living-room",
+    "author": "Oliver Sinclair",
+    "date": "2026-12-03",
+    "readTime": "10 min read",
+    "image": "/images/articles/slat-wall-panels-uk-sizes-sound-and-care-hero.jpg",
+    "heroImage": "/images/articles/slat-wall-panels-uk-sizes-sound-and-care-hero.jpg",
+    "heroImageAlt": "Natural oak acoustic slat wall panels fitted behind a sofa in a bright British living room",
+    "detailImage": "/images/articles/slat-wall-panels-uk-sizes-sound-and-care-detail.jpg",
+    "excerpt": "Check how UK 2400mm x 600mm slat wall panels handle room echo, damp walls, radiator heat, battens vs grab adhesive, plug sockets, or weekly dust care.",
+    "metaDescription": "Check how UK 2400mm x 600mm slat wall panels handle room echo, damp walls, radiator heat, battens vs grab adhesive, plug sockets, or weekly dust care.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "Vertical wooden slat wall panels show up in British living rooms, hallways, or home offices all over the country now. They change a plain painted wall in a few hours and look tidy behind a TV or headboard. Even so, lots of people buy four tall boards before checking what they actually do for noise, how they behave on cold UK brick walls, or how hard they are to pull off plasterboard later.\n\nIf you plan to put up a single slat wall panel strip or cover a whole lounge wall, reading up on sizes, moisture, fixings, or daily cleaning first helps you avoid costly mistakes."
+      },
+      {
+        "level": "h2",
+        "heading": "Do Slat Wall Panels Really Stop Noise",
+        "body": "Lots of buyers pick up acoustic slat wall panels expecting them to block noisy neighbours through a party wall. They don't do that. Real soundproofing stops heavy noise like bass, footsteps, or loud voices passing through solid brick or stud walls, which needs dense mass and sealed gaps.\n\nWhat wood slat wall panels actually do is sound absorption inside your own room. Rooms with hard wooden floors, bare plaster, or big windows bounce voices and TV sound around, causing hollow room echo and reverberation. When sound hits the narrow spaces between the wooden strips, it travels into the soft acoustic felt backing and stops bouncing back at you.\n\nStuck flat to plaster, a normal board gives an NRC rating of roughly 0.30 to 0.65, which already makes speech clearer on calls or film nights. To get Class A acoustic absorption in a loud office or big lounge, screw the panels onto timber battens and fill the gap behind them with dense mineral wool like Rockwool. Adding wool behind the felt absorbs deeper voices much better than bare felt glued flat to a wall."
+      },
+      {
+        "level": "h2",
+        "heading": "Wood Veneer Panels vs Waterproof Bathroom Panels",
+        "body": "UK shops sell two different types of slat board that look almost the same in small online photos. Checking what sits inside the slats matters because wood fibre and plastic handle moisture in completely different ways."
+      },
+      {
+        "level": "h3",
+        "heading": "Standard Oak and Walnut Panels for Dry Rooms",
+        "body": "Most UK indoor boards measure 2400mm x 600mm, covering 1.44 square metres per sheet so they reach floor to ceiling in typical British homes without a middle join. Total panel thickness is around 18mm to 22mm, made from 10mm to 13mm wooden strips fixed onto an 8mm to 9mm mat of recycled PET felt.\n\nEach strip usually has an MDF core covered in a real wood veneer such as natural oak, smoked oak, or walnut veneer, while cheaper boards use printed foil wrap. Real veneer shows natural grain lines and feels warmer up close on a living room media wall or bedroom feature wall. Use MDF boards in dry rooms only. If you want patterned colour on the other three lounge walls beside wooden slats, check our notes on [living room wallpaper ideas and finishes](/living-room-wallpaper-ideas-uk). MDF soaks up damp air fast and swells up if water gets into the core."
+      },
+      {
+        "level": "h3",
+        "heading": "Plastic Composite Panels for Steamy Bathrooms",
+        "body": "If you want slatted walls in a bathroom, shower room, or steamy kitchen, skip MDF and buy WPC wall panels instead. WPC stands for wood-plastic composite, made from fine wood dust mixed with waterproof plastic resin. Because the whole board is sealed composite, waterproof slat panels won't swell, rot, or peel in heavy bathroom steam.\n\nThere are two downsides to know first. Most WPC boards lock together as solid or hollow plastic planks with no soft acoustic felt backing, so they bounce sound rather than cutting down room echo. Up close, the pressed wood grain also looks flatter and more repeated than real oak veneer. For wet walls or splash zones, though, WPC is the only build that lasts."
+      },
+      {
+        "level": "h2",
+        "heading": "Damp Walls and Radiators Behind Slats",
+        "body": "Cold British outside walls and winter radiators cause real damage behind wooden panelling if you mount boards in the wrong spot."
+      },
+      {
+        "level": "h3",
+        "heading": "Stopping Mould on Cold Outside Walls",
+        "body": "Every slat wall panel leaves tiny pockets of still air between the felt backing and the wall. On a cold external solid brick wall in an older UK house, warm indoor air can drift behind the board and cool against the cold brick, creating hidden moisture inside the wall gap known as interstitial condensation. Because fresh air can't move behind fixed felt, that dampness stays wet and grows black mould behind the boards.\n\nNever put panels over damp walls to hide flaking paint or brown water marks. Fix leaking gutters or improve room airflow first, then wait until the plaster is completely dry before fitting any boards. On cold outside walls that get winter condensation, leave an air gap on timber battens with breathable wall prep instead of sealing cold plaster under heavy glue."
+      },
+      {
+        "level": "h3",
+        "heading": "Leaving Space Around Radiators",
+        "body": "Mounting wooden or MDF slats right behind a hot central heating radiator makes the wood skin heat up and cool down every day from autumn to spring. Steady radiator heat dries out the thin top layer, making real wood veneer shrink, curl at the edges, or crack after a couple of winters.\n\nFitting slats tightly behind a radiator also blocks the convective airflow the metal fins need to send warm air up into the room, so your boiler burns more gas for less warmth. Stop your panels cleanly on both sides of the radiator instead, leaving open space around the valves and wall brackets."
+      },
+      {
+        "level": "h2",
+        "heading": "How to Put Up Slat Panels on UK Walls",
+        "body": "You can glue boards straight to plaster, screw them into wall studs, or build a batten frame first. The best choice depends on how flat your wall is and whether you might want to take them down later."
+      },
+      {
+        "level": "h3",
+        "heading": "Gluing to Plaster vs Screwing to Battens",
+        "body": "Many shop instructions tell you to squeeze a zig-zag of grab adhesive across the felt and press the board straight onto the wall. Strong hybrid polymer adhesive is fast on smooth flat walls and keeps the slats tight against the plaster with zero visible fixings. One problem shows up fast on older UK plaster, though. When walls wave in and out like most 1930s or Victorian rooms, glued panels curve with the wall and leave gaps along the vertical joins. Pulling glued panels off years later almost always rips big chunks of paper and gypsum straight out of plasterboard.\n\nOn fresh bare plaster, seal the dust with a watered-down mist coat first so the glue doesn't just stick to loose powder and peel off. A cleaner option is driving matte black drywall screws straight through the black felt between the slats into hidden timber studs or wall plugs. You can barely see black screw heads against dark felt, they hold heavy boards tight, while letting you unscrew the whole wall cleanly if you move house or redecorate.\n\nIf your plaster is uneven or you're building a living room media wall, screw 25mm x 38mm timber battens horizontally across the wall at 400mm to 600mm centres first. Packing behind the battens gives you a straight flat line to screw into, leaves room to hide TV cables and LED strip power boxes behind the panels, or lets you fit mineral wool behind the felt for better sound control.",
+        "image": "/images/articles/slat-wall-panels-uk-sizes-sound-and-care-detail.jpg",
+        "imageAlt": "Close-up of natural oak acoustic slat wall panel edges showing real oak wood veneer over MDF strips and dark recycled PET acoustic felt backing",
+        "imageCaption": "Natural oak veneer strips mounted on thick dark recycled PET felt backing soften room echo and hide black drywall screw heads."
+      },
+      {
+        "level": "h3",
+        "heading": "Cutting Panels, Plug Sockets and Heavy TVs",
+        "body": "Don't screw panels up ten minutes after the delivery van pulls away. Lay every slat wall panel flat in the room for 24 to 48 hours so the MDF and veneer adjust to your indoor heat and moisture. Skipping acclimatisation is a common reason panels shrink slightly and open thin gaps a week later.\n\nAlways mark a vertical plumb line with a long spirit level before fitting board number one. Older British rooms rarely have straight corners, so pushing your first board against a leaning corner tilts every slat across the whole wall. Measure the full wall width first too so you don't end up cutting a tiny thin strip for the last corner.\n\nWhen cutting height to fit under coving or above skirting, stick low-tack masking tape right over your pencil line and saw slowly with a fine-tooth saw. The tape stops real oak veneer from chipping along the cut edge. For width cuts, slice straight through the recycled PET felt from the back using a sharp utility knife along a metal ruler. Around light switches and plug sockets, turn the ring circuit off at the fuse box. Mark the socket outline onto the back of the felt, then cut the opening cleanly with a multi-tool or jigsaw.\n\nIf you plan to hang a heavy TV, floating shelf, or big mirror on a panelled wall, never let thin MDF slats or soft felt carry that load. Screw the metal TV bracket straight onto solid brick or timber studs first and cut the panels neatly up to it, or drill long coach bolts right through the panel into solid wall behind using spacers so tightening the bolts doesn't squash the felt.\n\nLeave a small 3mm to 5mm expansion gap at the ceiling and skirting board so natural wood movement won't push the slats out of shape during humid summers. Finish open side edges with a matching end trim or fill tiny plaster edges using paintable decorators caulk."
+      },
+      {
+        "level": "h2",
+        "heading": "How to Clean Dust Between Wooden Slats",
+        "body": "Each vertical wooden strip makes a narrow ledge and groove where normal house dust or pet hair builds up much faster than on flat paint. After a few months without cleaning, grey lint shows up clearly against black felt, especially near sunny windows.\n\nRunning a soft vacuum brush attachment down the grooves from top to bottom once a week clears almost all dust in two minutes. For finger marks near hallways or light switches, wipe the wooden face using a barely damp microfibre cloth and mild soapy water, then dry it right away. Never spray wet polish onto MDF slats or soak the felt backing. Avoid bleach or rough scouring pads even on waterproof WPC panels so you don't scratch the wood-effect finish."
+      },
+      {
+        "level": "h2",
+        "heading": "Common Slat Wall Panel Questions",
+        "body": "Short answers to frequent questions UK homeowners ask before fitting wooden slat panelling."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do acoustic slat wall panels block noisy neighbours through a party wall?",
+        "answer": "No, they absorb echo inside your own room rather than soundproofing heavy noise from next door."
+      },
+      {
+        "question": "Can I put standard MDF slat wall panels in a bathroom?",
+        "answer": "No, bathroom steam makes MDF swell and warp, so choose waterproof WPC composite panels instead."
+      },
+      {
+        "question": "How many 2400mm x 600mm panels do I need for a 3-metre wide wall?",
+        "answer": "Five standard 600mm wide panels cover a 3-metre wall cleanly from floor to ceiling."
+      },
+      {
+        "question": "Should I glue or screw slat wall panels to plasterboard?",
+        "answer": "Black drywall screws into studs or timber battens hold securely and avoid tearing plasterboard off later."
+      },
+      {
+        "question": "Do slat wall panels cause damp or mould behind the wall?",
+        "answer": "Only if fitted over wet plaster or cold external brick walls where trapped condensation cannot dry out."
+      }
+    ]
+  },
+  {
     "id": "living-room-wallpaper-ideas-uk",
     "title": "Living Room Wallpaper Ideas, Colours and Finish",
     "slug": "living-room-wallpaper-ideas-uk",
@@ -93,7 +199,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "One Feature Wall or All Four Walls",
-        "body": "Sooner or later, every set of living room wallpaper ideas brings you to the same choice. Do you paper just one wall or cover the whole room?\n\nA living room wallpaper feature wall works best when your room already has a natural main wall, like a chimney breast, deep alcoves beside the fireplace, or the wide wall behind the sofa. A feature wall living room wallpaper lets you enjoy a bold leaf print, botanical print, or nature room wallpaper without making a modest lounge feel boxed in. Just pick one soft shade out of the print and paint the other three walls to match. If you need help pairing matte paint tones with room daylight, check our notes on [living room paint colours and interior styles](/interior-design-styles-and-living-room-paints). Leaving three walls bright white next to one dark patterned chimney breast makes the room look split in half.\n\nPapering all four walls makes more sense with modern living room wallpaper in small geometric shapes, gentle stripes, or plain grasscloth weaves. Taking the same paper right around the room removes sharp colour jumps in the corners, which often makes a small lounge feel wider.\n\nCeiling height matters just as much as the pattern itself when you're testing wallpaper ideas lounge room walls can actually hold. High Victorian ceilings take big florals and wide stripes without blinking. Lower 2.3-metre ceilings in newer houses usually look better with medium prints or plain linen texture so a giant leaf doesn't get sliced in half right above the skirting board.\n\nIf you're stuck on wall paper ideas for lounge walls that already hold a big TV, curtains, or tall bookcases, stand back and look at how much bare wall is really left. A busy living room wallpaper design gets chopped into messy scraps behind heavy furniture. In a full room, a classy living room wallpaper with fine woven texture or thin vertical stripes looks much cleaner than a huge wall mural."
+        "body": "Sooner or later, every set of living room wallpaper ideas brings you to the same choice. Do you paper just one wall or cover the whole room?\n\nA living room wallpaper feature wall works best when your room already has a natural main wall, like a chimney breast, deep alcoves beside the fireplace, or the wide wall behind the sofa. A feature wall living room wallpaper lets you enjoy a bold leaf print, botanical print, or nature room wallpaper without making a modest lounge feel boxed in. Just pick one soft shade out of the print and paint the other three walls to match. If you need help pairing matte paint tones with room daylight, check our notes on [living room paint colours and interior styles](/interior-design-styles-and-living-room-paints). Leaving three walls bright white next to one dark patterned chimney breast makes the room look split in half.\n\nPapering all four walls makes more sense with modern living room wallpaper in small geometric shapes, gentle stripes, or plain grasscloth weaves. Taking the same paper right around the room removes sharp colour jumps in the corners, which often makes a small lounge feel wider.\n\nCeiling height matters just as much as the pattern itself when you're testing wallpaper ideas lounge room walls can actually hold. High Victorian ceilings take big florals and wide stripes without blinking. Lower 2.3-metre ceilings in newer houses usually look better with medium prints or plain linen texture so a giant leaf doesn't get sliced in half right above the skirting board.\n\nIf you're stuck on wall paper ideas for lounge walls that already hold a big TV, curtains, or tall bookcases, stand back and look at how much bare wall is really left. A busy living room wallpaper design gets chopped into messy scraps behind heavy furniture. In a full room, a classy living room wallpaper with fine woven texture or thin vertical stripes looks much cleaner than a huge wall mural. If you're weighing up timber strips instead of patterned paper behind a television, read our notes on [slat wall panels, sizes and fitting](/slat-wall-panels-uk-sizes-sound-and-care) first."
       },
       {
         "level": "h2",
