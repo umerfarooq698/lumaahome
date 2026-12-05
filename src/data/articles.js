@@ -67,6 +67,94 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "corner-wardrobe-sizes-depth-doors-uk",
+    "title": "Planning a Corner Wardrobe in a British Bedroom",
+    "slug": "corner-wardrobe-sizes-depth-doors-uk",
+    "category": "bedroom",
+    "author": "Sarah Jenkins",
+    "date": "2026-12-05",
+    "readTime": "10 min read",
+    "image": "/images/articles/corner-wardrobe-sizes-depth-doors-uk-hero.jpg",
+    "heroImage": "/images/articles/corner-wardrobe-sizes-depth-doors-uk-hero.jpg",
+    "heroImageAlt": "A white L-shaped corner wardrobe with mirrored centre door fitted in a bright British bedroom",
+    "detailImage": "/images/articles/corner-wardrobe-sizes-depth-doors-uk-detail.jpg",
+    "excerpt": "Plan a UK corner wardrobe with real tape-measure checks, IKEA PAX tilt heights, room-by-room layouts, fitted vs flat-pack costs, or cold-corner care.",
+    "metaDescription": "Plan a UK corner wardrobe with real tape-measure checks, IKEA PAX tilt heights, room-by-room layouts, fitted vs flat-pack costs, or cold-corner care.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "A corner wardrobe uses wasted space where two bedroom walls meet, giving you deep storage without blocking the bed or bedroom door. Measuring a corner unit takes more care than buying a normal two-door cupboard because ceilings, skirting boards, radiators, or window sills all get in the way. Checking the exact numbers in your own room before ordering saves a lot of trouble on delivery day."
+      },
+      {
+        "level": "h2",
+        "heading": "What to Measure Before Buying a Corner Wardrobe",
+        "body": "Shop photos make corner cupboards look simple because they sit in big flat rooms with high ceilings. Normal British bedrooms often have thick skirting, uneven wooden floors, low ceilings, or pipes running along one wall.\n\nStart with internal depth for your clothes. Standard adult wooden or plastic coat hangers measure 42 cm to 45 cm wide. Once thick winter coat sleeves sit on each side, a normal side-to-side hanging rail needs 55 cm to 58 cm of clear internal depth behind closed doors. If a shallow cupboard only gives you 45 cm or 50 cm inside, heavy jackets push against the doors so they pop open at night. On a shallow 35 cm side frame, skip sideways rails and fit front-facing pull-out rails or thin velvet hangers so clothes hang facing forward.\n\nNext, check ceiling height right inside the corner and along both wall runs because older UK floors often dip near the walls. Always go by your lowest measurement. If you plan to build tall flat-pack frames lying flat on the floor and lift them upright, allow extra room for diagonal clearance. A 236 cm tall, 58 cm deep frame fits upright under a 237 cm ceiling with hinged doors, yet lifting it up from the floor needs 244 cm to 245 cm of ceiling height. In a normal 240 cm UK bedroom, tilting a 236 cm frame hits the ceiling plaster. Shorter 201 cm frames need 202 cm upright or 210 cm to tilt up from the floor. Check your stairway turn before ordering 236 cm boxes too because narrow Victorian stairs often jam long flat-pack cartons.\n\nWrite down where every plug socket, light switch, window sill, or radiator sits on both walls so a tall panel never covers a switch or blocks heat. Check door swing room next to the bed too. A normal 50 cm wide hinged door needs at least 55 cm of clear floor in front of the cupboard so you can reach clothes easily. If your bedside table sits closer than 60 cm to the doors, choose narrower 35 cm to 40 cm doors or open end shelves so nothing bumps together. These five basic numbers help you rule out the wrong size fast.",
+        "bullets": [
+          "Most basic corner setups need at least 110 cm to 120 cm along both meeting walls before adding side cupboards",
+          "An internal depth of 55 cm to 58 cm lets normal adult coat hangers hang sideways without jamming the doors",
+          "A 236 cm deep frame needs 244 cm to 245 cm ceiling height to tilt up from the floor, or 237 cm to build upright",
+          "Sliding doors only fit on straight side runs, not the corner box itself, needing 205 cm or 240 cm ceiling height for the top rail",
+          "Adding a 4 cm to 5 cm corner filler strip on the hinge side stops pull-out drawers hitting the next door handle"
+        ]
+      },
+      {
+        "level": "h2",
+        "heading": "Corner Wardrobe Layouts for Three Types of UK Bedroom",
+        "body": "The right layout depends on how big your room is, how the ceiling slopes, or how much floor space stays free around the bed. Looking at real room types makes sorting through corner wardrobe ideas much easier."
+      },
+      {
+        "level": "h3",
+        "heading": "Small Box Rooms and Narrow Terraces",
+        "body": "In a tight UK bedroom where the bed sits close to the opposite wall, walking space matters most. An angled 45-degree corner cupboard cuts across the corner like a big triangle, holding plenty inside yet sticking out far into the floor. Most small rooms feel better with a compact small corner wardrobe in a tight l shaped corner wardrobe layout that sits flat against both walls at 90 degrees.\n\nTo avoid losing dead corner space where the two boxes meet, run one long hanging rail right into the back corner for winter coats or suitcases, then put narrow shelves along the front half for folded jumpers. If the wall beside the bedroom door is short, fit a shallow 35 cm frame there with front-facing pull-out rails.\n\nDoor colour helps keep tight rooms feeling open. A matte white corner wardrobe matches light painted walls so the tall unit feels less heavy next to the bed. Picking a corner wardrobe with mirror fronts on the middle doors reflects daylight into dark corners and saves you hanging a separate full-length mirror. Just keep glass doors facing away from messy shelves or a piled desk."
+      },
+      {
+        "level": "h3",
+        "heading": "Main Bedrooms Using an IKEA PAX Corner Setup",
+        "body": "Many UK families choose a pax corner wardrobe because modular flat-pack boxes cost around £500 to £1,500 for a full L-shape, far less than custom carpentry. With a corner wardrobe ikea builds the corner using a 58 cm deep add-on corner unit that joins standard 35 cm or 58 cm side frames in two heights, 201 cm or 236 cm.\n\nIf your ceiling measures between 237 cm and 243 cm, get someone to help you with upright assembly piece by piece right where the frame will stand, checking ceiling coving and light fittings first. Because hinged doors meet at a right angle in a corner, handles easily bang into the next door or glass panel if both open together. Snap cheap 90-degree or 110-degree hinge restrictors into the hinges so each door stops before hitting the other side, or use push-to-open latches and flat flush handles to stop door collision completely.\n\nDeep corners stay dark on winter mornings, especially if you wear lots of dark coats or trousers. Sticking a rechargeable motion-sensor LED light bar under the top shelf lights the inside corner as soon as you open the door, without hiring an electrician.\n\nSetting rail heights properly also lets you fit far more clothes inside. Double hanging rails work well for shirts, tops, or folded trousers when each rail has 95 cm to 105 cm of hanging drop. Keep one taller gap of 150 cm to 170 cm for long coats or dresses so hems stay off the bottom shelf. Leave roughly 35 cm to 40 cm of space above the highest shelf at 190 cm for [feather duvets](/how-to-choose-a-feather-duvet), bedding bags, or cabin suitcases.",
+        "image": "/images/articles/corner-wardrobe-sizes-depth-doors-uk-detail.jpg",
+        "imageAlt": "Open L-shaped corner wardrobe interior showing double hanging rails, slim velvet coat hangers, folded shelves, and warm LED lighting inside the corner",
+        "imageCaption": "Double hanging rails, neat corner shelving, and warm LED strip lighting turn deep bedroom corners into easy-to-reach storage."
+      },
+      {
+        "level": "h3",
+        "heading": "Loft Rooms and Sloping Ceilings",
+        "body": "Standard square boxes leave empty gaps under roof slopes, beside chimney breasts, or inside uneven alcoves. That is when a custom built in corner wardrobe makes real sense. In the UK, a professionally installed fitted wardrobe for a corner usually costs £2,500 to £6,000, climbing past £7,000 for custom joinery with lots of internal drawers.\n\nJoiners cut tall frames cleanly up to sloping ceilings and scribe side panels tight against crooked plaster, closing the open top dust gap that collects fluff on freestanding cupboards. In a wider loft or bright south-facing main bedroom, an angled 45-degree corner unit with a wrap-around rail or a rotating rack lets you spin coats forward easily so the deep centre triangle never goes to waste. Bright rooms with warm wooden floors also suit a matte black corner wardrobe nicely, though skip shiny gloss black doors because finger marks show up right around the handles.\n\nThe main downsides of fitted cupboards are the high price at the start and leaving them behind if you move house. If you rent or plan to move within a few years, a freestanding modular setup that you can take apart and carry with you is usually smarter."
+      },
+      {
+        "level": "h2",
+        "heading": "Dealing With Skirting Boards, Sloping Floors and Cold Corners",
+        "body": "Even a well-built wardrobe hangs badly if you ignore old British floors and cold brick walls. Thick skirting boards on sloping timber floors cause most door alignment issues. Push a flat-pack frame straight against tall UK skirting and the bottom sticks out while the top leans back. A leaning box makes doors hang crooked, leaves uneven gaps down the middle while making drawers stick.\n\nEither saw out a neat length of skirting where the wardrobe sits or scribe the back of the base plinth around the skirting shape so the back sits flat against the plaster. Check left-to-right and front-to-back with a spirit level, then pack any low floor spots under the plinth using solid plastic or hardwood furniture shims instead of folded cardboard. Once every frame sits straight and level, screw tall units into the wall with wall anchoring brackets so heavy loaded doors can never tip the cupboard forward. Match the wall fixings to your wall type. Solid brick or block takes 6 mm to 8 mm nylon plugs and 60 mm masonry screws, while hollow plasterboard walls need proper hollow-wall anchors or long wood screws driven straight into timber studs found with a stud finder. After two weeks of holding heavy winter coats, adjust the hidden hinge screws slightly with a screwdriver to fix any tiny door drop.\n\nWinter dampness is the other big issue in UK bedrooms. An external corner where two outside walls meet is usually the coldest part of the room. Pushing a wide cupboard tight against cold brick blocks warm bedroom air from reaching the plaster. Cold still air trapped behind the wardrobe drops below dew point, causing wet condensation patches that grow black mould behind clothes and along mirrored door seals.\n\nSome fitted installers skip timber backs and leave your painted bedroom wall as the back of the cupboard. Never let anyone do that on a cold outside corner. Make sure the build includes a solid back panel with a small air gap behind it, add small top vents or a vented plinth at floor level so air can move, or paint cold brick walls with anti-mould thermal paint before building. In older uninsulated terraces, a freestanding modular cupboard makes winter checks simpler because you can empty it and pull it forward once a year to clean behind it. Running a small dehumidifier during damp weeks, leaving window trickle vents open, or drying wet clothes outside the bedroom keeps corner cupboards dry all year."
+      },
+      {
+        "level": "h2",
+        "heading": "Corner Wardrobe Questions",
+        "body": "Short answers on UK corner wardrobe sizes, costs, assembly, or damp care."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much wall space does a corner wardrobe need?",
+        "answer": "Allow at least 110 cm by 110 cm along both meeting walls plus clear space for doors to swing."
+      },
+      {
+        "question": "What depth stops coat hangers jamming corner wardrobe doors?",
+        "answer": "Choose 55 cm to 58 cm internal depth so 45 cm adult hangers sit freely behind closed doors."
+      },
+      {
+        "question": "Can a 236 cm IKEA PAX frame fit in a 240 cm UK bedroom?",
+        "answer": "Yes, build it upright in place because tilting a 58 cm deep frame up needs 244 cm ceiling height."
+      },
+      {
+        "question": "How much does a built-in corner wardrobe cost in the UK?",
+        "answer": "Fitted UK corner wardrobes usually cost £2,500 to £6,000, while modular flat-pack setups cost £500 to £1,500."
+      },
+      {
+        "question": "How do you stop mould behind a wardrobe in a cold corner?",
+        "answer": "Fit a solid back panel with a vented plinth, use thermal paint on cold brick, or keep trickle vents open."
+      }
+    ]
+  },
+  {
     "id": "slat-wall-panels-uk-sizes-sound-and-care",
     "title": "Slat Wall Panels Sizes, Sound, Fitting and Care",
     "slug": "slat-wall-panels-uk-sizes-sound-and-care",
@@ -357,7 +445,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "Washing and Drying a Feather Duvet Safely",
-        "body": "Feather quilts do not need washing every month. Washing too often strips the natural oils that keep feathers springy. Airing the quilt by an open bedroom window for an hour on a dry weekend and washing your cotton duvet covers weekly keeps it fresh so it only needs a full wash once or twice a year.\n\nBefore putting a duvet into your home washing machine, check the size of your drum. Wet feathers absorb a lot of water and become very heavy. A 10.5 tog single duvet usually fits a standard 7 kg home machine. A thick feather duvet double or a winter king size feather duvet will fill a small drum too tightly, stopping water from rinsing soap out of the middle. For anything larger than a light double, use an 8 kg to 10 kg drum or use a local launderette with large commercial machines.\n\nA brand-new duvet can have a faint earthy smell when you first open the sealed plastic bag. That faint smell comes from harmless natural oils trapped inside the packaging. Give the duvet a good shake outdoors or leave it in a room with open windows for one or two days and the smell clears away. A strong wet dog smell after washing means dampness stayed trapped inside the middle pockets, allowing mildew to grow. Re-washing with an extra rinse and drying all the way through removes it.",
+        "body": "Feather quilts do not need washing every month. Washing too often strips the natural oils that keep feathers springy. Airing the quilt by an open bedroom window for an hour on a dry weekend and washing your cotton duvet covers weekly keeps it fresh so it only needs a full wash once or twice a year. Between winter seasons, store spare quilts loose in breathable cotton bags on a high top shelf inside a well-ventilated [corner wardrobe](/corner-wardrobe-sizes-depth-doors-uk) rather than squashing them flat in vacuum plastic.\n\nBefore putting a duvet into your home washing machine, check the size of your drum. Wet feathers absorb a lot of water and become very heavy. A 10.5 tog single duvet usually fits a standard 7 kg home machine. A thick feather duvet double or a winter king size feather duvet will fill a small drum too tightly, stopping water from rinsing soap out of the middle. For anything larger than a light double, use an 8 kg to 10 kg drum or use a local launderette with large commercial machines.\n\nA brand-new duvet can have a faint earthy smell when you first open the sealed plastic bag. That faint smell comes from harmless natural oils trapped inside the packaging. Give the duvet a good shake outdoors or leave it in a room with open windows for one or two days and the smell clears away. A strong wet dog smell after washing means dampness stayed trapped inside the middle pockets, allowing mildew to grow. Re-washing with an extra rinse and drying all the way through removes it.",
         "bullets": [
           "Check every seam for small tears before washing so wet feathers do not spill inside the drum",
           "Wash at 30 to 40 degrees Celsius on a gentle cycle with a small amount of non-biological detergent or down wash",

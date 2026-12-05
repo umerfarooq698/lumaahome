@@ -156,7 +156,17 @@ export const BANNED_AI_WORDS = [
   "neaten",
   "beforehand",
   "compromise", "compromises",
-  "uniform"
+  "uniform",
+  "permanence",
+  "discreet",
+  "inexpensive",
+  "cavity", "cavities",
+  "carcass",
+  "footprint",
+  "quirk", "quirks",
+  "jagged",
+  "portable",
+  "upfront"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -259,7 +269,15 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bout of sight\b/i, label: "out of sight" },
   { pattern: /\bblend(s)? straight into\b/i, label: "blend straight into" },
   { pattern: /\bleave it untouched\b/i, label: "leave it untouched" },
-  { pattern: /\bstill, plenty of\b/i, label: "still, plenty of" }
+  { pattern: /\bstill, plenty of\b/i, label: "still, plenty of" },
+  { pattern: /\bearns? its money\b/i, label: "earns its money" },
+  { pattern: /\bhonest downside\b/i, label: "honest downside" },
+  { pattern: /\bsecond pair of hands\b/i, label: "second pair of hands" },
+  { pattern: /\bwill live\b/i, label: "will live" },
+  { pattern: /\bhugs? (both|the) walls?\b/i, label: "hugs the wall" },
+  { pattern: /\bnoticeable difference\b/i, label: "noticeable difference" },
+  { pattern: /\binsist on\b/i, label: "insist on" },
+  { pattern: /\bbefore you open a single\b/i, label: "before you open a single" }
 ];
 
 export function verifyArticle(article) {
