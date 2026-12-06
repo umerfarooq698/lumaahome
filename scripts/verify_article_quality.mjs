@@ -166,7 +166,13 @@ export const BANNED_AI_WORDS = [
   "quirk", "quirks",
   "jagged",
   "portable",
-  "upfront"
+  "upfront",
+  "brassware",
+  "high-grade",
+  "purpose-made",
+  "symmetrical",
+  "noticeably",
+  "concealed"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -277,7 +283,17 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bhugs? (both|the) walls?\b/i, label: "hugs the wall" },
   { pattern: /\bnoticeable difference\b/i, label: "noticeable difference" },
   { pattern: /\binsist on\b/i, label: "insist on" },
-  { pattern: /\bbefore you open a single\b/i, label: "before you open a single" }
+  { pattern: /\bbefore you open a single\b/i, label: "before you open a single" },
+  { pattern: /\bdamp headache\b/i, label: "damp headache" },
+  { pattern: /\bcatches out\b/i, label: "catches out" },
+  { pattern: /\bevery (square metre|inch) counts\b/i, label: "every square metre/inch counts" },
+  { pattern: /\bfighting a dirty\b/i, label: "fighting a dirty" },
+  { pattern: /\bsmartest (daily )?choice\b/i, label: "smartest choice" },
+  { pattern: /\bdust traps?\b/i, label: "dust trap(s)" },
+  { pattern: /\bmagazine photos\b/i, label: "magazine photos" },
+  { pattern: /\bbrings (two|three|four) big problems\b/i, label: "brings X big problems" },
+  { pattern: /\bknees tucked\b/i, label: "knees tucked" },
+  { pattern: /\bmulti-day labour\b/i, label: "multi-day labour" }
 ];
 
 export function verifyArticle(article) {

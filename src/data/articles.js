@@ -67,6 +67,82 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "will-a-freestanding-bath-work-in-your-bathroom",
+    "title": "Will a Freestanding Bath Work in Your Bathroom",
+    "slug": "will-a-freestanding-bath-work-in-your-bathroom",
+    "category": "bathroom",
+    "author": "Eleanor Vance",
+    "date": "2026-12-06",
+    "readTime": "9 min read",
+    "image": "/images/articles/will-a-freestanding-bath-work-in-your-bathroom-hero.jpg",
+    "heroImage": "/images/articles/will-a-freestanding-bath-work-in-your-bathroom-hero.jpg",
+    "heroImageAlt": "A white freestanding bath with chrome floorstanding mixer tap sitting near a bright window in a UK bathroom",
+    "detailImage": "/images/articles/will-a-freestanding-bath-work-in-your-bathroom-detail.jpg",
+    "excerpt": "Find out which freestanding bath shape, size, tap style, or corner layout works best in a real UK bathroom with simple tips on showers and daily care.",
+    "metaDescription": "Find out which freestanding bath shape, size, tap style, or corner layout works best in a real UK bathroom with simple tips on showers and daily care.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "A freestanding bath changes the whole feel of a bathroom because it sits in the open rather than hiding behind a boxed panel. Instead of feeling cramped against three walls, a stand alone bath gives the room a relaxed, open look that works in both older period houses and newer flats. Before you pick one, though, it helps to understand the main shapes, how much floor space you really need around the edges, how taps and showers work with curved sides, or when a corner tub makes daily life easier."
+      },
+      {
+        "level": "h2",
+        "heading": "Main Freestanding Bath Shapes and Styles",
+        "body": "Not all open baths look or feel the same once you sit inside them. Picking the right shape depends on how you like to soak and how much floor space you have to spare.\n\nModern oval bath shapes have smooth curved walls that drop all the way to the floor. Most oval designs are double-ended bath models with the drain and overflow in the middle, so both ends slope back gently and you can lie at either side without leaning on taps. They fit well in a bright standalone bathroom with simple tiles and clean lines.\n\nA classic roll top bath has a rolled curved rim and sits raised on decorative feet, often traditional claw feet in chrome, brass, or painted black. Because you can see the floor running underneath the tub, a roll top bath bathroom often feels airier than one with a solid flat-bottomed bath. Slipper baths are a popular twist on the roll top style. One end rises higher than the other to support your back and neck while you read or relax, making a single-ended bath that feels deep even in shorter lengths.\n\nIf you love the look of curved sides without losing storage space or leaving a tight gap against the tiles, look at a back to wall freestanding bath. The front and ends stay smoothly curved like an open tub, while the back edge is completely flat so it pushes neatly against the wall. You get a useful ledge for soap or shampoo bottles and zero awkward gap to clean behind.\n\nMost everyday UK freestanding tubs come in lightweight acrylic, heavier stone bath designs, or traditional cast iron. Acrylic is warm to the touch straight away, easy to carry upstairs, while costing much less. Stone and iron tubs feel heavier and keep your bathwater warm for longer soaks, though you should check that your upstairs floor can handle the extra weight and that delivery drivers can get a heavy tub around tight stair turns."
+      },
+      {
+        "level": "h2",
+        "heading": "Choosing the Right Size for Your Room",
+        "body": "A standard fitted UK bath measures 1700mm long while plenty of full-size freestanding models match that 1700mm length so tall adults can stretch their legs out comfortably. The difference is that an open tub needs breathing room around it. Pushing a big 1700mm bath tightly against walls loses the open look and leaves narrow gaps where a mop cannot fit. Leaving roughly 100mm to 200mm of cleaning space on open sides lets you wipe dust and stray water away easily.\n\nIn a tighter family bathroom or an en-suite, a 1500mm model or a small freestanding bath around 1400mm long often fits much better. Shorter tubs are usually made slightly deeper inside so you still get a proper deep soak without the tub blocking the bedroom doorway or vanity sink. Before ordering, stick plain masking tape on your floor in the exact length and width of the bath you like. Walk around the taped shape, open the bathroom door, then check that you still have easy room to step out onto a bath mat and reach your towel rail.\n\nInternal width and backrest angle matter just as much as outside length. Most UK baths run 700mm to 800mm wide, so if you have broad shoulders or like room to move, look toward the wider 750mm to 800mm side. If you get the chance to visit a local bathroom store, slip your shoes off and actually sit inside a few tubs for a minute. You can feel straight away whether the backrest supports your lower back or leaves you sliding down. Check too that you can reach the taps and plug easily without leaning across the whole bath.\n\nThink about everyday reach as well. Freestanding sides are often a little taller than normal fitted baths, so check the rim height if young children or older relatives use the bathroom every day. Adding a simple bath caddy across the rim or a slim wall shelf nearby solves the one thing people forget about open tubs, which is having nowhere to rest shampoo, shower gel, or a mug of tea while you soak."
+      },
+      {
+        "level": "h2",
+        "heading": "Using a Freestanding Bath With a Shower",
+        "body": "Lots of UK homes have only one main bathroom, so buyers naturally ask whether a freestanding bath with shower fittings works for busy weekday mornings. It can work, though a true open bath in the middle of the room is rarely the easiest place to stand and shower every day.\n\nBecause a freestanding shower bath has rounded rims rather than flat tiled edges, water splashes over the side onto the floor much more easily than in a standard alcove tub. Fitting a straight glass shower screen onto a curved rim is tricky too, so most people end up hanging a full ceiling shower curtain ring around the bath. A curtain keeps spray off the walls, yet wet fabric can stick to your legs and drip onto the floor when you step out.\n\nIf you want a relaxed bath at weekends and quick showers on weekdays without mopping the floor every morning, a back to wall freestanding bath is a much easier setup. Because the straight back sits sealed against tiled walls, you can fit a curved glass shower screen along the straight section and keep water inside the bath. If you only need a rinse for washing hair or rinsing the tub after cleaning, adding a simple handheld shower attachment on the bath taps does the job without soaking the room. Wherever people stand up to shower in a smooth bath, placing a removable non-slip mat on the bottom keeps everyone steady."
+      },
+      {
+        "level": "h3",
+        "heading": "When a Corner Bath Fits Better Than an Open Tub",
+        "body": "In a square or tight corner bathroom where an open tub would block the sink or toilet, a modern corner bath often makes far better use of the layout. Sitting neatly against two walls opens up the centre floor space so the room feels bigger and brighter, with no hidden gaps behind the tub to clean.\n\nToday's corner bathtub designs look much cleaner than bulky old styles from decades ago. A small corner bath or an offset corner bath tucks down one shorter wall while widening at the other end to give you comfortable room for your shoulders or a wide standing zone. Putting together a shower and corner tub works easily because offset and P-shaped bath designs take neat hinged glass shower screens that stop water splash cleanly. The only point to check on wide corner shapes is hot water use, since larger tubs hold more water than a narrow straight bath and take a few minutes longer to fill."
+      },
+      {
+        "level": "h2",
+        "heading": "Picking Taps, Placement and Simple Daily Care",
+        "body": "Where your bath sits in the bathroom decides which freestanding bath taps work best. Floorstanding taps rise straight up from the floor beside the rim and suit a bath sitting away from the walls or beneath window light. Make sure the pipes come up cleanly through the floor so nobody trips on them when stepping out. Wall-mounted taps sit neatly above the bath edge when your tub sits close to a tiled wall, keeping the floor clear for quick mopping. Some wider-rimmed acrylic or back-to-wall baths also allow normal deck-mounted taps right on the bath ledge, which is usually the simplest and cheapest option for plumbing.\n\nTry placing your bath near natural window light if the layout allows, keeping a [heated towel rail](/choosing-and-fitting-a-heated-towel-rail) within arm's reach so you aren't dripping water across cold tiles after a soak. A thick cotton bath mat or heated bathroom floor makes stepping out of a warm tub on winter mornings far nicer too. A small wooden stool beside the tub gives you an easy spot for folded towels, soap, or a book without cluttering the floor. Watch ceiling lighting above the tub as well. Putting one bright spotlight directly above the pillow end shines straight into your eyes when you lie back, so soft bathroom wall lights or a dimmer switch make evening baths far more relaxing. Remember that plumbing for an open tub usually runs beneath the floor rather than behind a snap-off bath panel, so talk to your plumber early about where the drain runs before tiling the floor.\n\nLooking after an open tub is easy once you stick to gentle habits. Rinse the inside with warm water after each bath so soap bubbles don't dry into a dull ring, then wipe it down once a week with mild soap and a soft cloth. If you choose a painted dark or coloured outside finish on a roll top tub, dry off stray splashes along the outer sides so hard UK tap water doesn't leave pale chalky marks. Avoid harsh bleach sprays or scratchy scouring pads because they slowly dull smooth acrylic and matte stone finishes. Keeping a small gap for mopping around open sides stops damp dust building up behind the tub and keeps the whole bathroom fresh for years.",
+        "image": "/images/articles/will-a-freestanding-bath-work-in-your-bathroom-detail.jpg",
+        "imageAlt": "Oval stone freestanding bath with chrome mixer tap, handheld shower wand, wooden towel ladder or soap bottles in soft daylight",
+        "imageCaption": "A freestanding mixer tap with a handheld shower wand, wooden soap ledge plus nearby towel ladder keeps bath items within easy reach."
+      },
+      {
+        "level": "h2",
+        "heading": "Questions About Freestanding Baths in UK Homes",
+        "body": "Simple answers on sizes, showers, taps, or care before you choose a new bath."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "How much space should you leave around a freestanding bath?",
+        "answer": "Leave at least 100mm to 200mm on open sides so you can easily wipe and mop around the base."
+      },
+      {
+        "question": "What size is a small freestanding bath in the UK?",
+        "answer": "Small freestanding baths usually measure 1400mm to 1500mm long, compared with 1700mm for a standard UK bath."
+      },
+      {
+        "question": "Can you use a freestanding bath as a daily shower?",
+        "answer": "A back-to-wall freestanding bath or corner shower bath works far better for daily showers than a fully open tub."
+      },
+      {
+        "question": "Which taps work best with a freestanding bath?",
+        "answer": "Choose floorstanding taps for open placements, wall-mounted taps near tiled walls, or deck-mounted taps on wide rims."
+      },
+      {
+        "question": "Are freestanding baths hard to keep clean?",
+        "answer": "Not if you leave enough cleaning space around the edges or pick a back-to-wall shape sealed against the tiles."
+      }
+    ]
+  },
+  {
     "id": "corner-wardrobe-sizes-depth-doors-uk",
     "title": "Planning a Corner Wardrobe in a British Bedroom",
     "slug": "corner-wardrobe-sizes-depth-doors-uk",
@@ -980,7 +1056,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "Fitting Rails in Small Bathrooms and Loos",
-        "body": "Small rooms require smart planning so you get warm towels without bumping elbows every time you use the sink."
+        "body": "Small rooms require smart planning so you get warm towels without bumping elbows every time you use the sink. If you are planning a full room layout at the same time, check whether a [freestanding bath](/will-a-freestanding-bath-work-in-your-bathroom) or a compact corner tub fits better around your radiator wall."
       },
       {
         "level": "h3",
