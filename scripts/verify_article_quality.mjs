@@ -172,7 +172,10 @@ export const BANNED_AI_WORDS = [
   "purpose-made",
   "symmetrical",
   "noticeably",
-  "concealed"
+  "concealed",
+  "virtually",
+  "generous",
+  "guesswork"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -293,7 +296,17 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bmagazine photos\b/i, label: "magazine photos" },
   { pattern: /\bbrings (two|three|four) big problems\b/i, label: "brings X big problems" },
   { pattern: /\bknees tucked\b/i, label: "knees tucked" },
-  { pattern: /\bmulti-day labour\b/i, label: "multi-day labour" }
+  { pattern: /\bmulti-day labour\b/i, label: "multi-day labour" },
+  { pattern: /\bpeople often ask\b/i, label: "people often ask" },
+  { pattern: /\bif you wonder\b/i, label: "if you wonder" },
+  { pattern: /\bwhen you look up\b/i, label: "when you look up" },
+  { pattern: /\bbreathing room\b/i, label: "breathing room" },
+  { pattern: /\bsolves that problem\b/i, label: "solves that problem" },
+  { pattern: /\bmakes (all the difference|life much easier)\b/i, label: "makes all the difference" },
+  { pattern: /\bswallow(s)? up\b/i, label: "swallow up" },
+  { pattern: /\bhuge relief\b/i, label: "huge relief" },
+  { pattern: /\bstuffed full\b/i, label: "stuffed full" },
+  { pattern: /\bof the .* type\b/i, label: "of the X type" }
 ];
 
 export function verifyArticle(article) {

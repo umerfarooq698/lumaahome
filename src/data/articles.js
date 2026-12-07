@@ -67,6 +67,133 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "king-size-bed-dimensions-uk",
+    "title": "UK King Size Bed Dimensions and Bedroom Space",
+    "slug": "king-size-bed-dimensions-uk",
+    "category": "bedroom",
+    "author": "Sarah Jenkins",
+    "date": "2026-12-07",
+    "readTime": "9 min read",
+    "image": "/images/articles/king-size-bed-dimensions-uk-hero.jpg",
+    "heroImage": "/images/articles/king-size-bed-dimensions-uk-hero.jpg",
+    "heroImageAlt": "A dressed UK king size bed in a calm British bedroom with balanced bedside tables and clear walking space",
+    "detailImage": "/images/articles/king-size-bed-dimensions-uk-detail.jpg",
+    "excerpt": "Exact UK king size bed dimensions in cm and feet, IKEA European size differences, bedroom space needs, ottoman storage room, or matching bedding sizes.",
+    "metaDescription": "Exact UK king size bed dimensions in cm and feet, IKEA European size differences, bedroom space needs, ottoman storage room, or matching bedding sizes.",
+    "content": [
+      {
+        "level": "intro",
+        "body": "In Britain, standard king size bed dimensions (UK sizing) are 150 cm wide by 200 cm long, or 5 feet wide by 6 feet 6 inches long. That gives two adults extra space across the middle and ten extra centimetres of leg length over a regular UK double. Because those numbers only cover the mattress, understanding how bed frames, European sizes, bedroom walkways, storage bases, or bedding fit together gives you a clear picture of how a king size bed actually works in a normal UK home."
+      },
+      {
+        "level": "h2",
+        "heading": "What Size Is a King Size Bed in the UK",
+        "body": "For king size bed dimensions, cm figures are the clearest way to measure a bedroom because almost all modern tape measures and floor plans use centimetres. A UK king size bed in cm measures 150 cm across by 200 cm from head to foot, which comes to roughly 59 by 78.5 inches.\n\nConfusion usually starts because bed names change from country to country. An American king is much wider at 193 cm by 203 cm, which is even wider than a British super king. Closer to home, European beds sold in Britain by IKEA and continental brands follow a slightly wider rule. An EU king or IKEA king measures 160 cm wide by 200 cm long (5 feet 3 inches across). That 10 cm width gap matters if you mix and match a British mattress with a European frame. A 150 cm UK mattress inside a 160 cm frame leaves a 5 cm empty gap down both sides. Standard British fitted sheets from high-street shops also stretch too tightly over a 160 cm mattress and pull off the corners while you sleep. At the top end of the scale, UK and European super king beds match completely at 180 cm by 200 cm."
+      },
+      {
+        "level": "h3",
+        "heading": "How Wide Is a King Size Bed Compared With Other Beds",
+        "body": "Looking at actual sleeping space per person explains why a UK king feels so different from a double once two adults share a room. A standard UK double measures 135 cm by 190 cm, giving each sleeper only 67.5 cm across. That is narrower than a child's single bed, so anyone over six feet tall often finds their heels near the edge.\n\nMoving up to a king size bed size adds 15 cm to the king size bed width and 10 cm in length, giving each adult 75 cm of room to turn over without bumping elbows. A super king size bed goes even further. Standard super king size bed dimensions are 180 cm wide by 200 cm long (6 feet by 6 feet 6 inches), which gives each person 90 cm, the exact same width as two full UK single beds side by side.",
+        "table": {
+          "headers": [
+            "Bed Size Name",
+            "Region",
+            "Width x Length in cm",
+            "Width x Length in Feet",
+            "Space Per Person"
+          ],
+          "rows": [
+            [
+              "UK Double",
+              "UK Standard",
+              "135 x 190 cm",
+              "4ft 6in x 6ft 3in",
+              "67.5 cm each"
+            ],
+            [
+              "EU / IKEA Double",
+              "European",
+              "140 x 200 cm",
+              "4ft 7in x 6ft 6in",
+              "70 cm each"
+            ],
+            [
+              "UK King",
+              "UK Standard",
+              "150 x 200 cm",
+              "5ft 0in x 6ft 6in",
+              "75 cm each"
+            ],
+            [
+              "EU / IKEA King",
+              "European",
+              "160 x 200 cm",
+              "5ft 3in x 6ft 6in",
+              "80 cm each"
+            ],
+            [
+              "Super King",
+              "UK and EU",
+              "180 x 200 cm",
+              "6ft 0in x 6ft 6in",
+              "90 cm each"
+            ]
+          ]
+        }
+      },
+      {
+        "level": "h2",
+        "heading": "Mattress Size vs Outer Bed Frame Size",
+        "body": "The 150 by 200 cm measurement only tells you the size of the mattress. The outer king size bed frame sitting on your bedroom floor is almost always wider and longer because of the headboard, side edges, or footboard.\n\nA thin wooden or metal frame normally sits around 155 cm to 162 cm wide and 205 cm to 212 cm long. Soft fabric frames with thick padded headboards or curved sleigh bed ends easily reach 170 cm to 185 cm wide and 220 cm to 230 cm long. That extra 20 cm sticking out at the foot can make a noticeable dent in a small bedroom walkway.\n\nA plain divan base is the most compact style because the mattress rests flat on top of the box with no extra rim sticking out around the sides, keeping total king size bed measurements very close to 150 by 200 cm. Pairing a matching king size bed and mattress from the same sizing system ensures the corners sit cleanly together with no overhanging edges, while a full king size bed with mattress set removes any confusion between 150 cm UK frames and 160 cm European frames.\n\nGetting a large bed upstairs is another everyday point worth knowing in older British houses. A full spring 150 by 200 cm mattress is stiff and heavy around narrow terraced staircases or tight landing turns. Rolled boxed mattresses or split zip-and-link bases move up narrow UK stairs far more easily because they bend or travel in two smaller halves."
+      },
+      {
+        "level": "h2",
+        "heading": "How Much Bedroom Space a King Bed Needs",
+        "body": "A king bed only feels comfortable in a room if you can still walk freely around it, change the sheets cleanly, swing bedroom doors open, or reach your wardrobe without turning sideways.\n\nMost UK bedrooms work well with at least 60 cm of open walkway along both sides and across the bottom of the bed, while 75 cm to 90 cm feels relaxed and airy. Adding 60 cm on both sides of a 150 cm mattress gives a minimum room width of 2.70 metres, close to the 2.75-metre minimum width used in UK housing guidelines for a main bedroom. Once you include a slightly wider frame and normal bedroom furniture, a room around 3.0 metres by 3.5 metres (roughly 10 by 11.5 feet) holds a king bed and [corner wardrobe](/corner-wardrobe-sizes-depth-doors-uk) comfortably. For shared family or kids' rooms where floor space is much tighter, compare those room widths with [triple bunk bed dimensions](/triple-bunk-bed-dimensions-and-safety-guide) before planning your layout.\n\nBedside tables fit into whatever gap sits between the side of the bed and the wall. Typical UK bedside tables measure 40 cm to 55 cm wide and 35 cm to 45 cm deep, standing about 55 cm to 65 cm tall so the top sits level with the mattress. In a 3.0-metre wide room with a 1.6-metre wide bed frame, each side has 70 cm left over. A 45 cm bedside table leaves 25 cm of open space beside it. In narrower rooms with less than 60 cm on each side, slim wall-mounted floating shelves and small wall lamps keep the floor open while still giving you somewhere for a phone and glass of water.",
+        "image": "/images/articles/king-size-bed-dimensions-uk-detail.jpg",
+        "imageAlt": "Upholstered grey king size bed frame in a bright bedroom with matching bedside tables and clear walking room beside a chest of drawers",
+        "imageCaption": "Leaving clear walking room on both sides of a king bed frame lets bedside tables and drawers sit comfortably without crowding the floor."
+      },
+      {
+        "level": "h3",
+        "heading": "How Under-Bed Storage Affects Room Space",
+        "body": "Using the space underneath a large bed can save you squeezing an extra chest of drawers into a tight room. Once you know the standard king size bed size, UK homes generally rely on two main storage styles, each needing different space around the bed.\n\nA divan king size bed with storage hides two or four pull-out drawers inside the base. Side drawers are convenient for folded jumpers or spare sheets because you can slide them open without moving the mattress. The downside is side clearance. Standard side drawers need 50 cm to 60 cm of clear floor beside the bed to open all the way. In tighter rooms, bedside tables or radiators often block the top two drawers, leaving half the storage hard to reach.\n\nAn ottoman king size bed works differently. Strong lift-up springs raise the entire mattress straight upward from the foot or side, opening the whole space under the bed with zero extra floor space needed beside the frame. An ottoman king size bed frame with storage holds big winter duvets, thick coats, or empty suitcases neatly tucked away. The only minor drawback is having to lift heavy pillows off the duvet first. You also cannot open the base while someone is resting in bed. Remember to check total bed height off the floor as well, since a deep mattress sitting on a tall ottoman base can reach 65 cm to 70 cm high."
+      },
+      {
+        "level": "h2",
+        "heading": "Bedding, Duvets and Pillows for a UK King",
+        "body": "Understanding how bedding sizes match a UK king keeps sheets tight on the corners and saves you ordering the wrong pillowcases.\n\nFitted sheets and mattress protectors always follow the 150 cm by 200 cm mattress size rather than the outer frame. Corner pocket depth matters just as much as width and length. Regular UK fitted sheets are sewn for mattresses up to 28 cm or 30 cm thick. Deeper modern mattresses or beds topped with a thick [mattress topper](/how-to-pick-the-best-mattress-topper) often stand 34 cm to 40 cm tall, so deep fitted sheets sized for 35 cm to 45 cm keep the corners tucked firmly underneath. Traditional UK king flat sheets measure around 245 cm by 270 cm so there is plenty of extra cloth to tuck under the base.\n\nA UK king [feather duvet](/how-to-choose-a-feather-duvet) measures 230 cm wide by 220 cm long, hanging about 40 cm down both sides of a 150 cm mattress. Lots of couples who share a king bed step up to a 260 cm by 220 cm super king duvet so both people stay warm even when one person rolls over at night.\n\nPillow sizes often catch people by surprise on a UK king bed. Standard UK pillows measure 50 cm by 75 cm. Placed side by side, two standard UK pillows measure exactly 150 cm across, lining up neatly with both edges of the mattress. Longer king size pillows measure 50 cm by 90 cm each. Two of them add up to 180 cm across, which actually sticks past the edges of a king bed and fits a 180 cm super king bed far better."
+      },
+      {
+        "level": "h2",
+        "heading": "Common King Size Bed Questions",
+        "body": "Plain facts on UK king measurements, room sizes, IKEA frames, or matching bedding."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What are the exact king size bed dimensions in the UK?",
+        "answer": "A standard UK king size mattress measures 150 cm wide by 200 cm long, or 5 feet by 6 feet 6 inches."
+      },
+      {
+        "question": "What is the minimum bedroom size for a king size bed?",
+        "answer": "A 2.70 m wide room is the bare minimum, while 3.0 m by 3.5 m feels comfortable with furniture."
+      },
+      {
+        "question": "Is an IKEA king size bed the same as a UK king?",
+        "answer": "No, an EU or IKEA king is 160 cm wide, which is 10 cm wider than a 150 cm UK king."
+      },
+      {
+        "question": "How much bigger is a king bed frame than the mattress?",
+        "answer": "Most UK king frames add 5 to 19 cm in width and 5 to 20 cm in length for rails and headboards."
+      },
+      {
+        "question": "What size duvet and pillows fit a UK king bed?",
+        "answer": "Use a 230 by 220 cm king duvet and two standard 50 by 75 cm pillows to sit flush across 150 cm."
+      }
+    ]
+  },
+  {
     "id": "will-a-freestanding-bath-work-in-your-bathroom",
     "title": "Will a Freestanding Bath Work in Your Bathroom",
     "slug": "will-a-freestanding-bath-work-in-your-bathroom",
@@ -164,7 +291,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "What to Measure Before Buying a Corner Wardrobe",
-        "body": "Shop photos make corner cupboards look simple because they sit in big flat rooms with high ceilings. Normal British bedrooms often have thick skirting, uneven wooden floors, low ceilings, or pipes running along one wall.\n\nStart with internal depth for your clothes. Standard adult wooden or plastic coat hangers measure 42 cm to 45 cm wide. Once thick winter coat sleeves sit on each side, a normal side-to-side hanging rail needs 55 cm to 58 cm of clear internal depth behind closed doors. If a shallow cupboard only gives you 45 cm or 50 cm inside, heavy jackets push against the doors so they pop open at night. On a shallow 35 cm side frame, skip sideways rails and fit front-facing pull-out rails or thin velvet hangers so clothes hang facing forward.\n\nNext, check ceiling height right inside the corner and along both wall runs because older UK floors often dip near the walls. Always go by your lowest measurement. If you plan to build tall flat-pack frames lying flat on the floor and lift them upright, allow extra room for diagonal clearance. A 236 cm tall, 58 cm deep frame fits upright under a 237 cm ceiling with hinged doors, yet lifting it up from the floor needs 244 cm to 245 cm of ceiling height. In a normal 240 cm UK bedroom, tilting a 236 cm frame hits the ceiling plaster. Shorter 201 cm frames need 202 cm upright or 210 cm to tilt up from the floor. Check your stairway turn before ordering 236 cm boxes too because narrow Victorian stairs often jam long flat-pack cartons.\n\nWrite down where every plug socket, light switch, window sill, or radiator sits on both walls so a tall panel never covers a switch or blocks heat. Check door swing room next to the bed too. A normal 50 cm wide hinged door needs at least 55 cm of clear floor in front of the cupboard so you can reach clothes easily. If your bedside table sits closer than 60 cm to the doors, choose narrower 35 cm to 40 cm doors or open end shelves so nothing bumps together. These five basic numbers help you rule out the wrong size fast.",
+        "body": "Shop photos make corner cupboards look simple because they sit in big flat rooms with high ceilings. Normal British bedrooms often have thick skirting, uneven wooden floors, low ceilings, or pipes running along one wall.\n\nStart with internal depth for your clothes. Standard adult wooden or plastic coat hangers measure 42 cm to 45 cm wide. Once thick winter coat sleeves sit on each side, a normal side-to-side hanging rail needs 55 cm to 58 cm of clear internal depth behind closed doors. If a shallow cupboard only gives you 45 cm or 50 cm inside, heavy jackets push against the doors so they pop open at night. On a shallow 35 cm side frame, skip sideways rails and fit front-facing pull-out rails or thin velvet hangers so clothes hang facing forward.\n\nNext, check ceiling height right inside the corner and along both wall runs because older UK floors often dip near the walls. Always go by your lowest measurement. If you plan to build tall flat-pack frames lying flat on the floor and lift them upright, allow extra room for diagonal clearance. A 236 cm tall, 58 cm deep frame fits upright under a 237 cm ceiling with hinged doors, yet lifting it up from the floor needs 244 cm to 245 cm of ceiling height. In a normal 240 cm UK bedroom, tilting a 236 cm frame hits the ceiling plaster. Shorter 201 cm frames need 202 cm upright or 210 cm to tilt up from the floor. Check your stairway turn before ordering 236 cm boxes too because narrow Victorian stairs often jam long flat-pack cartons.\n\nWrite down where every plug socket, light switch, window sill, or radiator sits on both walls so a tall panel never covers a switch or blocks heat. Check door swing room next to the bed too. A normal 50 cm wide hinged door needs at least 55 cm of clear floor in front of the cupboard so you can reach clothes easily. If your bedside table sits closer than 60 cm to the doors, choose narrower 35 cm to 40 cm doors or open end shelves so nothing bumps together. Check exact UK [king size bed dimensions](/king-size-bed-dimensions-uk) with your frame width so walkways stay clear on both sides. These five basic numbers help you rule out the wrong size fast.",
         "bullets": [
           "Most basic corner setups need at least 110 cm to 120 cm along both meeting walls before adding side cupboards",
           "An internal depth of 55 cm to 58 cm lets normal adult coat hangers hang sideways without jamming the doors",
@@ -503,7 +630,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "UK Duvet Sizes and Tog Ratings",
-        "body": "People often think a higher tog rating means a heavier duvet. Tog only measures how well a quilt keeps body heat from escaping. It does not measure weight in kilograms. A 10.5 tog duck feather duvet and a 10.5 tog goose down duvet give the same warmth in the same room, even though the duck option has a much higher GSM weight when you pick it up.\n\nMatch your tog rating to your bedroom temperature at night rather than the month on the calendar. Modern insulated British flats and newer houses often stay around 18 to 20 degrees Celsius throughout winter. Using a 13.5 tog feather quilt in a warm flat will make you overheat during the night.\n\nA 4.5 tog duvet works well for warm summer nights, loft rooms, or hot sleepers. For most centrally heated UK homes, a 10.5 tog works well from autumn through spring. Older Victorian terraces, stone cottages, or unheated spare rooms usually need a 13.5 tog during cold winter nights. If your bedroom gets hot in July yet cold in January, choose an all-seasons duvet where a 4.5 tog and a 9 tog clip together with press studs to make a 13.5 tog winter quilt.\n\nChecking standard UK duvet sizes before ordering fresh duvet covers stops the filling from bunching inside the corners. A single duvet measures 135 x 200 cm for a 90 x 190 cm single mattress. A feather duvet double measures 200 x 200 cm for a 135 x 190 cm double mattress. A king size feather duvet measures 230 x 220 cm for a 150 x 200 cm bed, while a super king duvet measures 260 x 220 cm for a 180 x 200 cm mattress.\n\nIf you are replacing an old synthetic duvet, double feather fillings drape closer to your body than stiff polyester pads. Because natural fillings sit closer to your shoulders, a partner turning over can pull the edge off your side during the night. Sizing up by one bed size stops you fighting over the covers. Using a king size feather duvet on a double bed adds 30 cm of extra width across the sides, while a super king duvet on a king bed stops cold air getting in whenever someone moves. Just make sure your duvet covers match the larger size. If your bed also feels too firm under a lighter quilt, see how to [pick the best mattress topper](/how-to-pick-the-best-mattress-topper) before changing your whole mattress."
+        "body": "People often think a higher tog rating means a heavier duvet. Tog only measures how well a quilt keeps body heat from escaping. It does not measure weight in kilograms. A 10.5 tog duck feather duvet and a 10.5 tog goose down duvet give the same warmth in the same room, even though the duck option has a much higher GSM weight when you pick it up.\n\nMatch your tog rating to your bedroom temperature at night rather than the month on the calendar. Modern insulated British flats and newer houses often stay around 18 to 20 degrees Celsius throughout winter. Using a 13.5 tog feather quilt in a warm flat will make you overheat during the night.\n\nA 4.5 tog duvet works well for warm summer nights, loft rooms, or hot sleepers. For most centrally heated UK homes, a 10.5 tog works well from autumn through spring. Older Victorian terraces, stone cottages, or unheated spare rooms usually need a 13.5 tog during cold winter nights. If your bedroom gets hot in July yet cold in January, choose an all-seasons duvet where a 4.5 tog and a 9 tog clip together with press studs to make a 13.5 tog winter quilt.\n\nChecking standard UK duvet sizes before ordering fresh duvet covers stops the filling from bunching inside the corners. A single duvet measures 135 x 200 cm for a 90 x 190 cm single mattress. A feather duvet double measures 200 x 200 cm for a 135 x 190 cm double mattress. A king size feather duvet measures 230 x 220 cm for a standard 150 x 200 cm bed (see our full guide to [king size bed dimensions](/king-size-bed-dimensions-uk) if you are comparing UK and IKEA frames), while a super king duvet measures 260 x 220 cm for a 180 x 200 cm mattress.\n\nIf you are replacing an old synthetic duvet, double feather fillings drape closer to your body than stiff polyester pads. Because natural fillings sit closer to your shoulders, a partner turning over can pull the edge off your side during the night. Sizing up by one bed size stops you fighting over the covers. Using a king size feather duvet on a double bed adds 30 cm of extra width across the sides, while a super king duvet on a king bed stops cold air getting in whenever someone moves. Just make sure your duvet covers match the larger size. If your bed also feels too firm under a lighter quilt, see how to [pick the best mattress topper](/how-to-pick-the-best-mattress-topper) before changing your whole mattress."
       },
       {
         "level": "h2",
@@ -1433,7 +1560,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Choosing a Single Over Double Mattress Frame",
-        "body": "A triple sleeper bunk bed, also called trio bed bunks, uses a single over double mattress frame. This double bed double bunk measures about 200cm long by 145cm wide, giving you a full double bed on the bottom and a single bed on top. That makes it a handy sleepover bed solution for a shared children bedroom or a holiday rental guest room that needs to pack beds into a compact bedroom footprint."
+        "body": "A triple sleeper bunk bed, also called trio bed bunks, uses a single over double mattress frame. This double bed double bunk measures about 200cm long by 145cm wide, giving you a full double bed on the bottom and a single bed on top. For an adult main bedroom instead of a shared bunk room, compare those floor measurements with standard UK [king size bed dimensions](/king-size-bed-dimensions-uk) before planning your room layout. That makes it a handy sleepover bed solution for a shared children bedroom or a holiday rental guest room that needs to pack beds into a compact bedroom footprint."
       },
       {
         "level": "h3",
