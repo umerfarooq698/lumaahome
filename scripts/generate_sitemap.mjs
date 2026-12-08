@@ -143,9 +143,9 @@ export function generateRSS() {
      xmlns:atom="http://www.w3.org/2005/Atom"
      xmlns:dc="http://purl.org/dc/elements/1.1/">
   <channel>
-    <title>LUMAA HOME | A Luxury UK Home Decor and DIY Magazine</title>
+    <title>LUMAA HOME | UK Home Decor, Room Planning &amp; DIY Guides</title>
     <link>${BASE_URL}/</link>
-    <description>British interior luxury, period architectural restorations, and bespoke joinery guides curated for UK design enthusiasts by Lumaa Home.</description>
+    <description>Practical UK home decor, room planning, joinery, and DIY guides written for British homeowners by LUMAA HOME.</description>
     <language>en-GB</language>
     <lastBuildDate>${currentRFC822Date}</lastBuildDate>
     <atom:link href="${BASE_URL}/rss.xml" rel="self" type="application/rss+xml" />

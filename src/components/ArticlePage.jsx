@@ -23,10 +23,10 @@ export default function ArticlePage({
       updatePageSeo({
         title: article.title,
         description: article.metaDescription || article.excerpt,
-        keywords: Array.isArray(article.tags) ? article.tags.join(', ') : `${article.category}, luxury home decor uk, british interior design`,
         canonicalPath: `/${article.slug || article.id}`,
         ogType: 'article',
         image: article.heroImage || article.image,
+        imageAlt: article.heroImageAlt || article.title,
         author: authorObj?.name || article.author,
         publishedTime: article.date ? new Date(article.date).toISOString() : undefined,
         modifiedTime: article.date ? new Date(article.date).toISOString() : undefined,
@@ -337,7 +337,9 @@ export default function ArticlePage({
             <div className="aspect-[16/10] sm:aspect-[16/9] overflow-hidden bg-gray-100 border border-gray-200">
               <img
                 src={article.heroImage || article.image}
-                alt={article.title}
+                alt={article.heroImageAlt || article.title}
+                fetchPriority="high"
+                decoding="async"
                 className="w-full h-full object-cover"
               />
             </div>

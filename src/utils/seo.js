@@ -5,7 +5,7 @@
 export const SITE_URL = 'https://www.lumaahome.co.uk';
 export const SITE_NAME = 'LUMAA HOME';
 export const DEFAULT_OG_IMAGE = 'https://images.unsplash.com/photo-1704040686413-2c607dbd2f06?auto=format&fit=crop&w=1600&q=85';
-export const DEFAULT_DESCRIPTION = 'British interior luxury, period architectural restorations, and bespoke joinery guides curated for UK design enthusiasts by Lumaa Home.';
+export const DEFAULT_DESCRIPTION = 'Practical UK home decor, room planning, joinery, and DIY guides written for British homeowners by LUMAA HOME.';
 
 const AUTHOR_SHORT_ROLES = {
   'sarah-jenkins': 'Joinery and Interior Editor',
@@ -103,19 +103,20 @@ function setJsonLd(schemaOrArray) {
 export function updatePageSeo({
   title,
   description,
-  keywords,
   canonicalPath = '',
   ogType = 'website',
   image,
+  imageAlt,
   author,
   publishedTime,
   modifiedTime,
   section,
   jsonLd
 }) {
-  const fullTitle = title ? (title.includes('LUMAA HOME') ? title : `${title} | ${SITE_NAME}`) : `${SITE_NAME} | A Luxury UK Home Decor and DIY Magazine`;
+  const fullTitle = title ? (title.includes('LUMAA HOME') ? title : `${title} | ${SITE_NAME}`) : `${SITE_NAME} | UK Home Decor, Room Planning & DIY Guides`;
   const fullDesc = cleanMetaDescription(description);
   const fullImage = image || DEFAULT_OG_IMAGE;
+  const fullImageAlt = imageAlt || fullTitle;
   
   const cleanPath = canonicalPath.startsWith('/') ? canonicalPath : `/${canonicalPath}`;
   const canonicalUrl = `${SITE_URL}${cleanPath === '/' ? '' : cleanPath}`;
@@ -125,7 +126,6 @@ export function updatePageSeo({
 
   // 2. Standard Meta Tags
   setMetaTag('description', fullDesc);
-  if (keywords) setMetaTag('keywords', keywords);
   setMetaTag('author', author || 'LUMAA HOME Editorial Team');
   setMetaTag('robots', 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1');
   setMetaTag('googlebot', 'index, follow, max-snippet:-1, max-image-preview:large');
@@ -141,7 +141,7 @@ export function updatePageSeo({
   setMetaTag('og:description', fullDesc, true);
   setMetaTag('og:url', canonicalUrl, true);
   setMetaTag('og:image', fullImage, true);
-  setMetaTag('og:image:alt', fullTitle, true);
+  setMetaTag('og:image:alt', fullImageAlt, true);
 
   if (ogType === 'article') {
     if (publishedTime) setMetaTag('article:published_time', publishedTime, true);
@@ -156,7 +156,7 @@ export function updatePageSeo({
   setMetaTag('twitter:title', fullTitle);
   setMetaTag('twitter:description', fullDesc);
   setMetaTag('twitter:image', fullImage);
-  setMetaTag('twitter:image:alt', fullTitle);
+  setMetaTag('twitter:image:alt', fullImageAlt);
 
   // 6. JSON-LD Structured Data Schema
   if (jsonLd) {
