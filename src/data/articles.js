@@ -67,6 +67,136 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "does-a-mattress-topper-help-a-sagging-mattress",
+    "title": "Does a mattress topper help a sagging mattress",
+    "slug": "does-a-mattress-topper-help-a-sagging-mattress",
+    "category": "bedroom",
+    "categoryName": "Bedroom",
+    "categoryLabel": "BEDROOM",
+    "authorId": "oliver-sinclair",
+    "author": "Oliver Sinclair",
+    "date": "2026-12-08",
+    "readTime": "9 min read",
+    "image": "/images/articles/does-a-mattress-topper-help-a-sagging-mattress-hero.jpg",
+    "heroImage": "/images/articles/does-a-mattress-topper-help-a-sagging-mattress-hero.jpg",
+    "heroImageAlt": "A thick white quilted mattress topper sitting level across a mattress in a sunlit British bedroom",
+    "detailImage": "/images/articles/does-a-mattress-topper-help-a-sagging-mattress-detail.jpg",
+    "excerpt": "Find out when a mattress topper actually helps a sagging bed, how deep a dip is too deep and what easy home checks tell you before buying.",
+    "metaDescription": "Does a mattress topper help a sagging mattress? See when a firmer topper smooths out a light dip, why deep sags fail or what quick home checks to do first.",
+    "tags": [
+      "does a mattress topper help a sagging mattress",
+      "mattress topper for sagging mattress",
+      "sagging mattress fix",
+      "mattress dip back pain",
+      "how to help a sagging bed"
+    ],
+    "content": [
+      {
+        "level": "intro",
+        "body": "A mattress topper only helps a sagging mattress when the dip is still small and the bed feels supportive underneath. If you have a light hollow where your hips usually rest, a thicker firm topper can level out the surface and make sleep comfortable again for another six months to two years. If the mattress sinks badly in the middle, pulls two people together during the night or leaves you waking up with an aching back, a topper will not fix it.\n\nMost people get caught out because a mattress topper bends easily. It is designed to sit on a flat bed and soften or firm up the feel against your body. When you put a topper over a mattress that has already collapsed in the centre, your body weight presses the topper straight down into that same hollow within a few nights.\n\nFor a couple of nights the bed might feel slightly taller and softer. By week two you are lying in the exact same dip, only with an extra layer squashed inside it. Checking how bad the sag actually is takes ten minutes at home and stops you spending money on something that cannot help."
+      },
+      {
+        "level": "h2",
+        "heading": "Why mattresses start sagging over time",
+        "body": "Every mattress softens first in the places that take the most weight night after night. Most adults sleep on the same side of the bed in roughly the same position for years. Over time the upper comfort layers compress under your shoulders and hips while the head, foot and outer edges stay firm.\n\nShared beds often sag fastest right down the middle. Even small differences in body weight cause one sleeper or both to drift slightly inward toward the centre strip as the night goes on. After a few years that middle line turns into a shallow trough where two people keep rolling against each other.\n\nMost everyday mattresses last around seven to eight years before the inner support begins to give way. A bed can still look spotless from the outside while the springs or foam inside have lost their bounce. Heavily used guest beds, soft budget mattresses and beds where people sit on the same edge every morning to put on socks wear out even sooner.\n\nSometimes the mattress itself is barely worn at all. A weak bed base or a shifted support leg underneath the frame can make a two year old mattress dip straight down the centre. Checking the base first saves you replacing the wrong thing."
+      },
+      {
+        "level": "h2",
+        "heading": "How to tell if a topper will help your bed",
+        "body": "Guessing by eye is unreliable because loose mattress fabric can make a small hollow look worse than it is, or hide a deep one once the sheets are tucked in tightly. Measuring the bare mattress properly gives you a straight answer in two minutes.\n\nPull off the duvet, fitted sheet and mattress protector so you can see the bare top of the bed. Lay a broom handle, spirit level or tight length of string across the width of the bed right over the worst hollow. Hold a ruler standing upright at the deepest spot with nobody on the bed and check the gap under the bar.\n\nA dip under 2 cm is light everyday settling in the soft upper padding. The main support inside the mattress is still doing its job, so a firmer topper works well here and can keep the bed feeling smooth for a year or two.\n\nA dip between 2 cm and 3.5 cm is borderline. You can already feel a slope under your hips or notice yourself leaning toward the middle when sharing a bed. A thicker firm topper will usually smooth this out enough for comfortable sleep over a few months while you save for a new mattress or wait to move house.\n\nOnce the dip goes deeper than 3.8 cm (around an inch and a half), the inner core of the mattress has failed. At that point even a heavy £150 topper bends straight down into the hollow under your body weight. Any small relief on night one fades fast.\n\nYour body gives clues too. Lower back stiffness, hip soreness or neck tension that eases off within an hour of getting up usually means your spine is curving sideways overnight because the middle of the bed no longer holds your waist level.",
+        "table": {
+          "headers": [
+            "Dip depth",
+            "What it means",
+            "Will a topper help",
+            "Sensible next step"
+          ],
+          "rows": [
+            [
+              "Under 2 cm",
+              "Normal settling in the top padding",
+              "Yes for 1 to 2 years",
+              "Rotate the mattress or add a firm topper"
+            ],
+            [
+              "2 cm to 3.5 cm",
+              "Comfort layers wearing thin",
+              "Short term relief for a few months",
+              "Use a thicker firm topper while planning a new bed"
+            ],
+            [
+              "Over 3.8 cm",
+              "Inner springs or foam worn out",
+              "No as it sinks straight into the dip",
+              "Check any warranty left or buy a new mattress"
+            ],
+            [
+              "Vanishes on floor",
+              "Bed base dipping underneath",
+              "Topper will not fix the frame",
+              "Check bent slats or the middle support leg"
+            ]
+          ]
+        }
+      },
+      {
+        "level": "h2",
+        "heading": "What kind of topper works best on a mild dip",
+        "body": "When a dip is under 3 cm and the bed underneath still feels steady, the kind of topper you buy makes a huge difference. Picking a thin fluffy pad from a supermarket aisle is the reason many people decide toppers do not work at all.\n\nThickness matters first. Thin pads around 2 cm to 4 cm only change how soft the surface feels against your skin. They fold right into any hollow underneath and give zero extra lift under your hips. A topper around 5 cm to 8 cm thick holds a flatter line over minor unevenness without being so tall that standard sheets pull off the corners overnight.\n\nFirmness comes next. A medium firm or firm topper pushes back under your hips instead of letting them drop lower than your shoulders. High density memory foam and natural latex both hold their shape far better over a worn spot than soft quilted pads. Latex feels bouncier and stays cooler if your bedroom gets warm, whereas denser foam hugs your joints more slowly.\n\nAnyone wanting to compare memory foam, latex and wool fills before spending money can look through our guide on [how to pick the best mattress topper](/how-to-pick-the-best-mattress-topper). Warm sleepers sometimes find thicker foam toppers trap extra heat at night, so swapping to lighter breathable bedding from our [feather duvet guide](/how-to-choose-a-feather-duvet) stops the bed feeling stuffy.\n\nSize fit is worth checking too. A topper that comes up slightly short on width slides around every time you turn over, making an uneven bed feel worse. If you are unsure whether your bed frame uses standard UK double, king or European sizing, check our [UK king size bed dimensions](/king-size-bed-dimensions-uk) article before ordering.",
+        "image": "/images/articles/does-a-mattress-topper-help-a-sagging-mattress-detail.jpg",
+        "imageAlt": "Close-up of a thick 7 cm quilted mattress topper resting flat on a supportive mattress above oak bed slats",
+        "imageCaption": "A deeper, firmer topper keeps a level surface over light wear when the mattress and slatted frame underneath remain steady."
+      },
+      {
+        "level": "h3",
+        "heading": "Why soft feather and fluffy toppers make dips worse",
+        "body": "Feather, down and soft hollowfibre toppers feel great in hotels when laid over a brand new firm mattress. Put one on top of a bed that already dips and you will usually sleep worse within a week.\n\nLoose feathers and synthetic fibres slide away from body pressure. Within ten minutes of lying down, the soft filling squashes outward toward the edges of the bed while your hips drop right back into the hollow below. You end up with puffy ridges around your shoulders and knees while your lower back drops even further out of line.\n\nPeople who wake up with lower back ache on a sagging bed often end up stiffer after trying a fluffy pad. A single solid firm layer works far better when you want to level out a small dip."
+      },
+      {
+        "level": "h2",
+        "heading": "Quick things to check before buying anything",
+        "body": "Before ordering a topper or shopping for a new bed, spend one night doing the floor test. Lift the mattress off the frame and set it directly on the bedroom floor to sleep on. If the mattress suddenly feels flat and supportive in the morning, the mattress is fine and the bed base underneath has dropped. Look underneath the frame for crooked middle support legs or bowed wooden bars that have slipped out of place.\n\nIf the mattress still dips on the floor, turn it 180 degrees from head to foot. Most modern memory foam and hybrid beds are built to be slept on one side up only, though spinning them round every few months moves the worn hip patch away from where you lie. Older tufted spring beds with matching fabric on both sides can also be flipped right over onto the fresher underside.\n\nWhile you decide what to do next, two small pillow tricks can ease morning back ache for a few nights. Side sleepers can place a normal pillow between their knees to keep the top hip from rolling downward into the middle dip. Back sleepers can tuck a thin pillow under their knees so the lower back stays flatter against the bed.\n\nBe cautious about sliding a solid wooden board under a mattress on a slatted frame. Blocking air underneath traps overnight body moisture in cooler British bedrooms, which often leads to damp patches and mould across the bottom of the mattress within a single winter."
+      },
+      {
+        "level": "h2",
+        "heading": "Checking a warranty or dealing with a rented flat",
+        "body": "Replacing a mattress straight away is not always easy on a tight budget, especially if the bed is still fairly new or comes with a furnished flat.\n\nIf you bought the mattress yourself within the last five to ten years, check your email receipt for guarantee terms. Many UK bed brands cover deep sagging once an unloaded dip reaches 3.8 cm or more. Taking clear daytime photos with a broom handle and ruler sitting across the hollow usually gives customer support what they need. Almost every warranty refuses a claim if there are visible tea, coffee or water stains on the cover though, so keeping a washable protector on a new mattress from day one protects you later.\n\nRenters in furnished flats often feel stuck with whatever old bed was already in the room. When springs poke through or a deep dip leaves you waking up in pain, send your landlord or letting agent a short polite email with two clear ruler photos showing the depth of the sag. Many landlords would rather replace a cheap worn mattress than lose a reliable tenant at renewal time.\n\nIf the landlord declines or you only have a few months left in the flat, a 7 cm firm topper becomes a practical answer. You get decent sleep for the rest of your stay, then roll it up and take it with you when you move."
+      },
+      {
+        "level": "h2",
+        "heading": "Looking after your next mattress",
+        "body": "Once a bed passes the point where a topper can rescue it, a couple of easy habits stop your replacement dipping early.\n\nSpin a new mattress head to foot once a month for the first three months, then every change of season after that. Early rotation helps the upper padding settle smoothly across the whole bed instead of forming a body trough in one fixed spot. If the label says both sides are usable, flip it twice a year as well.\n\nAvoid sitting heavily on the same corner or side edge every morning to pull on shoes, since bed borders soften much faster when one spot takes your full body weight upright. Checking the middle leg underneath wider frames after vacuuming or shifting furniture also keeps the base level for years."
+      },
+      {
+        "level": "h2",
+        "heading": "Common questions",
+        "body": "Quick answers to the questions UK sleepers ask most often about sagging beds and mattress toppers."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Can a thick mattress topper fix a mattress that sags in the middle?",
+        "answer": "A 5 to 8 cm firm topper can smooth out a mild dip under 3 cm for a while, though deep sagging over 3.8 cm pulls any topper down into the same hollow."
+      },
+      {
+        "question": "Does a mattress topper stop back pain from a sagging bed?",
+        "answer": "It can ease mild hip soreness on a shallow dip, though on a badly collapsed bed a topper lets your spine sink and will not stop morning back pain."
+      },
+      {
+        "question": "How long does a topper last on a dipping mattress?",
+        "answer": "On a slight dip under 2 cm a good firm topper can add one to two comfortable years, while on a deep hollow it usually flattens within weeks."
+      },
+      {
+        "question": "How do I know if my bed base is sagging instead of the mattress?",
+        "answer": "Put the mattress flat on the floor for one night to see if the dip disappears, which shows that bowed slats or a shifted middle leg on your frame need sorting."
+      },
+      {
+        "question": "Is memory foam or feather better over a sagging mattress?",
+        "answer": "Dense memory foam or firm latex holds flat far better over a small dip, whereas soft feather and fluffy pads slide away and make the dip feel deeper."
+      }
+    ]
+  },
+  {
     "id": "king-size-bed-dimensions-uk",
     "title": "UK King Size Bed Dimensions and Bedroom Space",
     "slug": "king-size-bed-dimensions-uk",
@@ -162,7 +292,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "Bedding, Duvets and Pillows for a UK King",
-        "body": "Understanding how bedding sizes match a UK king keeps sheets tight on the corners and saves you ordering the wrong pillowcases.\n\nFitted sheets and mattress protectors always follow the 150 cm by 200 cm mattress size rather than the outer frame. Corner pocket depth matters just as much as width and length. Regular UK fitted sheets are sewn for mattresses up to 28 cm or 30 cm thick. Deeper modern mattresses or beds topped with a thick [mattress topper](/how-to-pick-the-best-mattress-topper) often stand 34 cm to 40 cm tall, so deep fitted sheets sized for 35 cm to 45 cm keep the corners tucked firmly underneath. Traditional UK king flat sheets measure around 245 cm by 270 cm so there is plenty of extra cloth to tuck under the base.\n\nA UK king [feather duvet](/how-to-choose-a-feather-duvet) measures 230 cm wide by 220 cm long, hanging about 40 cm down both sides of a 150 cm mattress. Lots of couples who share a king bed step up to a 260 cm by 220 cm super king duvet so both people stay warm even when one person rolls over at night.\n\nPillow sizes often catch people by surprise on a UK king bed. Standard UK pillows measure 50 cm by 75 cm. Placed side by side, two standard UK pillows measure exactly 150 cm across, lining up neatly with both edges of the mattress. Longer king size pillows measure 50 cm by 90 cm each. Two of them add up to 180 cm across, which actually sticks past the edges of a king bed and fits a 180 cm super king bed far better."
+        "body": "Understanding how bedding sizes match a UK king keeps sheets tight on the corners and saves you ordering the wrong pillowcases.\n\nFitted sheets and mattress protectors always follow the 150 cm by 200 cm mattress size rather than the outer frame. Corner pocket depth matters just as much as width and length. Regular UK fitted sheets are sewn for mattresses up to 28 cm or 30 cm thick. Deeper modern mattresses or beds topped with a thick [mattress topper](/how-to-pick-the-best-mattress-topper) often stand 34 cm to 40 cm tall, so deep fitted sheets sized for 35 cm to 45 cm keep the corners tucked firmly underneath. Checking [whether a mattress topper helps a sagging mattress](/does-a-mattress-topper-help-a-sagging-mattress) is also worth doing before buying extra layers for an older king frame. Traditional UK king flat sheets measure around 245 cm by 270 cm so there is plenty of extra cloth to tuck under the base.\n\nA UK king [feather duvet](/how-to-choose-a-feather-duvet) measures 230 cm wide by 220 cm long, hanging about 40 cm down both sides of a 150 cm mattress. Lots of couples who share a king bed step up to a 260 cm by 220 cm super king duvet so both people stay warm even when one person rolls over at night.\n\nPillow sizes often catch people by surprise on a UK king bed. Standard UK pillows measure 50 cm by 75 cm. Placed side by side, two standard UK pillows measure exactly 150 cm across, lining up neatly with both edges of the mattress. Longer king size pillows measure 50 cm by 90 cm each. Two of them add up to 180 cm across, which actually sticks past the edges of a king bed and fits a 180 cm super king bed far better."
       },
       {
         "level": "h2",
@@ -714,7 +844,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "The Broomstick Test for a Sagging Mattress",
-        "body": "Mattress advertisements love to claim that a topper will fix any old bed. That claim is completely wrong. A topper bends with whatever sits beneath it. If the metal springs inside your mattress are worn out or the middle has a dip, the topper will sink straight into that hollow. Sleeping in a dip twists your lower spine all night, making back aches worse instead of better.\n\nBefore spending money on the best mattress topper uk shoppers should do a three-minute check at home. Pull off your duvet, sheets, plus mattress protector until you reach the bare fabric. Lay a long broom handle or straight piece of wood flat across the bed right where your hips usually rest. Take a ruler and measure the gap between the wood and the dip in the mattress.\n\nAlso look under your bed frame. If you have a slatted bed base, check whether any wooden slats have cracked, bowed downward, or slipped out of their plastic holders. Sometimes a mattress dips simply because a slat is broken underneath. Replacing a ten-pound wooden slat fixes the dip without needing a new bed.\n\nIf the gap is under two centimetres, your mattress core is still flat. A topper will work very well to soften the hard surface. If the dip is deeper than two point five centimetres, the internal support is dead. In that case, buying a topper is a waste of cash. Getting a new mattress is the only step that will fix your back."
+        "body": "Mattress advertisements love to claim that a topper will fix any old bed. That claim is completely wrong. A topper bends with whatever sits beneath it. If the metal springs inside your mattress are worn out or the middle has a dip, the topper will sink straight into that hollow. Sleeping in a dip twists your lower spine all night, making back aches worse instead of better.\n\nBefore spending money on the best mattress topper uk shoppers should do a three-minute check at home. Pull off your duvet, sheets, plus mattress protector until you reach the bare fabric. Lay a long broom handle or straight piece of wood flat across the bed right where your hips usually rest. Take a ruler and measure the gap between the wood and the dip in the mattress.\n\nAlso look under your bed frame. If you have a slatted bed base, check whether any wooden slats have cracked, bowed downward, or slipped out of their plastic holders. Sometimes a mattress dips simply because a slat is broken underneath. Replacing a ten-pound wooden slat fixes the dip without needing a new bed.\n\nIf the gap is under two centimetres, your mattress core is still flat. A topper will work very well to soften the hard surface. If the dip is deeper than two point five centimetres, the internal support is dead. In that case, buying a topper is a waste of cash. Getting a new mattress is the only step that will fix your back. Read our full check on [whether a mattress topper helps a sagging mattress](/does-a-mattress-topper-help-a-sagging-mattress) for warranty rules and floor tests before spending anything."
       },
       {
         "level": "h2",
