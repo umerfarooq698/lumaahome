@@ -109,16 +109,21 @@ export default function ArticlePage({
       if (match.index > lastIdx) {
         elements.push(text.substring(lastIdx, match.index));
       }
-      const label = match[1];
+      const rawLabel = match[1];
       const href = match[2];
+      const isNofollow = rawLabel.endsWith('|nofollow');
+      const label = isNofollow ? rawLabel.slice(0, -'|nofollow'.length) : rawLabel;
 
       const isExternal = href.startsWith('http://') || href.startsWith('https://');
+      const relAttr = isExternal
+        ? (isNofollow ? 'nofollow noopener noreferrer' : 'noopener noreferrer')
+        : undefined;
       elements.push(
         <a
           key={key++}
           href={href}
           target={isExternal ? '_blank' : undefined}
-          rel={isExternal ? 'noopener noreferrer' : undefined}
+          rel={relAttr}
           className="text-[#C8102E] font-medium underline underline-offset-4 hover:text-[#9B0D23] transition-colors"
           onClick={(e) => {
             if (href.startsWith('/')) {

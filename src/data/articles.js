@@ -67,6 +67,133 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "cloakroom-vanity-unit",
+    "title": "Cloakroom Vanity Unit Guide for Small UK Homes",
+    "slug": "cloakroom-vanity-unit",
+    "category": "bathroom",
+    "categoryName": "Bathroom",
+    "categoryLabel": "BATHROOM",
+    "authorId": "clara-davenport",
+    "author": "Clara Davenport",
+    "date": "2026-12-21",
+    "readTime": "9 min read",
+    "image": "/images/articles/cloakroom-vanity-unit-hero.jpg",
+    "heroImage": "/images/articles/cloakroom-vanity-unit-hero.jpg",
+    "heroImageAlt": "Compact British downstairs cloakroom featuring a slim oak wooden vanity unit with white basin and side mounted chrome mixer tap",
+    "detailImage": "/images/articles/cloakroom-vanity-unit-detail.jpg",
+    "excerpt": "How to size a cloakroom vanity unit for a tight downstairs toilet, pick the right basin tap position and look after oak or wooden cabinets.",
+    "metaDescription": "Cloakroom vanity unit guide for small UK toilets covering depth sizes, door room, side taps, sink traps and looking after wooden or oak cabinets.",
+    "tags": [
+      "cloakroom vanity unit",
+      "cloakroom vanity units",
+      "cloakroom vanity unit with basin",
+      "cloakroom basin vanity units",
+      "cloakroom sink vanity unit",
+      "wooden vanity unit",
+      "oak vanity unit"
+    ],
+    "content": [
+      {
+        "level": "intro",
+        "body": "Downstairs toilets are small, so there is not much room to get the sink size wrong. Most UK cloakrooms sit under the stairs or off a narrow front hallway where the door, toilet and sink all sit close together. When a cupboard sticks out too far from the wall, you end up banging your knees on the corner every time you walk in or struggling to shut the door behind you.\n\nNormal bathroom cupboards usually sit 400 mm to 480 mm out from the wall. That works well in a main upstairs bathroom, though it blocks half the walkway in a downstairs toilet. A proper cloakroom vanity unit is built much shallower, usually between 200 mm and 350 mm deep, so you still get a small sink for washing your hands plus a hidden cupboard underneath for spare toilet rolls and cleaning sprays.\n\nBuying one is mostly about three simple checks. First is measuring how far the unit sticks out from the wall near the door and toilet. Second is looking at where the tap sits on the basin so your hands actually fit under the water. Third is picking a cupboard material, like painted wood or an oak vanity unit, that handles wet splashes without swelling up."
+      },
+      {
+        "level": "h2",
+        "heading": "How much room a downstairs toilet needs",
+        "body": "Before looking at colours or taps online, stand inside your downstairs toilet with a tape measure and shut the door. Most sizing mistakes happen when people measure an empty wall and forget how wide the door swings inward.\n\nThink about which wall the sink goes on. If you have a long narrow cloakroom where the toilet sits at the back and the basin sits on the side wall near the door, you want one of the slimline cloakroom vanity units around 200 mm to 250 mm deep. Going any deeper on a side wall steals walking space right where your hips and knees pass the pan. If the sink sits at the far end facing you, or in a slightly wider corner beside the toilet, a 300 mm to 350 mm cupboard feels much nicer to wash your hands in because water stays inside the bowl.\n\nAcross the UK, a typical downstairs toilet room is roughly 800 mm wide by 1400 mm long, while an under stairs toilet can be closer to 700 mm by 1250 mm. You want roughly 600 mm of standing space in front of the toilet so you can sit down and stand up without pressing your knees against a wall or cupboard door. If the room door swings inward and hits the edge of a 450 mm wide cloakroom sink vanity unit, swapping the hinges so the door opens out into the hall often gives you room for a proper cupboard instead of a tiny corner basin.\n\nIf you are building a brand new downstairs loo under the stairs or in an extension, two UK rules apply too. Under [UK Building Regulations Approved Document G|nofollow](https://www.gov.uk/government/publications/sanitation-hot-water-safety-and-water-efficiency-approved-document-g), any room with a toilet must have a basin with both hot and cold water. Under [Approved Document F|nofollow](https://www.gov.uk/government/publications/ventilation-approved-document-f), the room also needs a window that opens or a fan that pulls damp air out at 6 litres per second or more, which helps stop condensation settling on wooden doors.\n\nCheck what your wall is made of before ordering a floating wall hung unit. Brick or block walls hold a heavy water filled ceramic sink without trouble once bolted properly. Hollow plasterboard walls need extra timber fitted inside the wall first so the weight does not pull the screws loose over time. If you have hollow walls and do not want to open them up, a floorstanding cloakroom vanity unit with basin sitting firmly on the floor is far safer and hides the pipes coming up from the ground.",
+        "table": {
+          "headers": [
+            "Type of downstairs room",
+            "Cabinet width",
+            "Depth from wall",
+            "Best layout to use"
+          ],
+          "rows": [
+            [
+              "Thin under stairs toilet",
+              "380 mm to 450 mm",
+              "200 mm to 250 mm",
+              "Wall hung unit with side tap"
+            ],
+            [
+              "Side wall in normal WC",
+              "400 mm to 500 mm",
+              "250 mm to 300 mm",
+              "Slim floorstanding cupboard"
+            ],
+            [
+              "Awkward corner doorway",
+              "350 mm to 450 mm",
+              "320 mm corner fit",
+              "Corner basin cupboard"
+            ],
+            [
+              "Wider Victorian hallway WC",
+              "500 mm to 600 mm",
+              "320 mm to 380 mm",
+              "Two door or drawer cabinet"
+            ]
+          ]
+        }
+      },
+      {
+        "level": "h2",
+        "heading": "Why tap placement matters on narrow basins",
+        "body": "Almost every cloakroom vanity unit with basin looks plenty big in website photos because nobody is standing there trying to wash soapy hands. On a real shallow sink, where the tap hole sits decides whether washing feels easy or annoying.\n\nA normal tap mounted at the back middle of a sink takes up about 70 mm to 80 mm before the spout even starts. On a big upstairs bathroom sink that leaves plenty of bowl room in front. On a narrow cloakroom basin vanity unit that is only 220 mm deep from front to back, putting the tap in the middle leaves barely 110 mm of open bowl. Every time you rinse soap off your hands, your knuckles knock against the back of the sink while water drips down the front edge onto the floor.\n\nMost narrow cloakroom basin vanity units solve this by putting the tap hole on the left corner or the right corner instead of the back middle. With the tap tucked into the side shoulder, the spout points across the widest part of the bowl so both hands fit under the water cleanly. Before clicking buy, always check which side the tap hole is cut on and whether the cupboard door opens the way you need, because ceramic basins with a single side hole cannot always be turned around.\n\nLook at what the sink itself is made from as well. Heavy white ceramic is tough, wipes down easily with normal bathroom sprays and does not scratch when you drop a ring or glass. Thin cast resin sinks can be moulded with flatter, sharper edges that squeeze an extra couple of centimetres of inside bowl room out of a 400 mm wide unit. Resin just needs softer liquid cleaners because gritty creams dull the shiny top coat over time.\n\nSome people like the look of a small round bowl sitting on top of a flat counter rather than built into the unit. If you choose a sit on bowl for a downstairs toilet, remember to count the bowl height as well as the cupboard height. A regular sink rim sits around 830 mm to 850 mm off the floor. Dropping a 130 mm tall bowl onto a standard 800 mm tall cabinet puts the rim near chest height for kids and throws water off your elbows. Sit on bowls only feel comfortable on shorter wall hung cupboards fixed lower down, paired with a taller tap that reaches cleanly over the rim."
+      },
+      {
+        "level": "h2",
+        "heading": "Choosing a wooden or oak vanity unit",
+        "body": "White gloss cabinets used to be the only choice for small toilets, though wood finishes are everywhere now because warm timber takes the cold feel away from white tiles and porcelain. Putting a wooden vanity unit in a downstairs toilet is actually far safer than putting one beside a steamy bath or shower, since a guest loo stays mostly dry all day with no hot steam hanging in the air.\n\nEven without shower steam, wet hands drip water across the top edge and down the front door every day. What sits inside the wood makes a big difference to how long it lasts. Real solid oak looks warm and ages well, yet bare wood grain drinks up sitting water if builders leave raw edges exposed around the tap or sink hole. Moisture resistant MDF covered in real oak veneer or wood print laminate costs less, stays straighter when indoor heating goes on and off in winter and wipes dry quickly as long as the plastic edge strips stay sealed.\n\nIf you like the look of a slatted or ridged oak vanity unit, picture cleaning it a year from now. Deep vertical grooves on a cabinet standing right next to a toilet collect dust faster than a smooth flat door, so you will need a dry brush now and then to keep the lines clean. Plain flat oak doors look just as warm with a nice brass or black handle and take three seconds to wipe down with a damp cloth.\n\nHinges and drawers are worth checking in the shop description too. Soft close hinges stop cupboard doors banging loudly against the frame late at night while clip on hinges let you pop the door off in seconds if you ever need to reach behind the water pipes."
+      },
+      {
+        "level": "h3",
+        "heading": "How to stop water ruining wood around the sink",
+        "body": "Almost all water damage on a wooden vanity unit or oak vanity unit happens in the exact same spot, right under the lip where the basin rests on top of the timber. When a plumber cuts a round hole in a solid wood worktop for a tap tail or sink waste, fresh dry wood grain is left open underneath.\n\nBefore sitting the sink down onto the cupboard, make sure that cut edge gets brushed with two coats of clear waterproof wood varnish or sealer so water can never soak in from behind. Run a neat thin line of clear bathroom silicone around the rim where the sink meets the oak too, stopping splashes sneaking underneath where you cannot wipe them.\n\nStay away from bleach sprays, harsh limescale liquids and vinegar on natural oak doors. Strong bathroom sprays strip off protective oil or lacquer and leave dark grey patches in the wood grain. Warm water with a tiny drop of washing up liquid on a soft damp cloth, followed by a quick dry towel wipe, keeps an oak vanity unit clean for years. If your unit has an oiled finish rather than clear lacquer, rubbing a light coat of wood oil onto the top once a year keeps water sitting in droplets instead of soaking in. If you plan to match the wood cabinet with timber wall panels behind the sink, check our [slat wall panels damp guide](/slat-wall-panels-uk-sizes-sound-and-care) so you pick panels that cope with bathroom splashes."
+      },
+      {
+        "level": "h2",
+        "heading": "Hiding sink pipes without losing cupboard space",
+        "body": "Opening the door on a tiny cloakroom sink vanity unit after it is plumbed in often disappoints people. Catalogue photos always show the inside completely empty with neat rolled towels sitting on a shelf, yet real sinks have hot and cold copper pipes, shutoff valves and a thick waste pipe running right down the middle.\n\nA normal curved white plastic trap hangs way too deep inside a 250 mm cupboard, forcing plumbers to saw huge chunks out of the internal shelf so the door can still shut. Swapping that bulky plastic bend for a slim brass bottle trap or a flat space saving waste kit keeps the pipework pushed tightly against the back wall so you keep almost all your cupboard shelf intact. If your cupboard hangs on the wall with open space underneath, fit a round metal bottle trap in chrome, black or brushed brass to match your tap rather than leaving white plastic pipes on show.\n\nCheck which way your waste pipe leaves the room before picking a floorstanding cupboard. In older UK houses, the drain pipe often runs sideways along the skirting board into a wall rather than straight behind the sink. Most cloakroom vanity units leave a small 40 mm to 50 mm gap behind the back board for pipes, though a sideways drain pipe means your fitter will need to cut a clean notch in the bottom side corner of the wood panel.\n\nLook closely at which way the cupboard door opens too. In a narrow 850 mm room, a single door hinged on the toilet side swings straight into the pan or pins your legs while you stand at the sink. Look for reversible hinges that swing either way, or pick slim lip handles fixed along the top edge of the door instead of round knobs that catch your jumper or coat pocket every time you walk past.",
+        "image": "/images/articles/cloakroom-vanity-unit-detail.jpg",
+        "imageAlt": "Wall hung natural oak cloakroom vanity unit with ceramic basin, corner side tap and chrome bottle trap fitted neatly above floor tiles",
+        "imageCaption": "Fitting a side mounted tap and slim chrome bottle trap frees up bowl depth and keeps pipework neat under a wall hung oak vanity unit."
+      },
+      {
+        "level": "h2",
+        "heading": "Taps, heating and keeping walls dry behind the basin",
+        "body": "Because everything sits within arm's reach in a small downstairs toilet, tiny details make a bigger difference than in a full bathroom. Standard UK mains cold water pressure coming straight out of a small tap often hits the bottom of a shallow cloakroom sink and sprays straight back onto your shirt.\n\nPick a small cloakroom mixer tap with a small bubbler built into the end of the spout so air mixes into the water and slows the splash down. During fitting, asking the plumber to close the small valves under the cupboard just a fraction calms high cold water pressure down to a gentle flow. Matching your tap, plug waste and visible pipe trap in one simple finish, like brushed steel, brass or matt black, keeps the whole corner looking tidy.\n\nMany downstairs toilets against an outside wall feel freezing in winter, which makes damp spots show up behind wooden furniture. Fitting a slim vertical towel radiator gives you somewhere warm for a hand towel without stealing floor room. You can check the right heat size for a tiny WC in our [heated towel rail guide](/choosing-and-fitting-a-heated-towel-rail) so you do not overheat a small room.\n\nPaint straight behind a tiny hand sink gets splashed every single day and soon bubbles or flakes near the basin lip. Putting two or three rows of wiped clean splashback tiles behind the tap protects the wall and stops water running down behind the cabinet. You can compare easy DIY tile options in our look at [stick on wall tiles in bathrooms](/fitting-stick-on-wall-tiles-in-kitchens-and-bathrooms), or read our guide on [whether a freestanding bath works in your bathroom](/will-a-freestanding-bath-work-in-your-bathroom) if you are updating your main upstairs bathroom next."
+      },
+      {
+        "level": "h2",
+        "heading": "Downstairs toilet sink questions answered",
+        "body": "Short answers to the practical questions people ask most when sizing and fitting a sink unit in a small UK downstairs toilet."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "What is the smallest depth for a cloakroom vanity unit?",
+        "answer": "The slimmest cloakroom vanity units measure 200 mm to 220 mm from the wall and usually place the tap on the side so your hands still fit inside."
+      },
+      {
+        "question": "Should a small toilet have a wall hung or floorstanding vanity unit?",
+        "answer": "Wall hung units make tiny floors look bigger on brick walls, while floorstanding cupboards hold safely on plasterboard walls and hide floor pipes."
+      },
+      {
+        "question": "Is an oak vanity unit safe to use in a downstairs toilet?",
+        "answer": "Yes, an oak vanity unit lasts well in a downstairs toilet provided any fresh tap cut edges are sealed and water splashes around the sink rim are wiped dry."
+      },
+      {
+        "question": "Why do narrow cloakroom basin vanity units put the tap on the side?",
+        "answer": "Moving the tap onto the left or right shoulder keeps the shallow front to back bowl free for washing both hands without hitting the back wall."
+      },
+      {
+        "question": "Do cloakroom vanity units come with taps and waste pipes?",
+        "answer": "Most UK sets include the cupboard and ceramic sink while taps, plug wastes and compact bottle traps are picked and bought separately."
+      }
+    ]
+  },
+  {
     "id": "does-a-mattress-topper-help-a-sagging-mattress",
     "title": "Does a mattress topper help a sagging mattress",
     "slug": "does-a-mattress-topper-help-a-sagging-mattress",
@@ -360,7 +487,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "When a Corner Bath Fits Better Than an Open Tub",
-        "body": "In a square or tight corner bathroom where an open tub would block the sink or toilet, a modern corner bath often makes far better use of the layout. Sitting neatly against two walls opens up the centre floor space so the room feels bigger and brighter, with no hidden gaps behind the tub to clean.\n\nToday's corner bathtub designs look much cleaner than bulky old styles from decades ago. A small corner bath or an offset corner bath tucks down one shorter wall while widening at the other end to give you comfortable room for your shoulders or a wide standing zone. Putting together a shower and corner tub works easily because offset and P-shaped bath designs take neat hinged glass shower screens that stop water splash cleanly. The only point to check on wide corner shapes is hot water use, since larger tubs hold more water than a narrow straight bath and take a few minutes longer to fill."
+        "body": "In a square or tight corner bathroom where an open tub would block the sink or toilet, a modern corner bath often makes far better use of the layout, while down in a smaller downstairs WC pairing a slim [cloakroom vanity unit](/cloakroom-vanity-unit) keeps tight doorways clear. Sitting neatly against two walls opens up the centre floor space so the room feels bigger and brighter, with no hidden gaps behind the tub to clean.\n\nToday's corner bathtub designs look much cleaner than bulky old styles from decades ago. A small corner bath or an offset corner bath tucks down one shorter wall while widening at the other end to give you comfortable room for your shoulders or a wide standing zone. Putting together a shower and corner tub works easily because offset and P-shaped bath designs take neat hinged glass shower screens that stop water splash cleanly. The only point to check on wide corner shapes is hot water use, since larger tubs hold more water than a narrow straight bath and take a few minutes longer to fill."
       },
       {
         "level": "h2",
@@ -524,7 +651,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Plastic Composite Panels for Steamy Bathrooms",
-        "body": "If you want slatted walls in a bathroom, shower room, or steamy kitchen, skip MDF and buy WPC wall panels instead. WPC stands for wood-plastic composite, made from fine wood dust mixed with waterproof plastic resin. Because the whole board is sealed composite, waterproof slat panels won't swell, rot, or peel in heavy bathroom steam.\n\nThere are two downsides to know first. Most WPC boards lock together as solid or hollow plastic planks with no soft acoustic felt backing, so they bounce sound rather than cutting down room echo. Up close, the pressed wood grain also looks flatter and more repeated than real oak veneer. For wet walls or splash zones, though, WPC is the only build that lasts."
+        "body": "If you want slatted walls in a bathroom, shower room, or steamy kitchen, skip MDF and buy WPC wall panels instead. WPC stands for wood-plastic composite, made from fine wood dust mixed with waterproof plastic resin. Because the whole board is sealed composite, waterproof slat panels won't swell, rot, or peel in heavy bathroom steam, which also suits walls fitted behind a wooden [cloakroom vanity unit](/cloakroom-vanity-unit).\n\nThere are two downsides to know first. Most WPC boards lock together as solid or hollow plastic planks with no soft acoustic felt backing, so they bounce sound rather than cutting down room echo. Up close, the pressed wood grain also looks flatter and more repeated than real oak veneer. For wet walls or splash zones, though, WPC is the only build that lasts."
       },
       {
         "level": "h2",
@@ -1318,7 +1445,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Picking a Compact Ladder for Cloakrooms",
-        "body": "In a tiny cloakroom or compact ensuite, every centimetre of wall space counts. Squeezing in a full-sized ladder can crowd doorways or block vanity drawers. A compact cloakroom towel rail or small heated towel rail measuring four hundred millimetres wide fits neatly behind doors or above a toilet cistern. Even a short three-rung frame provides enough heated space to dry a hand towel and keep a small downstairs room smelling fresh and dry."
+        "body": "In a tiny cloakroom or compact ensuite, every centimetre of wall space counts. Squeezing in a full-sized ladder can crowd doorways or block vanity drawers, so check your radiator clearances beside a slim [cloakroom vanity unit](/cloakroom-vanity-unit) before marking brackets on the wall. A compact cloakroom towel rail or small heated towel rail measuring four hundred millimetres wide fits neatly behind doors or above a toilet cistern. Even a short three-rung frame provides enough heated space to dry a hand towel and keep a small downstairs room smelling fresh and dry."
       },
       {
         "level": "h3",

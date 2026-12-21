@@ -391,11 +391,14 @@ export function generateStaticPages() {
   const formatMarkdownLinks = (text) => {
     if (!text) return '';
     const escaped = escapeHtml(text);
-    return escaped.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, label, url) => {
+    return escaped.replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, rawLabel, url) => {
       const linkCls =
         'text-[#C8102E] font-medium underline underline-offset-4 hover:text-[#9B0D23] transition-colors';
+      const isNofollow = rawLabel.endsWith('|nofollow');
+      const label = isNofollow ? rawLabel.slice(0, -'|nofollow'.length) : rawLabel;
       if (url.startsWith('http://') || url.startsWith('https://')) {
-        return `<a href="${url}" target="_blank" rel="noopener noreferrer" class="${linkCls}">${label}</a>`;
+        const relAttr = isNofollow ? 'nofollow noopener noreferrer' : 'noopener noreferrer';
+        return `<a href="${url}" target="_blank" rel="${relAttr}" class="${linkCls}">${label}</a>`;
       }
       return `<a href="${url}" class="${linkCls}">${label}</a>`;
     });
