@@ -67,6 +67,136 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "wood-effect-wallpaper",
+    "title": "Wood Effect Wallpaper in UK Homes",
+    "slug": "wood-effect-wallpaper",
+    "category": "interiors",
+    "categoryName": "INTERIORS",
+    "categoryLabel": "INTERIORS",
+    "authorId": "marcus-cole",
+    "author": "Marcus Cole",
+    "date": "2026-12-23",
+    "readTime": "9 min read",
+    "image": "/images/articles/wood-effect-wallpaper-hero.jpg",
+    "heroImage": "/images/articles/wood-effect-wallpaper-hero.jpg",
+    "heroImageAlt": "Bright modern British living room wall covered in matte natural oak wood slat effect wallpaper behind an oatmeal linen sofa",
+    "detailImage": "/images/articles/wood-effect-wallpaper-detail.jpg",
+    "excerpt": "Find out when wood effect wallpaper looks natural in real UK rooms, how daylight changes the print or where real wood panels make more sense.",
+    "metaDescription": "Plain UK guide to wood effect wallpaper covering slat and panel styles, room daylight, real wood vs paper, damp solid walls, cleaning labels and renting.",
+    "tags": [
+      "wood effect wallpaper",
+      "wood slat wallpaper",
+      "wood panel wallpaper",
+      "wooden wallpaper uk",
+      "oak effect wallpaper"
+    ],
+    "content": [
+      {
+        "level": "intro",
+        "body": "Real wooden wall panelling brings warmth to plain rooms, yet solid timber boards cost a lot per square metre once you add up wood prices and fitting work. Wood effect wallpaper gives a very similar warm look across a lounge, bedroom or hallway wall for roughly £12 to £30 per roll, without drilling into brick or adding extra weight to old plaster.\n\nWhether printed wood paper looks close to timber or looks flat and shiny depends on three everyday things rather than the price on the label. The type of wood pattern, how window light hits that wall during the day plus the finish on the surface decide how natural the room feels once you step back and sit on the sofa."
+      },
+      {
+        "level": "h2",
+        "heading": "What wood effect wallpaper actually looks like up close",
+        "body": "In a small phone photo online, almost every wooden print looks neat and sharp. When you unroll it on a real wall, most wood effect wallpaper falls into three common styles that look quite different from two steps away.\n\nThe biggest look across UK homes right now is vertical wood slat wallpaper. It copies the thin oak or walnut strips mounted on dark felt that people fit behind televisions and beds. Good slat prints use a dark grey line and soft shaded wood grain beside each bar so your eyes read natural depth from across the room. Poor versions print the exact same wood knot every 20 cm up the wall, which looks obvious as soon as daylight hits the room.\n\nPainted panel wallpaper copies traditional square wood mouldings in plain sage green, navy blue, grey or off white. Because painted real wood is smooth anyway, printed panel wallpaper often looks closer to actual joinery than raw timber prints do. You do not see repeated brown grain swirls, meaning visitors mainly notice calm straight lines around a dining wall or staircase.\n\nOld barn wood, whitewashed boards and weathered plank prints try to copy rough cut timber complete with saw marks, cracks and dark nail dots. On one narrow wall behind open shelves or a fireplace, rustic plank paper can look warm. Put heavy plank prints across all four walls of a small British bedroom though so bold black gaps and knots wrap every side around the room so the space quickly feels busy and cramped. For broader ideas on matching feature walls with calm painted walls, see our [living room wallpaper ideas and colours guide](/living-room-wallpaper-ideas-uk)."
+      },
+      {
+        "level": "h2",
+        "heading": "How daylight and room lights change the 3D print",
+        "body": "Unlike real timber strips where sunlight moves shadows gently as the day passes, wood effect wallpaper has its shadows printed straight into the paper. Every oak slat or painted square carries shading along one side that never moves.\n\nIf the printed shadow on your wallpaper sits to the left of each slat while your room window sits on the left wall shining light toward the right, the fake shadow lines up with natural room light and looks believable. Put that exact same paper on a wall where bright window light hits from the opposite side and the painted shadows look backwards, making the wall read flat straight away.\n\nSurface shine matters just as much. Glossy or shiny vinyl wood wallpaper bounces ceiling light and daylight straight back at your eyes, giving away that the wall is flat paper rather than matte wood. Thick matte papers or softly textured non woven sheets hold light gently without reflecting bright patches off the wall. Always order two paper samples first and tape them onto the exact wall you plan to cover, looking at them in morning light, grey afternoon light and warm lamp light in the evening before choosing.",
+        "image": "/images/articles/wood-effect-wallpaper-detail.jpg",
+        "imageAlt": "Two matte wood effect wallpaper samples in oak slat and muted sage shaker panel finishes taped side by side onto a sunlit cream wall",
+        "imageCaption": "Taping matte oak slat and painted panel wallpaper samples next to each other shows how natural daylight catches each pattern before ordering full rolls."
+      },
+      {
+        "level": "h2",
+        "heading": "Real wood panels compared with printed wood paper",
+        "body": "Homeowners often weigh up buying wood effect wallpaper against screwing real wood slat panels straight onto the wall. Neither option suits every house because each one solves a slightly different room problem.\n\nReal oak veneer boards sit around 20 mm thick and carry felt backing that takes echo out of bare wooden floored lounges. Paper sits flat against the plaster, so it changes zero room sound. Where paper wins easily is thin corridors, stair landings and tight rooms around switches, skirting boards and door frames where losing 20 mm off a wall makes narrow walkways tighter or sticks proud of flat door frames.\n\nReal timber slats also add noticeable weight to hollow plasterboard walls and cost roughly three to five times more once adhesive or screws are counted. Printed paper strips cleanly off the wall when you get tired of it, making it practical for rented UK homes or children's rooms that change colours every few years. If you want a deeper look at how actual oak panels handle sound, radiators and damp outside walls, compare them in our [slat wall panels UK guide](/slat-wall-panels-uk-sizes-sound-and-care).",
+        "table": {
+          "headers": [
+            "Feature",
+            "Wood effect wallpaper",
+            "Real wooden slat panels"
+          ],
+          "rows": [
+            [
+              "Typical cost for one wall",
+              "£30 to £90 for paper and paste",
+              "£200 to £450 for boards and fixings"
+            ],
+            [
+              "Wall thickness added",
+              "Less than 1 mm flat on plaster",
+              "About 18 mm to 22 mm proud"
+            ],
+            [
+              "Sound absorption",
+              "None as paper stays thin",
+              "Softens voice echo in bare rooms"
+            ],
+            [
+              "Best suited homes",
+              "Rented flats, halls and tight spaces",
+              "Owned dry rooms and media walls"
+            ]
+          ]
+        }
+      },
+      {
+        "level": "h2",
+        "heading": "Why bedrooms, halls and downstairs loos behave differently",
+        "body": "Not every wall in a house treats wallpaper the same way. Heat, wet splashes, coats brushing past and the age of your plaster all decide how long wood effect wallpaper stays neat after hanging."
+      },
+      {
+        "level": "h3",
+        "heading": "Bedrooms and living spaces",
+        "body": "Dry bedrooms and living rooms are the easiest places for any wood effect wallpaper because indoor air stays fairly calm with zero steam. Placing warm oak or walnut slats behind a sofa or headboard warms up white walls without crowding space around narrow bedsides. In smaller bedrooms where every centimetre beside furniture counts, compare clearances around bed frames in our [king size bed dimensions guide](/king-size-bed-dimensions-uk) and [corner wardrobe sizes guide](/corner-wardrobe-sizes-depth-doors-uk) so you know which walls stay bare. Soft panel wallpaper in green or stone tones also matches plain painted woodwork well. Our [living room paints guide](/interior-design-styles-and-living-room-paints) covers how matte wall shades sit well next to wood tones."
+      },
+      {
+        "level": "h3",
+        "heading": "Hallways, stairs and downstairs toilets",
+        "body": "Hallways, stairwells and small downstairs toilets take far more daily wear. Shopping bags, coats and shoes brush against narrow corridor walls, so light thin paper soon scuffs and fades around light switches. Checking the small water wave icons printed on UK roll labels under the BS EN 235 wallcovering standard tells you what the surface can handle. One wave means only very gentle dabbing with water, while two or three waves mean washable or scrubbable coatings that wipe clean after dirty hand marks. The tiny sun icon beside it shows fade resistance near sunny hall doors.\n\nBathrooms and cloakrooms need extra care because paper backing and paste soften fast in heavy hot shower steam. A well vented downstairs toilet with no shower usually handles washable vinyl wood wallpaper safely away from direct tap splashes above a [cloakroom vanity unit](/cloakroom-vanity-unit), though main shower rooms are far safer with waterproof boards or tiles instead."
+      },
+      {
+        "level": "h2",
+        "heading": "Damp walls, period houses and old paint safety",
+        "body": "One mistake decorators see regularly in older British houses is papering straight over cold damp patches on outside walls to hide flaky paint. Paper never fixes dampness. Instead, damp plaster weakens wallpaper paste so seams peel open within weeks, while water trapped under vinyl coats feeds dark mould behind the wall.\n\nHouses built before roughly 1919 were constructed with solid brick or stone walls and lime plaster designed to let indoor moisture dry gently through the wall. Sealing cold solid walls under plastic backed vinyl wood wallpaper blocks natural drying. Guidance on [damp in old buildings from SPAB|nofollow](https://www.spab.org.uk/advice) explains clearly why trapped moisture damages breathable masonry and plaster while leaks or cold wall condensation should always be fixed and dried out before decorating.\n\nSafety matters just as much if you are stripping cracked old paint or lifting ancient wallpaper layers off pre 1980s walls before putting up a fresh wooden print. Paints sold in Britain before the 1960s or leftover paints used up to the early 1980s often contained lead. Dry sanding or burning off old wall layers releases fine harmful dust into family rooms. Before scraping old flaking paintwork on period walls, check official safety advice on [working safely with lead paint from HSE|nofollow](https://www.hse.gov.uk/lead/) so old dust is controlled safely."
+      },
+      {
+        "level": "h2",
+        "heading": "What to check on labels and batch codes before buying",
+        "body": "Even experienced decorators get caught out by two tiny numbers printed on roll labels. The first is the batch number. Every time a factory prints a fresh run of oak, walnut or painted wood wallpaper, ink warmth shifts by a tiny shade. Two rolls with the exact same product code can look slightly different side by side on your lounge wall if their batch numbers do not match, leaving a faint stripe down the room that shops cannot fix once opened.\n\nThe second check is pattern match and waste. Most UK rolls measure 10.05 m long by 53 cm wide. Simple vertical wood slats are often labelled free match, meaning every strip lines up cleanly at the ceiling with almost no offcuts so one roll covers four normal 2.4 m wall drops. Large square shaker panels or staggered brick and plank prints carry a pattern repeat between 53 cm and 64 cm, meaning each drop needs sliding down to line up across joins and you often get only three drops out of a roll. Buying one spare roll from the matching batch from the start keeps you covered if cuts around sockets or stairs run tight.\n\nPaste type matters for clean removal later too. Modern non woven paper labelled paste the wall stays steady as paste dries, meaning strips rarely shrink apart to leave thin white seams overnight while coming away in dry whole sheets later if you live in a rented flat. Matching dark wood tones nicely also relies on smooth preparation first, because bumpy plaster shows straight through flat paper and ruins sharp wood lines."
+      },
+      {
+        "level": "h2",
+        "heading": "Common wood effect wallpaper questions",
+        "body": "Clear answers to the questions UK homeowners ask most before choosing wooden print wallpaper."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Does wood effect wallpaper look real on a lounge or bedroom wall?",
+        "answer": "Matte textured wood slat and painted panel papers look natural from sitting distance, especially when natural daylight lines up with the printed shadows."
+      },
+      {
+        "question": "Can you use wood effect wallpaper in a UK bathroom or cloakroom?",
+        "answer": "Washable vinyl wood prints cope well in vented downstairs cloakrooms away from direct tap splashes, though hot steamy shower rooms peel paper seams quickly."
+      },
+      {
+        "question": "Is paste the wall wood wallpaper easier for beginners than normal paper?",
+        "answer": "Yes, paste the wall non woven rolls hang dry onto pasted walls without stretching and come off in full sheets when you redecorate."
+      },
+      {
+        "question": "How many drops do you get from a standard UK wood effect wallpaper roll?",
+        "answer": "Free match vertical slats give roughly four drops per 10.05 m roll in a 2.4 m room, while panel prints with a pattern repeat usually give three."
+      },
+      {
+        "question": "Should you put vinyl wood effect wallpaper on damp or old brick walls?",
+        "answer": "No, sealing damp plaster or pre 1919 solid walls under vinyl paper traps moisture behind the wall and causes black mould and lifting seams."
+      }
+    ]
+  },
+  {
     "id": "cloakroom-vanity-unit",
     "title": "Cloakroom Vanity Unit Guide for Small UK Homes",
     "slug": "cloakroom-vanity-unit",
@@ -162,7 +292,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "Taps, heating and keeping walls dry behind the basin",
-        "body": "Because everything sits within arm's reach in a small downstairs toilet, tiny details make a bigger difference than in a full bathroom. Standard UK mains cold water pressure coming straight out of a small tap often hits the bottom of a shallow cloakroom sink and sprays straight back onto your shirt.\n\nPick a small cloakroom mixer tap with a small bubbler built into the end of the spout so air mixes into the water and slows the splash down. During fitting, asking the plumber to close the small valves under the cupboard just a fraction calms high cold water pressure down to a gentle flow. Matching your tap, plug waste and visible pipe trap in one simple finish, like brushed steel, brass or matt black, keeps the whole corner looking tidy.\n\nMany downstairs toilets against an outside wall feel freezing in winter, which makes damp spots show up behind wooden furniture. Fitting a slim vertical towel radiator gives you somewhere warm for a hand towel without stealing floor room. You can check the right heat size for a tiny WC in our [heated towel rail guide](/choosing-and-fitting-a-heated-towel-rail) so you do not overheat a small room.\n\nPaint straight behind a tiny hand sink gets splashed every single day and soon bubbles or flakes near the basin lip. Putting two or three rows of wiped clean splashback tiles behind the tap protects the wall and stops water running down behind the cabinet. You can compare easy DIY tile options in our look at [stick on wall tiles in bathrooms](/fitting-stick-on-wall-tiles-in-kitchens-and-bathrooms), or read our guide on [whether a freestanding bath works in your bathroom](/will-a-freestanding-bath-work-in-your-bathroom) if you are updating your main upstairs bathroom next."
+        "body": "Because everything sits within arm's reach in a small downstairs toilet, tiny details make a bigger difference than in a full bathroom. Standard UK mains cold water pressure coming straight out of a small tap often hits the bottom of a shallow cloakroom sink and sprays straight back onto your shirt.\n\nPick a small cloakroom mixer tap with a small bubbler built into the end of the spout so air mixes into the water and slows the splash down. During fitting, asking the plumber to close the small valves under the cupboard just a fraction calms high cold water pressure down to a gentle flow. Matching your tap, plug waste and visible pipe trap in one simple finish, like brushed steel, brass or matt black, keeps the whole corner looking tidy.\n\nMany downstairs toilets against an outside wall feel freezing in winter, which makes damp spots show up behind wooden furniture. Fitting a slim vertical towel radiator gives you somewhere warm for a hand towel without stealing floor room. You can check the right heat size for a tiny WC in our [heated towel rail guide](/choosing-and-fitting-a-heated-towel-rail) so you do not overheat a small room.\n\nPaint straight behind a tiny hand sink gets splashed every single day and soon bubbles or flakes near the basin lip. Putting two or three rows of wiped clean splashback tiles behind the tap protects the wall and stops water running down behind the cabinet. You can compare easy DIY tile options in our look at [stick on wall tiles in bathrooms](/fitting-stick-on-wall-tiles-in-kitchens-and-bathrooms), check where printed [wood effect wallpaper](/wood-effect-wallpaper) handles dry cloakroom walls away from direct water splashes, or read our guide on [whether a freestanding bath works in your bathroom](/will-a-freestanding-bath-work-in-your-bathroom) if you are updating your main upstairs bathroom next."
       },
       {
         "level": "h2",
@@ -646,7 +776,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Standard Oak and Walnut Panels for Dry Rooms",
-        "body": "Most UK indoor boards measure 2400mm x 600mm, covering 1.44 square metres per sheet so they reach floor to ceiling in typical British homes without a middle join. Total panel thickness is around 18mm to 22mm, made from 10mm to 13mm wooden strips fixed onto an 8mm to 9mm mat of recycled PET felt.\n\nEach strip usually has an MDF core covered in a real wood veneer such as natural oak, smoked oak, or walnut veneer, while cheaper boards use printed foil wrap. Real veneer shows natural grain lines and feels warmer up close on a living room media wall or bedroom feature wall. Use MDF boards in dry rooms only. If you want patterned colour on the other three lounge walls beside wooden slats, check our notes on [living room wallpaper ideas and finishes](/living-room-wallpaper-ideas-uk). MDF soaks up damp air fast and swells up if water gets into the core."
+        "body": "Most UK indoor boards measure 2400mm x 600mm, covering 1.44 square metres per sheet so they reach floor to ceiling in typical British homes without a middle join. Total panel thickness is around 18mm to 22mm, made from 10mm to 13mm wooden strips fixed onto an 8mm to 9mm mat of recycled PET felt.\n\nEach strip usually has an MDF core covered in a real wood veneer such as natural oak, smoked oak, or walnut veneer, while cheaper boards use printed foil wrap. Real veneer shows natural grain lines and feels warmer up close on a living room media wall or bedroom feature wall. Use MDF boards in dry rooms only. If you want patterned colour on the other three lounge walls beside wooden slats, check our notes on [living room wallpaper ideas and finishes](/living-room-wallpaper-ideas-uk). If your hallway or rented flat cannot take heavy boards at all, compare timber boards with [wood effect wallpaper](/wood-effect-wallpaper) before drilling anything. MDF soaks up damp air fast and swells up if water gets into the core."
       },
       {
         "level": "h3",
@@ -757,7 +887,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Tough Papers for Hallways and Stairs",
-        "body": "Living room walls barely get touched, whereas hallways get clipped by coats, school bags, prams, or muddy dogs every week. Thin unsealed paper looks battered within months by a front door. When you're picking hallway wallpaper ideas, flip the roll over and check the wave icons on the label before falling for the print. One wave means spongeable only, two waves mean washable, three waves mean extra washable, while waves with a little brush mean scrubbable.\n\nFor busy corridors, stick to extra washable or scrubbable finishes. Heavyweight vinyl or non-woven vinyl-coated hallway wallpaper lets you wipe muddy marks off with a damp sponge and mild soapy water without rubbing the ink away. If your stairwell plaster has hairline cracks or knocks from moving beds upstairs, thick paintable wallpaper or blown vinyl painted in tough eggshell covers dents and repaints easily years later.\n\nIf you've ever balanced on a ladder hanging wall paper for stairs, you'll know how awkward wet slippery sheets feel above a banister. Paste-the-wall non-woven rolls make fitting wallpaper for the stairs much safer because you roll paste straight onto the wall and carry dry strips up the steps. Medium patterns or lightly textured prints work best for wallpaper for hallways and stairs because they hide smudges around light switches far better than flat pale paper."
+        "body": "Living room walls barely get touched, whereas hallways get clipped by coats, school bags, prams, or muddy dogs every week. Thin unsealed paper looks battered within months by a front door. When you're picking hallway wallpaper ideas, flip the roll over and check the wave icons on the label before falling for the print. One wave means spongeable only, two waves mean washable, three waves mean extra washable, while waves with a little brush mean scrubbable.\n\nFor busy corridors, stick to extra washable or scrubbable finishes. Heavyweight vinyl or non-woven vinyl-coated hallway wallpaper lets you wipe muddy marks off with a damp sponge and mild soapy water without rubbing the ink away. If your stairwell plaster has hairline cracks or knocks from moving beds upstairs, thick paintable wallpaper or blown vinyl painted in tough eggshell covers dents and repaints easily years later.\n\nIf you've ever balanced on a ladder hanging wall paper for stairs, you'll know how awkward wet slippery sheets feel above a banister. Paste-the-wall non-woven rolls make fitting wallpaper for the stairs much safer because you roll paste straight onto the wall and carry dry strips up the steps. Medium patterns or lightly textured prints work best for wallpaper for hallways and stairs because they hide smudges around light switches far better than flat pale paper. Homeowners considering timber slats or panel designs in halls can also read our [wood effect wallpaper](/wood-effect-wallpaper) guide before ordering rolls."
       },
       {
         "level": "h3",

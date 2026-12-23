@@ -175,7 +175,14 @@ export const BANNED_AI_WORDS = [
   "concealed",
   "virtually",
   "generous",
-  "guesswork"
+  "guesswork",
+  "illusion",
+  "artificial",
+  "hairline",
+  "mitring",
+  "boxy",
+  "snag",
+  "heaps"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -306,7 +313,12 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bswallow(s)? up\b/i, label: "swallow up" },
   { pattern: /\bhuge relief\b/i, label: "huge relief" },
   { pattern: /\bstuffed full\b/i, label: "stuffed full" },
-  { pattern: /\bof the .* type\b/i, label: "of the X type" }
+  { pattern: /\bof the .* type\b/i, label: "of the X type" },
+  { pattern: /\bpulls? off\b/i, label: "pull off" },
+  { pattern: /\bfools? the eye\b/i, label: "fool the eye" },
+  { pattern: /\bswallow glare\b/i, label: "swallow glare" },
+  { pattern: /\bskims? across\b/i, label: "skim across" },
+  { pattern: /\bdead (straight|level|upright)\b/i, label: "dead straight/level/upright" }
 ];
 
 export function verifyArticle(article) {
