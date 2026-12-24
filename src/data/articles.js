@@ -67,6 +67,99 @@ export const CATEGORIES = [
 
 export const ARTICLES = [
   {
+    "id": "blackout-roman-blinds",
+    "title": "Blackout Roman Blinds and How They Work",
+    "slug": "blackout-roman-blinds",
+    "category": "bedroom",
+    "categoryName": "Bedroom",
+    "categoryLabel": "BEDROOM",
+    "authorId": "sarah-jenkins",
+    "author": "Sarah Jenkins",
+    "date": "2026-12-24",
+    "readTime": "9 min read",
+    "image": "/images/articles/blackout-roman-blinds-hero.jpg",
+    "heroImage": "/images/articles/blackout-roman-blinds-hero.jpg",
+    "heroImageAlt": "Modern British bedroom with a dark slate grey woven blackout Roman blind hung outside the window opening beside an oak bed",
+    "detailImage": "/images/articles/blackout-roman-blinds-detail.jpg",
+    "excerpt": "Find out how blackout roman blinds block sunlight, why light still leaks around window edges, how thermal linings handle cold glass and what UK cord safety rules require.",
+    "metaDescription": "Informational UK guide to blackout roman blinds explaining light blocking limits, thermal linings, winter window damp, cleaning and BS EN 13120 child safety.",
+    "tags": [
+      "blackout roman blinds",
+      "blinds roman blackout",
+      "blackout roman blind",
+      "roman blackout blinds",
+      "blackout roman blinds uk",
+      "thermal blackout roman blinds",
+      "roman blinds blackout"
+    ],
+    "content": [
+      {
+        "level": "intro",
+        "body": "Blackout roman blinds use an extra opaque backing layer behind normal curtain fabric to block daylight from passing through the cloth itself. Instead of rolling round a top tube like a standard roller blind, the fabric pulls up with cords into soft horizontal folds when raised and hangs flat across the window when lowered.\n\nBecause the lined fabric stops sunbeams coming through the weave, many buyers expect a bedroom to turn pitch black the moment the blind is pulled down. In real homes, light still gets into the room around the sides, along the top rail and through tiny stitch holes if the blind sits inside a tight window frame. Understanding how the lining works, how thick thermal layers behave against cold UK glass and what safety rules apply in bedrooms helps you know what to expect before buying."
+      },
+      {
+        "level": "h2",
+        "heading": "How blackout lining is made and why light still gets past",
+        "body": "A standard lined blind uses plain thin cotton behind the main fabric so the pattern is easier to see and does not fade in strong sun. A blackout roman blind replaces that thin cotton with coated three-pass blackout fabric. During production, white or off-white acrylic foam layers are pressed onto the back of a woven cloth so sunlight cannot pass straight through the threads.\n\nHold a loose piece of blackout cloth up against a sunny window and no light comes through the middle at all. Once the cloth is sewn into finished roman blackout blinds though, the fold mechanism introduces two small light paths.\n\nThe first is stitch rows on the back. Every fold has a thin rod stitched across the back inside a fabric pocket or ring tape so the blind lifts cleanly. When a sewing machine needle passes through coated blackout backing, it leaves tiny needle holes along each horizontal seam. In ordinary afternoon light you never spot them. Early on a bright June morning when the sun shines straight onto east-facing glass, tiny pinholes of sunlight can show through those stitch rows unless the blind maker hand-stitched the pockets through a loose inner lining without piercing the back coating.\n\nThe second path is the edge gap around the window frame. Any blind fitted inside a brick or plaster window opening has to be cut slightly narrower than the frame so the cloth edges do not scrape against the wall every time you pull the cord. Even a 5 mm gap down either side lets outside street lamps and summer sunrise spill across the wall. Putting the blind higher and wider on the flat wall outside the frame closes off most of that side light because daylight has to bounce behind the fabric first. You can see how folded linings and rod pockets work behind the front cloth in our guide to [making a lined Roman blind](/how-to-make-a-roman-blind-step-by-step-guide)."
+      },
+      {
+        "level": "h2",
+        "heading": "Difference between standard, blackout and thermal linings",
+        "body": "People searching online for blinds roman blackout styles often run into confusing names across UK shops, especially when thermal layers get added to the mix. Standard cotton lining gives a soft daytime glow in a room while shielding furniture and front fabric dyes from fading. It does not block summer sun at five in the morning.\n\nOrdinary blackout lining blocks light through the cloth itself yet stays fairly thin. It works well in mild bedrooms or living rooms where darkness matters more than winter warmth.\n\nThermal blackout roman blinds go one step further by sandwiching a layer of soft padded fleece or thick acrylic between the front fabric and the blackout backing, or using a denser thermal coating. That extra padding adds bulk to the folds and traps a pocket of still air between the warm room and cold outside window pane. In winter, older single-glazed sash windows and leaky double glazing lose a lot of indoor heat after sunset. Closing lined blinds as soon as evening gets dark slows cold air rolling off the glass onto beds positioned near the window. Official home guidance on [saving energy in UK homes from GOV.UK|nofollow](https://www.gov.uk/improve-energy-efficiency) notes that closing heavy window coverings after dark helps cut window heat loss together with proper draught proofing and glazing repairs.\n\nHeavy fleece thermal linings also soften street noise slightly better than thin unlined cotton, though they are not full soundproofing. One practical downside of thicker thermal roman blinds is bundle size when opened. Three thick layers stack into a deeper fold pack at the top of the window, covering more of the upper glass during the day unless the track sits well above the frame.",
+        "image": "/images/articles/blackout-roman-blinds-detail.jpg",
+        "imageAlt": "Close-up of a dark slate woven Roman blind folded back at the corner to show the white matte blackout lining against a painted window sill",
+        "imageCaption": "An opaque white blackout layer sewn cleanly behind the woven face fabric stops daylight passing straight through the cloth."
+      },
+      {
+        "level": "h2",
+        "heading": "Why front fabric colour still matters at sunrise",
+        "body": "It sounds odd when the back layer is opaque white coating, yet front fabric shade changes how dark a room feels in summer. If a bedroom has pale cream or thin white linen over blackout backing, morning light leaking around the side edge hits the pale fabric fold and bounces gentle brightness across the room. Dark charcoal, navy, forest green or thick woven wool fabrics absorb stray edge glare instead of bouncing it onto the ceiling.\n\nRoom direction makes a difference too. South and east-facing UK bedrooms take direct bright morning and midday sun against the glass, turning white linings warm to the touch and lighting up any small edge gaps around the sill. North-facing bedrooms mainly deal with faint evening street lamps and early grey daylight, so lighter shades still feel dim enough for normal sleep.\n\nFor shift workers or light sleepers who need darkness at midday in July, no fabric blind fitting inside a window opening blocks every last ray on its own. Pairing an inside-recess roman blind with wide curtains extending past the window frame stops almost all stray edge glare cleanly."
+      },
+      {
+        "level": "h2",
+        "heading": "Winter condensation, radiators and humid rooms",
+        "body": "In damp British winters, thick roman blinds blackout fabrics behave differently around cold glass than thin open curtains. When warm humid air from breathing overnight meets freezing window glass behind a closed thermal blind, water droplets form along the bottom pane and rubber window seals.\n\nBecause heavy coated blackout fabric slows warm radiator air reaching the glass while the blind stays down, the window stays colder overnight and holds more morning condensation. Many blackout roman blinds UK homeowners buy stay pulled shut long into chilly winter mornings, letting wet glass fog against the cold back coating and feed small black mildew spots along the bottom fold within one winter. Pulling the blind fully open each morning lets daylight warm the pane while opening a small trickle vent or window for ten minutes lets damp air escape before moisture soaks into the cloth.\n\nRadiators under bedroom windows cause another common winter problem. Many older houses place radiators directly below the sill. If a thermal blind hangs past the window sill over the top of a hot radiator, rising heat gets trapped behind the cloth against the cold glass instead of circulating into the room. Keeping the blind finishing neatly above or level with the sill lets warm radiator air rise freely into the bedroom.\n\nBathrooms and steamy kitchens are tough spots for standard roman blinds blackout linings as well. Regular steam softens acrylic foam backings over time and makes horizontal folds sag unevenly between cords, so moisture-safe PVC roller blinds or wooden Venetian slats hold up much better near baths and hobs."
+      },
+      {
+        "level": "h2",
+        "heading": "Child safety laws and blind cord rules in the UK",
+        "body": "Because Roman blinds rely on cords or chains to lift heavy folded fabric, UK law treats window blind safety seriously. Looped side chains and back lift cords sitting within reach of toddlers caused fatal choking accidents in past decades, leading to strict national rules for every internal blind sold in Britain.\n\nUnder BS EN 13120, any new blackout roman blind sold or fitted in the UK since February 2014 must keep cords and chains safe for children up to 42 months old. Makers follow this rule either by building cordless spring or battery motor tracks, fitting snap breakaway connectors onto chains that split open under pulling weight, or supplying a fixed wall cleat and tension loop so cords stay pulled tight at least 1.5 metres above the floor. You can check full retrofit rules and safety checklists through the UK blind trade safety campaign [Make It Safe|nofollow](https://www.makeitsafe.org.uk/).\n\nOlder blinds installed before 2014 do not automatically have these safety parts attached. If you move into a house with older looped cords hanging near the window sill, fitting a screw-in wall cleat high on the frame keeps loose loops up out of reach. Never push a cot, toddler bed or low window bench beneath hanging cords. Leaving enough open space between beds and windows when laying out room furniture helps too, as covered in our [UK king size bed dimensions guide](/king-size-bed-dimensions-uk)."
+      },
+      {
+        "level": "h2",
+        "heading": "Cleaning and caring for blackout Roman blinds",
+        "body": "Washing blackout roman blinds at home ruins more blinds than normal wear and tear. Even when the decorative front cloth is plain cotton or washable linen, the coated acrylic blackout backing glued or stitched behind it breaks down fast in water and heat.\n\nPutting a blackout roman blind in a washing machine or soaking it in a bath makes the rubberised white back layer crease, crack and peel away from the cotton face fabric. Once the backing cracks, thin light splits open across the entire window. Tumble dryers melt and shrink the lining even faster.\n\nRegular weekly care only takes a soft vacuum brush attachment run gently along the tops of horizontal folds where bedroom dust settles. For tea splashes, greasy finger marks or small water spots along the bottom hem, gently blot the area with a damp white cloth and mild lukewarm soapy water, then let the blind hang fully unrolled until dry so damp spots do not crease against folded fabric. Stubborn oil stains or fine silk face cloths should go to a specialist dry cleaner who knows how to handle coated thermal linings without stripping the backing.\n\nWait too before pulling brand new fabric blinds up for the first time if folds look creased from delivery. Leaving newly hung blinds down flat across the window for two or three days lets delivery creases drop out on their own before lifting the cloth into folded rows."
+      },
+      {
+        "level": "h2",
+        "heading": "Frequently asked questions about blackout roman blinds",
+        "body": "Short factual answers to common UK questions about blackout roman blinds."
+      }
+    ],
+    "faqs": [
+      {
+        "question": "Do blackout roman blinds make a room completely dark?",
+        "answer": "The fabric itself stops daylight passing through, though light still leaks around inside frame edges and occasionally through tiny sewing needle holes in direct morning sun."
+      },
+      {
+        "question": "What is the difference between thermal and blackout roman blinds?",
+        "answer": "Blackout blinds focus on blocking light with opaque backing, while thermal blackout blinds add extra fleece or thicker padding to reduce cold window draughts as well."
+      },
+      {
+        "question": "Can you wash blackout roman blinds in a washing machine?",
+        "answer": "No, machine washing cracks and peels the coated blackout backing, so wipe small marks gently by hand with lukewarm soapy water instead."
+      },
+      {
+        "question": "Are blackout roman blinds good for reducing condensation?",
+        "answer": "They help warm up cold rooms at night, though you must pull the blind up and open a vent each morning so overnight window moisture dries cleanly."
+      },
+      {
+        "question": "Why do UK blackout roman blinds have plastic wall clips on the cord?",
+        "answer": "Under UK child safety standard BS EN 13120, looped cords and chains must be held tight with fixed wall tensioners or breakaway links to prevent accidents."
+      }
+    ]
+  },
+  {
     "id": "wood-effect-wallpaper",
     "title": "Wood Effect Wallpaper in UK Homes",
     "slug": "wood-effect-wallpaper",
@@ -536,7 +629,7 @@ export const ARTICLES = [
       {
         "level": "h2",
         "heading": "How Much Bedroom Space a King Bed Needs",
-        "body": "A king bed only feels comfortable in a room if you can still walk freely around it, change the sheets cleanly, swing bedroom doors open, or reach your wardrobe without turning sideways.\n\nMost UK bedrooms work well with at least 60 cm of open walkway along both sides and across the bottom of the bed, while 75 cm to 90 cm feels relaxed and airy. Adding 60 cm on both sides of a 150 cm mattress gives a minimum room width of 2.70 metres, close to the 2.75-metre minimum width used in UK housing guidelines for a main bedroom. Once you include a slightly wider frame and normal bedroom furniture, a room around 3.0 metres by 3.5 metres (roughly 10 by 11.5 feet) holds a king bed and [corner wardrobe](/corner-wardrobe-sizes-depth-doors-uk) comfortably. For shared family or kids' rooms where floor space is much tighter, compare those room widths with [triple bunk bed dimensions](/triple-bunk-bed-dimensions-and-safety-guide) before planning your layout.\n\nBedside tables fit into whatever gap sits between the side of the bed and the wall. Typical UK bedside tables measure 40 cm to 55 cm wide and 35 cm to 45 cm deep, standing about 55 cm to 65 cm tall so the top sits level with the mattress. In a 3.0-metre wide room with a 1.6-metre wide bed frame, each side has 70 cm left over. A 45 cm bedside table leaves 25 cm of open space beside it. In narrower rooms with less than 60 cm on each side, slim wall-mounted floating shelves and small wall lamps keep the floor open while still giving you somewhere for a phone and glass of water.",
+        "body": "A king bed only feels comfortable in a room if you can still walk freely around it, change the sheets cleanly, swing bedroom doors open, or reach your wardrobe without turning sideways.\n\nMost UK bedrooms work well with at least 60 cm of open walkway along both sides and across the bottom of the bed, while 75 cm to 90 cm feels relaxed and airy. Adding 60 cm on both sides of a 150 cm mattress gives a minimum room width of 2.70 metres, close to the 2.75-metre minimum width used in UK housing guidelines for a main bedroom. Once you include a slightly wider frame and normal bedroom furniture, a room around 3.0 metres by 3.5 metres (roughly 10 by 11.5 feet) holds a king bed and [corner wardrobe](/corner-wardrobe-sizes-depth-doors-uk) comfortably. If the bed has to sit near a sunny east window, planning [blackout roman blinds](/blackout-roman-blinds) carefully around bedside walls helps keep cords and side glare clear of the headboard. For shared family or kids' rooms where floor space is much tighter, compare those room widths with [triple bunk bed dimensions](/triple-bunk-bed-dimensions-and-safety-guide) before planning your layout.\n\nBedside tables fit into whatever gap sits between the side of the bed and the wall. Typical UK bedside tables measure 40 cm to 55 cm wide and 35 cm to 45 cm deep, standing about 55 cm to 65 cm tall so the top sits level with the mattress. In a 3.0-metre wide room with a 1.6-metre wide bed frame, each side has 70 cm left over. A 45 cm bedside table leaves 25 cm of open space beside it. In narrower rooms with less than 60 cm on each side, slim wall-mounted floating shelves and small wall lamps keep the floor open while still giving you somewhere for a phone and glass of water.",
         "image": "/images/articles/king-size-bed-dimensions-uk-detail.jpg",
         "imageAlt": "Upholstered grey king size bed frame in a bright bedroom with matching bedside tables and clear walking room beside a chest of drawers",
         "imageCaption": "Leaving clear walking room on both sides of a king bed frame lets bedside tables and drawers sit comfortably without crowding the floor."
@@ -3907,7 +4000,7 @@ export const ARTICLES = [
       {
         "level": "h3",
         "heading": "Thermal Blackout vs Standard Cotton Linings",
-        "body": "Linings are just as important as the face fabric. Knowing how to make a lined roman blind using three-pass blackout lining provides major practical benefits for UK homes. Blackout backing gives lightweight face fabrics extra body, shields delicate dyes from sun fading, stops cold winter drafts around single-glazed sash windows and prevents horizontal dowel rods from casting dark shadow bars across the window when the sun shines directly against the glass.\n\nStandard cotton sateen lining works well in kitchens or communal hallways where gentle light filtration is desirable and room insulation is less critical. When sewing how to make a roman blind with lining, interlocking the lining to the face cloth along the side borders prevents the two layers from separating or billowing whenever a window is opened."
+        "body": "Linings are just as important as the face fabric. Knowing how to make a lined roman blind using three-pass blackout lining provides major practical benefits for UK homes. Blackout backing gives lightweight face fabrics extra body, shields delicate dyes from sun fading, stops cold winter drafts around single-glazed sash windows and prevents horizontal dowel rods from casting dark shadow bars across the window when the sun shines directly against the glass. For more detail on how opaque linings, stitch rows and winter window moisture behave day to day, see our guide on [blackout roman blinds](/blackout-roman-blinds).\n\nStandard cotton sateen lining works well in kitchens or communal hallways where gentle light filtration is desirable and room insulation is less critical. When sewing how to make a roman blind with lining, interlocking the lining to the face cloth along the side borders prevents the two layers from separating or billowing whenever a window is opened."
       },
       {
         "level": "h2",

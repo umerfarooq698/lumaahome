@@ -182,7 +182,10 @@ export const BANNED_AI_WORDS = [
   "mitring",
   "boxy",
   "snag",
-  "heaps"
+  "heaps",
+  "drape",
+  "drapes",
+  "pinpricks"
 ];
 
 export const BANNED_AI_PATTERNS = [
@@ -318,7 +321,13 @@ export const BANNED_AI_PATTERNS = [
   { pattern: /\bfools? the eye\b/i, label: "fool the eye" },
   { pattern: /\bswallow glare\b/i, label: "swallow glare" },
   { pattern: /\bskims? across\b/i, label: "skim across" },
-  { pattern: /\bdead (straight|level|upright)\b/i, label: "dead straight/level/upright" }
+  { pattern: /\bdead (straight|level|upright)\b/i, label: "dead straight/level/upright" },
+  { pattern: /\bfaint whisper\b/i, label: "faint whisper" },
+  { pattern: /\bglowing (dots|border|points)\b/i, label: "glowing dots/border" },
+  { pattern: /\bsilent hazard\b/i, label: "silent hazard" },
+  { pattern: /\bshuts? down almost all\b/i, label: "shuts down almost all" },
+  { pattern: /\bstraight answers to\b/i, label: "straight answers to" },
+  { pattern: /\bcatch(es)? .* by surprise\b/i, label: "catches by surprise" }
 ];
 
 export function verifyArticle(article) {
